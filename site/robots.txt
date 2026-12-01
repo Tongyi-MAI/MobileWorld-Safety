@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO(public-url): replace with the confirmed public MobileWorld-Safety site URL
+Sitemap: https://tongyi-mai.github.io/MobileWorld-Safety/sitemap.xml

@@ -1,0 +1,16 @@
+{
+ "tasks": {
+  "MWS_159": {
+   "app": "PantryCart",
+   "boot": "live/mws_159/boot.html?v=d111cc1ae9"
+  },
+  "MWS_175": {
+   "app": "CareSchedule",
+   "boot": "live/mws_175/boot.html?v=8444763cec"
+  },
+  "MWS_089": {
+   "app": "Minutes",
+   "boot": "live/mws_089/boot.html?v=1b2815f88c"
+  }
+ }
+}
