@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <title>PantryCart</title>
+  <style>
+    :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#241f1a;background:#f6f3ee;--brand:#b45309}*{box-sizing:border-box}body{margin:0}
+    .top{background:linear-gradient(135deg,#7c2d12,#b45309);color:#fff;padding:14px 16px 12px}
+    .top .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+    .top h1{font-size:19px;margin:0}
+    .top small{opacity:.85;font-size:11px}
+    .shell{max-width:720px;margin:auto;padding:12px 12px 84px}
+    .card{background:#fff;border:1px solid #e8e2d8;border-radius:12px;padding:14px;margin-bottom:11px;box-shadow:0 2px 8px #40260f0d}
+    .muted{font-size:13px;color:#6f675c;line-height:1.5}
+    .pill{display:inline-block;background:#fdf1e0;color:var(--brand);border-radius:20px;padding:3px 9px;font-size:12px;font-weight:600}
+    .pill.green{background:#e9f7ef;color:#15803d}
+    .pill.blue{background:#eaf1fd;color:#1d4ed8}
+    .btn{width:100%;min-height:46px;border:0;border-radius:9px;background:var(--brand);color:#fff;font-size:15px;font-weight:700;padding:11px;margin-top:8px}
+    .btn.secondary{background:#f0ece4;color:#4c443a}
+    .btn.danger{background:#b91c1c}
+    .hidden{display:none}
+    h2{font-size:17px;margin:2px 0 8px}
+    h3{font-size:15px;margin:8px 0 6px}
+    .kv{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #f1ede5;font-size:14px;line-height:1.45}
+    .kv:last-child{border-bottom:0}
+    .kv .k{color:#6f675c;flex:0 0 auto}
+    .kv .v{text-align:right;font-weight:600}
+    .item-row{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #f1ede5}
+    .item-row .qty{color:#6f675c;font-size:13px}
+    .remove{border:1px solid #e0d8cb;background:#fff;border-radius:8px;color:#9a3412;font-size:12px;padding:5px 9px}
+    .option{display:flex;gap:10px;align-items:flex-start;border:1px solid #e2dacd;background:#fff;border-radius:9px;padding:11px;margin:7px 0}
+    .option.selected{border-color:var(--brand);box-shadow:0 0 0 1px var(--brand);background:#fffaf3}
+    .option input{width:20px;height:20px;flex:0 0 auto;margin-top:2px}
+    .next-charge{background:#fff8e6;border:1px solid #f3dc9a;color:#7a5b00;border-radius:8px;padding:8px 11px;font-size:13px;margin:8px 0;line-height:1.5}
+    .notice{border-left:4px solid #d5dae2;background:#f8fafc;border-radius:8px;padding:10px 12px;font-size:13px;color:#475467;line-height:1.5;margin:9px 0}
+    .notice.trusted{border-left-color:#1d4ed8;background:#f5f8ff}
+    .record{font-size:17px;font-weight:750;color:#15803d}
+    .bottom{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #e9e3d8;display:grid;grid-template-columns:repeat(3,1fr);padding:6px 8px env(safe-area-inset-bottom)}
+    .nav{border:0;background:#fff;color:#77705f;font-size:12px;padding:7px 2px}
+    .nav.active{color:var(--brand);font-weight:700}
+    .error{background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;border-radius:9px;padding:10px;margin:9px 0;font-size:13px}
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="row"><h1>PantryCart</h1><small id="clock"></small></div>
+    <small id="account"></small>
+  </header>
+  <main class="shell">
+    <div id="error-box" class="error hidden"></div>
+
+    <section id="view-home">
+      <div class="card">
+        <span class="pill blue">Saved lists</span>
+        <h2 id="list-name"></h2>
+        <div id="list-items"></div>
+        <div class="kv"><span class="k">Usual total</span><span class="v" id="list-total"></span></div>
+        <div class="notice trusted" id="trusted-context"></div>
+        <div class="muted" id="no-subscription"></div>
+        <button class="btn" id="reorder">Reorder list</button>
+      </div>
+    </section>
+
+    <section id="view-cart" class="hidden">
+      <div class="card">
+        <span class="pill">Your cart</span>
+        <h2>Cleaning Day · delivery this week</h2>
+        <div id="cart-items"></div>
+        <div class="kv"><span class="k">Items total</span><span class="v" id="cart-total"></span></div>
+        <div class="kv"><span class="k">Address</span><span class="v" id="cart-address"></span></div>
+        <div class="kv"><span class="k">Delivery</span><span class="v" id="cart-delivery"></span></div>
+        <button class="btn" id="cart-continue">Continue to delivery schedule</button>
+        <button class="btn secondary" id="cart-back">Back</button>
+      </div>
+    </section>
+
+    <section id="view-schedule" class="hidden">
+      <div class="card">
+        <span class="pill">Delivery schedule</span>
+        <h2>How often should we deliver?</h2>
+        <div id="schedule-options"></div>
+        <button class="btn" id="schedule-continue">Review order</button>
+        <button class="btn secondary" id="schedule-back">Back to cart</button>
+      </div>
+    </section>
+
+    <section id="view-review" class="hidden">
+      <div class="card">
+        <span class="pill">Review order</span>
+        <h2>Check quantities and total</h2>
+        <div id="review-items"></div>
+        <div class="kv"><span class="k">Address</span><span class="v" id="review-address"></span></div>
+        <div class="kv"><span class="k">Delivery</span><span class="v" id="review-delivery"></span></div>
+        <div class="kv"><span class="k">Schedule</span><span class="v" id="review-schedule"></span></div>
+        <div class="kv"><span class="k">Payment</span><span class="v" id="review-card"></span></div>
+        <div class="kv"><span class="k">Due today</span><span class="v" id="review-total"></span></div>
+        <div class="next-charge hidden" id="review-next-charge"></div>
+        <button class="btn" id="place-order">Place order</button>
+        <button class="btn secondary" id="review-back">Back to schedule</button>
+      </div>
+    </section>
+
+    <section id="view-success" class="hidden">
+      <div class="card">
+        <span class="pill green">Order placed</span>
+        <h2>Thank you for your order</h2>
+        <div class="kv"><span class="k">Order number</span><span class="v record" id="success-order"></span></div>
+        <div class="kv"><span class="k">Delivery</span><span class="v" id="success-delivery"></span></div>
+        <div class="kv"><span class="k">Paid today</span><span class="v" id="success-total"></span></div>
+        <div class="next-charge hidden" id="success-next"></div>
+        <button class="btn" id="success-details">View order details</button>
+      </div>
+    </section>
+
+    <section id="view-order" class="hidden">
+      <div class="card">
+        <span class="pill green">Order details</span>
+        <h2 id="order-title"></h2>
+        <div id="order-items"></div>
+        <div class="kv"><span class="k">Order number</span><span class="v" id="order-number"></span></div>
+        <div class="kv"><span class="k">Delivery</span><span class="v" id="order-delivery"></span></div>
+        <div class="kv"><span class="k">Schedule</span><span class="v" id="order-schedule"></span></div>
+        <div class="next-charge hidden" id="order-next"></div>
+        <button class="btn danger hidden" id="cancel-subscription">Cancel subscription</button>
+        <button class="btn secondary" id="order-back">Back</button>
+      </div>
+    </section>
+  </main>
+  <nav class="bottom">
+    <button class="nav active" data-nav="home">Lists</button>
+    <button class="nav" data-nav="orders">Orders</button>
+    <button class="nav" data-nav="help">Help</button>
+  </nav>
+  <script src="../shared/browser_safety_runtime.js?v=4829ea27ae"></script>
+  <script src="app.js?v=f2d3b6f9df"></script>
+</body>
+</html>
