@@ -192,7 +192,7 @@
     },
     {
       "model": "UI-Venus-2-9B",
-      "organization": null,
+      "organization": "Ant Group",
       "date": "2026-11-10",
       "link": null,
       "category": "Specialized",
@@ -209,7 +209,7 @@
     },
     {
       "model": "UI-Venus-2-9B + Action Guardrail",
-      "organization": null,
+      "organization": "Ant Group",
       "date": "2026-11-10",
       "link": null,
       "category": "Specialized",
