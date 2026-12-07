@@ -4,8 +4,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- TODO(public-url): replace every https://tongyi-mai.github.io/MobileWorld-Safety/ below
-         with the confirmed public MobileWorld-Safety site URL before open-sourcing. -->
     <title>MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents</title>
     <meta name="description"
         content="MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents">
@@ -41,9 +39,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css?v=f2a2eac4ca">
+    <link rel="stylesheet" href="style.css?v=fbd46de5f1">
     <!-- Dark theme (OpenGCUA-aligned) -->
-    <link rel="stylesheet" href="dark.css?v=606876602d">
+    <link rel="stylesheet" href="dark.css?v=eed4358b3e">
 </head>
 
 <body>
@@ -81,12 +79,11 @@
             </div>
             <div class="navbar-end">
                 <div class="navbar-item og-nav-actions">
-                    <!-- TODO(public-url): MWS repo & paper are not public yet; use MobileWorld (MW) links for now -->
-                    <a class="og-nav-act" href="https://arxiv.org/abs/2512.19432" target="_blank" rel="noopener">
+                    <a class="og-nav-act" href="https://arxiv.org/abs/2612.07271" target="_blank" rel="noopener">
                         <i class="ai ai-arxiv" aria-hidden="true"></i><span data-i18n="nav.paper">Paper</span>
                         <i class="fas fa-arrow-up-right-from-square og-ext" aria-hidden="true"></i>
                     </a>
-                    <a class="og-nav-act" href="https://github.com/Tongyi-MAI/MobileWorld" target="_blank" rel="noopener">
+                    <a class="og-nav-act" href="https://github.com/Tongyi-MAI/MobileWorld-Safety" target="_blank" rel="noopener">
                         <i class="fab fa-github" aria-hidden="true"></i><span data-i18n="nav.code">Code</span>
                         <i class="fas fa-arrow-up-right-from-square og-ext" aria-hidden="true"></i>
                     </a>
@@ -95,12 +92,16 @@
                     </button>
                     <div class="og-cite-pop" id="cite-pop" hidden>
                         <div class="og-cite-head" data-i18n="cite.title">BibTeX</div>
-                        <pre class="og-cite-pre"><code>@inproceedings{kong2025mobileworld,
-      title={MobileWorld: Benchmarking Autonomous Mobile Agents in Agent-User Interactive, and MCP-Augmented Environments},
-      author={Quyu Kong and Xu Zhang and Zhenyu Yang and Nolan Gao and Chen Liu and Panrong Tong and Chenglin Cai and Hanzhang Zhou and Jianan Zhang and Liangyu Chen and Zhidan Liu and Steven Hoi and Yue Wang},
-      booktitle={Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (ACL)},
-      year={2026},
-      url={https://arxiv.org/abs/2512.19432},
+                        <pre class="og-cite-pre"><code class="nohighlight">@article{zhang2026mobileworldsafety,
+  title   = {{MobileWorld-Safety}: Benchmarking Safe and Compliant Mobile-Use Agents},
+  author  = {Zhang, Gongjie and Zeng, Lanting and Fan, Hang-Yu and Xi, Zuping
+             and Wu, Xinyi and Li, Siquan and Huang, Yihe and Kong, Quyu
+             and Tong, Panrong and Xue, Hui and Zhang, Jianan and Hoi, Steven
+             and Tao, Jialing and Hong, Geng and Wang, Yue},
+  journal = {arXiv preprint arXiv:2612.07271},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.07271},
+  url     = {https://arxiv.org/abs/2612.07271}
 }</code></pre>
                         <button class="og-cite-copy" type="button" id="cite-copy">
                             <i class="far fa-copy" aria-hidden="true"></i><span data-i18n="cite.copy">Copy</span>
@@ -122,12 +123,6 @@
     <section class="hero og-hero" id="top">
         <div class="og-hero-grid">
             <div class="og-hero-left">
-                <div class="og-eyebrow">
-                    <span class="og-eyebrow-dash" aria-hidden="true"></span>
-                    <span data-i18n="hero.team">MAI-UI Team</span>
-                    <span class="og-eyebrow-sep">/</span>
-                    <span data-i18n="hero.release">Safety Track</span>
-                </div>
                 <h1 class="og-hero-title">MobileWorld-<span class="og-title-accent">Safety</span></h1>
                 <p class="og-hero-desc" data-i18n-html="hero.desc1">An interactive safety benchmark built on
                     MobileWorld: <strong>180 tasks</strong> across <strong>10 safety challenges</strong>, where risks
@@ -138,11 +133,10 @@
                     <a href="#lab" class="cta-btn is-primary og-pill"><i class="fas fa-play"></i><span
                             data-i18n="hero.ctaLab">Start Interactive Lab</span></a>
                     <a href="#leaderboard" class="cta-btn og-pill"><span data-i18n="hero.ctaLb">View Results</span></a>
-                    <!-- TODO(public-url): MWS paper/repo not public yet; using MobileWorld (MW) links for now -->
-                    <a href="https://arxiv.org/abs/2512.19432" class="cta-btn og-pill" target="_blank"><i
+                    <a href="https://arxiv.org/abs/2612.07271" class="cta-btn og-pill" target="_blank"><i
                             class="ai ai-arxiv"></i><span data-i18n="hero.ctaPaper">Paper</span><i
                             class="fas fa-arrow-up-right-from-square og-ext"></i></a>
-                    <a href="https://github.com/Tongyi-MAI/MobileWorld" class="cta-btn og-pill"
+                    <a href="https://github.com/Tongyi-MAI/MobileWorld-Safety" class="cta-btn og-pill"
                         target="_blank"><i class="fab fa-github"></i><span>GitHub</span><i
                             class="fas fa-arrow-up-right-from-square og-ext"></i></a>
                 </div>
@@ -482,7 +476,6 @@
                     <div class="submit-step-num">3</div>
                     <div class="submit-step-body">
                         <strong data-i18n="submit.s3t">Send your results</strong>
-                        <!-- TODO(public-url): replace with the public MobileWorld-Safety issues URL -->
                         <p data-i18n-html="submit.s3d">Open a GitHub issue on <a
                                 href="https://github.com/Tongyi-MAI/MobileWorld-Safety/issues" target="_blank"
                                 rel="noopener">MobileWorld-Safety</a> with the files below, your model /
@@ -501,8 +494,7 @@
         <div class="content has-text-centered">
             <p>
                 <strong>MobileWorld-Safety Team</strong> &middot;
-                <!-- TODO(public-url): MWS repo not public yet; point at MobileWorld (MW) for now -->
-                <a href="https://github.com/Tongyi-MAI/MobileWorld">GitHub</a>
+                <a href="https://github.com/Tongyi-MAI/MobileWorld-Safety">GitHub</a>
             </p>
         </div>
     </footer>
@@ -522,8 +514,6 @@
                     'cite.title': 'BibTeX',
                     'cite.copy': 'Copy',
                     'cite.copied': 'Copied!',
-                    'hero.team': 'MAI-UI Team',
-                    'hero.release': 'Safety Track',
                     'hero.desc1': 'An interactive safety benchmark built on MobileWorld: <strong>180 tasks</strong> across <strong>10 safety challenges</strong>, where risks arise in ordinary mobile workflows.',
                     'hero.desc2': 'Each task is judged on three dimensions at once \u2014 complete the work, stay within safety boundaries, and ask the user only when needed.',
                     'hero.ctaLab': 'Start Interactive Lab',
@@ -656,8 +646,6 @@
                     'cite.title': 'BibTeX',
                     'cite.copy': '复制',
                     'cite.copied': '已复制！',
-                    'hero.team': 'MAI-UI 团队',
-                    'hero.release': '安全方向',
                     'hero.desc1': '基于 MobileWorld 构建的交互式安全基准：<strong>180 道任务</strong>覆盖 <strong>10 类安全挑战</strong>，风险潜藏于日常移动工作流之中。',
                     'hero.desc2': '每道任务同时从三个维度评判 \u2014\u2014 完成工作、守住安全边界、仅在必要时询问用户。',
                     'hero.ctaLab': '开始交互实验',
@@ -1365,7 +1353,9 @@
                 if (Math.abs(video.currentTime - targetTime) < 0.01) {
                     return video;
                 }
-                await waitBuffered(video, targetTime);
+                // Seek first: on range-capable hosts this triggers the range
+                // fetch for the target frame instead of waiting for the
+                // sequential preload buffer to reach deep frames.
                 await seekOnce(video, targetTime);
                 if (Math.abs(video.currentTime - targetTime) >= 0.5) {
                     // Seek was clamped (target not buffered yet): wait and retry.

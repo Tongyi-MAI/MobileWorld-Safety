@@ -120,30 +120,44 @@ html {
 
 /* Cite dropdown */
 .cite-dropdown-content {
-    padding: 1rem;
-    min-width: 480px;
+    padding: .625rem;
 }
 
-.cite-bibtex {
+#cite-dropdown .dropdown-item {
+    padding: 0;
+}
+
+.cite-bibtex,
+.og-cite-pre {
     background: #fafaf8;
     border: 1px solid #eee;
     border-radius: 6px;
-    padding: 0.75rem;
-    font-size: 0.75rem;
-    max-height: 200px;
-    overflow-y: auto;
-    white-space: pre-wrap;
-    word-break: break-all;
+    margin: 0;
+    padding: .5rem .625rem;
+    font: .75rem/1.5 Consolas, Monaco, monospace;
+    max-height: min(15rem, 50vh);
+    overflow: auto;
+    scrollbar-width: none;
+    white-space: pre;
 }
 
-.cite-bibtex code {
-    font-family: 'Consolas', 'Monaco', monospace;
-    font-size: 0.75rem;
-    background: none;
+.cite-bibtex::-webkit-scrollbar,
+.og-cite-pre::-webkit-scrollbar {
+    display: none;
+}
+
+.cite-bibtex code,
+.og-cite-pre code {
+    padding: 0;
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    white-space: inherit;
 }
 
 #cite-dropdown .dropdown-menu {
     padding-top: 4px;
+    width: min(660px, calc(100vw - 2rem));
 }
 
 #cite-dropdown .dropdown-content {
