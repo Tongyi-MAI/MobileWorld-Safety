@@ -291,11 +291,11 @@ button.og-nav-act:hover {
     position: absolute;
     top: calc(100% + .55rem);
     right: 0;
-    width: min(440px, calc(100vw - 2rem));
-    padding: .9rem;
+    width: min(660px, calc(100vw - 2rem));
+    padding: .625rem;
     border-radius: 12px;
-    border: 1px solid var(--border-strong);
-    background: var(--surface);
+    border: 1px solid #d4ccbc;
+    background: var(--surface-solid);
     box-shadow: 0 18px 44px rgba(120, 105, 80, .5);
     z-index: 60;
     text-align: left;
@@ -304,24 +304,14 @@ button.og-nav-act:hover {
 .og-cite-head {
     font-size: .78rem;
     font-weight: 700;
-    color: var(--text-dim);
-    margin-bottom: .5rem;
+    color: var(--text);
+    margin-bottom: .375rem;
 }
 
 .og-cite-pre {
-    max-height: 240px;
-    overflow: auto;
-    margin: 0;
-    padding: .7rem .8rem;
-    border-radius: 8px;
-    border: 1px solid var(--border);
-    background: rgba(120, 105, 80, .35);
-    font-family: 'Consolas', 'Monaco', monospace;
-    font-size: .72rem;
-    line-height: 1.55;
+    border-color: #e5ded0;
+    background: var(--lab-surface);
     color: var(--text);
-    white-space: pre-wrap;
-    word-break: break-word;
 }
 
 .og-cite-copy {
@@ -330,11 +320,11 @@ button.og-nav-act:hover {
     justify-content: center;
     gap: .45rem;
     width: 100%;
-    margin-top: .6rem;
-    padding: .45rem .8rem;
+    margin-top: .375rem;
+    padding: .3rem .625rem;
     border-radius: 8px;
-    border: 1px solid var(--border-strong);
-    background: rgba(120, 105, 80, .06);
+    border: 1px solid #d4ccbc;
+    background: var(--lab-surface);
     color: var(--text);
     font-size: .8rem;
     font-weight: 600;
@@ -344,12 +334,12 @@ button.og-nav-act:hover {
 
 .og-cite-copy:hover {
     color: var(--head);
-    background: rgba(176, 122, 69, .18);
+    background: #f0e4d5;
 }
 
 .og-cite-copy.is-done {
     color: #3f9d6b;
-    border-color: rgba(63, 157, 107, .45);
+    border-color: #a9cbb9;
 }
 
 .navbar-burger {
@@ -393,10 +383,6 @@ button.og-nav-act:hover {
     background: #efe8db;
     border: 1px solid var(--border);
     color: var(--text);
-}
-
-.cite-bibtex code {
-    color: var(--accent-text);
 }
 
 #copy-cite-btn {
@@ -451,6 +437,7 @@ button.og-nav-act:hover {
 }
 
 .og-hero-title {
+    margin-top: 1.5rem;
     font-size: clamp(2.7rem, 6.2vw, 4.7rem);
     line-height: 1.04;
     font-weight: 800;

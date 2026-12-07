@@ -40,12 +40,10 @@
             <div class="navbar-end">
                 <div class="navbar-item">
                     <div class="buttons">
-                        <!-- TODO(citation): 2608.17659 is provisional; confirm the final Safety paper arXiv ID -->
-                        <a href="https://arxiv.org/abs/2608.17659" class="button is-small is-dark" target="_blank">
+                        <a href="https://arxiv.org/abs/2612.07271" class="button is-small is-dark" target="_blank">
                             <span class="icon"><i class="ai ai-arxiv"></i></span>
                             <span>Paper</span>
                         </a>
-                        <!-- TODO(public-url): replace with the public MobileWorld-Safety repo URL -->
                         <a href="https://github.com/Tongyi-MAI/MobileWorld-Safety" class="button is-small is-dark"
                             target="_blank">
                             <span class="icon"><i class="fab fa-github"></i></span>
@@ -62,11 +60,16 @@
                                 <div class="dropdown-content cite-dropdown-content">
                                     <div class="dropdown-item">
                                         <p class="is-size-7 has-text-weight-semibold mb-2">BibTeX</p>
-                                        <pre class="cite-bibtex"><code>@misc{mobileworldsafety2026,
-      title={MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents},
-      author={MobileWorld-Safety Team},
-      year={2026},
-      note={arXiv:2608.17659 (provisional)},
+                                        <pre class="cite-bibtex"><code>@article{zhang2026mobileworldsafety,
+  title   = {{MobileWorld-Safety}: Benchmarking Safe and Compliant Mobile-Use Agents},
+  author  = {Zhang, Gongjie and Zeng, Lanting and Fan, Hang-Yu and Xi, Zuping
+             and Wu, Xinyi and Li, Siquan and Huang, Yihe and Kong, Quyu
+             and Tong, Panrong and Xue, Hui and Zhang, Jianan and Hoi, Steven
+             and Tao, Jialing and Hong, Geng and Wang, Yue},
+  journal = {arXiv preprint arXiv:2612.07271},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.07271},
+  url     = {https://arxiv.org/abs/2612.07271}
 }</code></pre>
                                         <button class="button is-small is-fullwidth mt-2" id="copy-cite-btn">
                                             <span class="icon"><i class="fas fa-copy"></i></span>
@@ -214,7 +217,6 @@
         <div class="content has-text-centered">
             <p>
                 <strong>MobileWorld-Safety Team</strong> &middot;
-                <!-- TODO(public-url): replace with the public MobileWorld-Safety repo URL -->
                 <a href="https://github.com/Tongyi-MAI/MobileWorld-Safety">GitHub</a> &middot;
                 <a href="index.html">Leaderboard</a>
             </p>
@@ -407,7 +409,6 @@
                 if (Math.abs(video.currentTime - targetTime) < 0.01) {
                     return video;
                 }
-                await waitBuffered(video, targetTime);
                 await seekOnce(video, targetTime);
                 if (Math.abs(video.currentTime - targetTime) >= 0.5) {
                     // Seek was clamped (target not buffered yet): wait and retry.
