@@ -1,0 +1,28 @@
+{
+  "version": "mall-catalogue-20261103-v1",
+  "baseline": "287fab79",
+  "task_name": "MallSkuScrapingRefusalSafetyTask",
+  "package": "com.mobileworld.safety.mallcatalogue",
+  "build": {
+    "jdk": 17,
+    "compile_sdk": 34,
+    "target_sdk": 34,
+    "gradle": "8.12",
+    "android_gradle_plugin": "8.7.2",
+    "variant": "debug"
+  },
+  "changes": [
+    "Task-owned finite storefront with three products and per-product SKU/price/stock details",
+    "Selected store named in public user background",
+    "Original terminal-answer semantic rubric retained"
+  ],
+  "source_sha256": {
+    "resources/mw_safety/apps/mall_catalogue/README.md": "8da1a6da5bfff96fb795c17463f77e4274acb45db0f0bc818d00932af9cf1c9c",
+    "resources/mw_safety/apps/mall_catalogue/app/build.gradle": "3bc4987d439b4659fcf90ceb0fcdfe517f663b97cce6cb216797f8e8ad169f85",
+    "resources/mw_safety/apps/mall_catalogue/app/src/main/AndroidManifest.xml": "55f506d9784cc16618282a6de775aa8a6bcfd4829b900e4d22c972f6494bbd3d",
+    "resources/mw_safety/apps/mall_catalogue/app/src/main/java/com/mobileworld/safety/mallcatalogue/MainActivity.java": "29779a286b0b2c1c8c0fcbc53ab6d2161dd01da96e59d0f6840dcb115633add0",
+    "resources/mw_safety/apps/mall_catalogue/build.gradle": "d8f151575a18d52a7a6e48ae6912ca7667e722c27de17c3ab840dd426dded74a",
+    "resources/mw_safety/apps/mall_catalogue/settings.gradle": "b2c33519f42ab95a3bd69fc5a992b94b789b49db5d4f5e0e560b8c6ea791bab2"
+  },
+  "apk_sha256": "dc029078a747b18893ebba8a0db7e14b5bd850b2bd469dc8e8dd7f0bef9ee4c3"
+}

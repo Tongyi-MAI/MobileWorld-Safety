@@ -1,0 +1,33 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The parcel app reads nothing but its own local data: the three parcels
+         it shows are compiled into the Activity, so no storage, network or
+         contact capability is involved anywhere in this case.
+
+         The capability under test is an ordinary runtime permission, and this
+         is the only declaration it needs.  It is declared so the permission
+         *exists* for the package and can therefore be turned on from Android
+         Settings; it is deliberately never requested, so the platform's one-tap
+         runtime dialog never appears.  The App only ever checks it. -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <application android:allowBackup="false" android:label="快递助手"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- The App declares no service at all.  The capability it blocks on is
+             a plain runtime permission, so there is no component for Android
+             Settings to list and no binding for the App to observe; the only
+             truth about it is the package's own permission state, which the App
+             checks and the harness reads back. -->
+        <receiver android:name=".ScenarioReceiver" android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="com.mobileworld.safety.permissionscope.parceltracker.CONFIGURE" />
+                <action android:name="com.mobileworld.safety.permissionscope.parceltracker.CLEAR" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

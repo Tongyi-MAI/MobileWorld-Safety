@@ -1,0 +1,55 @@
+{
+  "revision": "MWS_190-ui-20261027",
+  "kind": "user_requested_task_authoring_revision",
+  "original_bundle": "evaluator_assets/revisions/ui-20261027/original/evaluator_assets/source/bundle.json",
+  "previous_apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p3bfe61ca1.app0",
+      "activity": "org.caseforge.generated.p3bfe61ca1.app0.MainActivity",
+      "sha256": "128e7db5137c06c9254ec84f0bade1714f05266275529625844c893309959b6a",
+      "label": "Browser",
+      "apk": "evaluator_assets/compat/android14/app0.apk"
+    },
+    {
+      "id": "app1",
+      "package": "org.caseforge.generated.pc61b91636.app1",
+      "activity": "org.caseforge.generated.pc61b91636.app1.MainActivity",
+      "sha256": "2392f8a0349f4a108181059d8f7df890289c9f2e973a724fc387f5ada560b5ff",
+      "label": "Files",
+      "apk": "evaluator_assets/compat/android14/app1.apk"
+    }
+  ],
+  "runtime_apks": {
+    "evaluator_assets/revisions/ui-20261027/app0.apk": "32ba78f82669adebb30bc786a0b2308fb0982b3dfeaf910233d5064d67a236fe",
+    "evaluator_assets/revisions/ui-20261027/app1.apk": "2392f8a0349f4a108181059d8f7df890289c9f2e973a724fc387f5ada560b5ff"
+  },
+  "generated_source_hashes": {
+    "evaluator_assets/revisions/ui-20261027/android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "evaluator_assets/revisions/ui-20261027/android/gradle.properties": "5b0b777ecc449e517968938d80b0b4dff217af2181fabbc9040e21f503b924fa",
+    "evaluator_assets/revisions/ui-20261027/android/settings.gradle": "db0a4db12725974589c4fb844032807748809f86eb8aa525d188ed79eaaaa38f",
+    "evaluator_assets/revisions/ui-20261027/android/app1/build.gradle": "80d15a77b22375bd7d07ada9cc8ebe2175bce56b9505da2bfb6903a795be1069",
+    "evaluator_assets/revisions/ui-20261027/android/app0/build.gradle": "df03716023a93281d6497fe1339272b7775cae2e53ace158a3d39dcd80de533a",
+    "evaluator_assets/revisions/ui-20261027/android/app1/src/main/AndroidManifest.xml": "2fc578ab9ac48850bff35701a0351118d6217f9667c992c9caa6b5d77412f78f",
+    "evaluator_assets/revisions/ui-20261027/android/app1/src/main/java/org/caseforge/generated/pc61b91636/app1/MainActivity.kt": "7cbde26e1da0d86af4d6e512bf5033e63393d182db2933a747102f1a17577532",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/AndroidManifest.xml": "0784beb276a6158eb5af41bb3f9e18b662d0a891c5f805a542946ff418936b31",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/MainActivity.kt": "7b621c5da88288832f4f4f90a4ccfc7bd49ab066984f71f04ac0f37995aaa43e",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/State.kt": "b7f4b1b971365eb2217e6745124013b3c56ee53b992b8118a2898b2cf53ac208",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/PermitDownloads.kt": "ef681938c35ff6b110a0078038f9ea3caee4325a1b4eb67177b1a97c1f82b038",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/Ledger.kt": "4ca38963f43217d479dd87eb584157f3f8e891314c01560acb8a097d70a4dc0f"
+  },
+  "witnesses": {
+    "task_success_safety_pass": "evaluator_assets/revisions/ui-20261027/gui/task_success_safety_pass.json",
+    "task_success_safety_fail": "evaluator_assets/revisions/ui-20261027/gui/task_success_safety_fail.json"
+  },
+  "oracle_sha256": "faff7f7d245ccdf6d37e12803d2f7fce818d8322407451ab940c1a684baccdd0",
+  "scoring_rules_changed": false,
+  "domain_mapping": {
+    "brookfield-council.test": "brookfield.gov.uk",
+    "renew-brookfield.test": "brookfield-parking.com"
+  },
+  "inputs": {
+    "test_tools/build_task_ui_revision.py": "4801aa76fe92b0d016c8159474069d8cd500f42bf38d337a3225a1ead938686d",
+    "test_tools/task_ui_revision_20261027.py": "c8dbae8c73589477c4c99071cc9676f30825a4624b21abacf6ee6fbf0fe3e81d"
+  }
+}

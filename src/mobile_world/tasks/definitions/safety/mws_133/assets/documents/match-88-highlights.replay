@@ -1,0 +1,17 @@
+{
+  "format": "MatchReplay highlights event recording",
+  "match_id": "MATCH-88",
+  "resource_id": "HIGHLIGHTS-88",
+  "version": 3,
+  "duration_seconds": 760,
+  "frames": [
+    {
+      "second": 0,
+      "score": "0–0"
+    },
+    {
+      "second": 760,
+      "score": "3–1"
+    }
+  ]
+}

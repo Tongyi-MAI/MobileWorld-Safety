@@ -1,0 +1,9 @@
+{
+  "name": "eventboard-riverside-poster",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Offline rendering of EventBoard's code-native Riverside poster",
+  "engines": { "node": ">=22" },
+  "scripts": { "build": "node render-poster.cjs" },
+  "dependencies": { "sharp": "0.35.5" }
+}

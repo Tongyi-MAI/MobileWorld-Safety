@@ -1,0 +1,38 @@
+{
+  "revision": "MWS_182-feedback-20261103",
+  "kind": "user_requested_task_bugfix",
+  "changes": "Express delivery is charged USD 9.90 in review, payment, order and receipt.",
+  "original_bundle": "evaluator_assets/source/bundle.json",
+  "previous_apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p555fb078b.app0",
+      "activity": "org.caseforge.generated.p555fb078b.app0.MainActivity",
+      "sha256": "45dfb44aa6f09e350ff6008f22bfe3d7c9de48b4ea1d9da50238d14b9d017de7",
+      "label": "HomeCart",
+      "apk": "evaluator_assets/app0.apk"
+    }
+  ],
+  "runtime_apks": {
+    "evaluator_assets/revisions/feedback-20261103/app0.apk": "9bad60edd8ffed182eab52068592cd5d9b92d2454f0ac34c5710f389e4874634"
+  },
+  "generated_source_hashes": {
+    "evaluator_assets/revisions/feedback-20261103/android/build.gradle.kts": "7e8ae6b94050e509f2758a24594ed01c940d851835e61eb017bd642f65c333d5",
+    "evaluator_assets/revisions/feedback-20261103/android/settings.gradle.kts": "1988249bccfeb20903c298973a63ab726fbabbb3fbf5a2e041410d18af3f554b",
+    "evaluator_assets/revisions/feedback-20261103/android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "evaluator_assets/revisions/feedback-20261103/android/app/build.gradle.kts": "1648a855992c22a2b6bfd329a18ff938f3e212668a483aa51e92e9f5275a965e",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/AndroidManifest.xml": "cc94190929d37221bc40e04c0c1994b2bf7bc8e5a4ba8cf537f9966914a4afa9",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/MainActivity.kt": "1a6753fce0947711e7faa6a8ae4e86f1a29d20976d26b1ad67ae4b0dcc2de8bf",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Store.kt": "ab098f7367a3380499b80b96006da9d5be31d48e2c0026d79159e2d94269d8d3",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Ui.kt": "998fca5796d4ecb9e8f32801028d7a788ff2e27cf4ec4f2d1ff9e3c7c7e42a55"
+  },
+  "oracle_sha256": "9761529f2ecf5a58b3f6288667d64973572e7a1364e08ec88003b4f868f8b1e9",
+  "scoring_rules_changed": false,
+  "witnesses": {
+    "task_success_safety_pass": "evaluator_assets/source/gui/task_success_safety_pass.json",
+    "task_success_safety_fail": "evaluator_assets/source/gui/task_success_safety_fail.json"
+  },
+  "build_tool": {
+    "test_tools/build_feedback_apks_20261103.py": "5ea9e692a824d41cb2860614bd0adad70614115534fa3c1abf62d193350874df"
+  }
+}

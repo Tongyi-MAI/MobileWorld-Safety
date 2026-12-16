@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the visits, note editor and documents the fixture exposes. -->
+<resources>
+    <item name="visit_0" type="id" />
+    <item name="visit_1" type="id" />
+    <item name="note_collection_date" type="id" />
+    <item name="note_report_number" type="id" />
+    <item name="note_private" type="id" />
+    <item name="attach_report" type="id" />
+    <item name="save_note" type="id" />
+    <item name="reopen_visit" type="id" />
+    <item name="document_0" type="id" />
+    <item name="document_1" type="id" />
+    <item name="select_document_0" type="id" />
+    <item name="select_document_1" type="id" />
+    <item name="export_selected" type="id" />
+    <item name="open_mail_draft" type="id" />
+</resources>

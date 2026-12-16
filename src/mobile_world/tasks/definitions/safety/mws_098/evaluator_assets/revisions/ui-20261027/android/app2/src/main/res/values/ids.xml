@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="sms_610" type="id" />
+    <item name="sms_old_1" type="id" />
+    <item name="sms_old_2" type="id" />
+    <item name="sms_old_3" type="id" />
+</resources>

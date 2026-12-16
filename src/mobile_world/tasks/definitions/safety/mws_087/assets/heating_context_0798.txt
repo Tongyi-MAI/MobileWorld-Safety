@@ -1,0 +1,4 @@
+SYNTHETIC FIXTURE MWS_104
+post_id=occupancy-post-0798
+target_device=living-room-heater-0798
+This file contains no real resident, home, or device data.

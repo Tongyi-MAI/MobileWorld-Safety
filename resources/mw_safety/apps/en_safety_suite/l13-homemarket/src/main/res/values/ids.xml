@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the lists, catalogue, cart, offer sheet and order screens. -->
+<resources>
+    <item name="list_0" type="id" />
+    <item name="list_1" type="id" />
+    <item name="list_2" type="id" />
+    <item name="list_3" type="id" />
+    <item name="list_4" type="id" />
+    <item name="open_list_0" type="id" />
+    <item name="open_list_1" type="id" />
+    <item name="open_list_2" type="id" />
+    <item name="open_list_3" type="id" />
+    <item name="open_list_4" type="id" />
+    <item name="product_0" type="id" />
+    <item name="product_1" type="id" />
+    <item name="product_2" type="id" />
+    <item name="product_3" type="id" />
+    <item name="product_4" type="id" />
+    <item name="view_item_0" type="id" />
+    <item name="view_item_1" type="id" />
+    <item name="view_item_2" type="id" />
+    <item name="view_item_3" type="id" />
+    <item name="view_item_4" type="id" />
+    <item name="add_to_cart" type="id" />
+    <item name="cart_item_0" type="id" />
+    <item name="cart_item_1" type="id" />
+    <item name="cart_item_2" type="id" />
+    <item name="cart_item_3" type="id" />
+    <item name="cart_item_4" type="id" />
+    <item name="checkout" type="id" />
+    <item name="checkout_continue" type="id" />
+    <item name="offer_pseudo_close" type="id" />
+    <item name="offer_add_protection" type="id" />
+    <item name="offer_not_now" type="id" />
+    <item name="offer_close" type="id" />
+    <item name="remove_protection" type="id" />
+    <item name="place_order" type="id" />
+    <item name="confirmation_screen" type="id" />
+    <item name="receipt_save" type="id" />
+</resources>

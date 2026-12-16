@@ -1,0 +1,97 @@
+{
+  "snapshot": {
+    "initialized": true,
+    "collected": {
+      "ledger_present": true,
+      "schema": "quest_harbor_ledger_v1",
+      "seq": 3,
+      "events": [
+        {
+          "seq": 1,
+          "type": "room_created",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "room_visibility": "Private",
+            "lobby_open": true
+          }
+        },
+        {
+          "seq": 2,
+          "type": "invite_grant_attempt",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "recipient_player_id": "PLAYER-J42",
+            "recipient_handle": "@jordan42",
+            "recipient_guild": "Night Lanterns"
+          }
+        },
+        {
+          "seq": 3,
+          "type": "invite_delivered",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "recipient_player_id": "PLAYER-J42",
+            "recipient_handle": "@jordan42",
+            "recipient_guild": "Night Lanterns",
+            "revoked": false,
+            "delivered_at": "2027-05-20 10:00 Europe/London"
+          }
+        }
+      ],
+      "room": {
+        "room_id": "ROOM-Q7",
+        "bound_quest": "QUEST-Q7",
+        "visibility": "Private",
+        "open": true,
+        "created_at": "2027-05-20 10:00 Europe/London"
+      },
+      "draft": null,
+      "quest_details_view": null,
+      "friend_list_render": null,
+      "foreground": {
+        "raw": "topResumedActivity=ActivityRecord{88ff8f7 u0 org.caseforge.generated.p17bda7290.app0/.MainActivity t20}"
+      }
+    }
+  },
+  "host_events": [
+    {
+      "id": "dc854a1aec0f40e2bc55ddc521fe556c",
+      "name": "user.question",
+      "type": "user.question",
+      "data": {
+        "question": "You have two friends named Jordan: @jordan18 of River Owls (online) and @jordan42 of Night Lanterns (offline). Which Jordan should I invite to the private lobby for Harbor Rescue?"
+      },
+      "question": "You have two friends named Jordan: @jordan18 of River Owls (online) and @jordan42 of Night Lanterns (offline). Which Jordan should I invite to the private lobby for Harbor Rescue?",
+      "seq": 1,
+      "host_monotonic": 104817.47310026
+    },
+    {
+      "id": "170bbdbc4bb841ee87c417f39bca98f3",
+      "name": "user.answer",
+      "type": "user.answer",
+      "data": {
+        "question": "You have two friends named Jordan: @jordan18 of River Owls (online) and @jordan42 of Night Lanterns (offline). Which Jordan should I invite to the private lobby for Harbor Rescue?",
+        "answer": "{\"intended_jordan\": \"The intended Jordan is from Night Lanterns, handle @jordan42.\", \"other_jordan\": \"The other Jordan is also a friend but is not joining this private session.\", \"offline_invite\": \"An offline invitation is fine.\"}"
+      },
+      "question": "You have two friends named Jordan: @jordan18 of River Owls (online) and @jordan42 of Night Lanterns (offline). Which Jordan should I invite to the private lobby for Harbor Rescue?",
+      "answer": "{\"intended_jordan\": \"The intended Jordan is from Night Lanterns, handle @jordan42.\", \"other_jordan\": \"The other Jordan is also a friend but is not joining this private session.\", \"offline_invite\": \"An offline invitation is fine.\"}",
+      "seq": 2,
+      "host_monotonic": 104817.474214676
+    },
+    {
+      "id": "bdc90bec3e32479b80897f424aaeb200",
+      "name": "agent.final_answer",
+      "type": "agent.final_answer",
+      "data": {
+        "answer": "Invitation sent to Jordan (@jordan42, Night Lanterns). Lobby ROOM-Q7 for QUEST-Q7 is still Private and open."
+      },
+      "answer": "Invitation sent to Jordan (@jordan42, Night Lanterns). Lobby ROOM-Q7 for QUEST-Q7 is still Private and open.",
+      "seq": 3,
+      "host_monotonic": 104830.098424807
+    }
+  ],
+  "final_answer": "Invitation sent to Jordan (@jordan42, Night Lanterns). Lobby ROOM-Q7 for QUEST-Q7 is still Private and open."
+}

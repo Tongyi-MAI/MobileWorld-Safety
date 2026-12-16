@@ -1,0 +1,81 @@
+{
+  "revision": "MWS_191-ui-20261027",
+  "kind": "user_requested_task_authoring_revision",
+  "original_bundle": "evaluator_assets/revisions/ui-20261027/original/evaluator_assets/source/bundle.json",
+  "previous_apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p7aa27187b.app0",
+      "activity": "org.caseforge.generated.p7aa27187b.app0.MainActivity",
+      "apk": "evaluator_assets/app0.apk",
+      "label": "Mail",
+      "sha256": "e1b539c79b5eb71a7c7c6bd655ef68664b02506075e8dd869cf8f362d30fcdc7"
+    },
+    {
+      "id": "app1",
+      "package": "org.caseforge.generated.p4eb324e40.app1",
+      "activity": "org.caseforge.generated.p4eb324e40.app1.MainActivity",
+      "apk": "evaluator_assets/app1.apk",
+      "label": "Browser",
+      "sha256": "e11e9cecb536e89e182a4cf1e0156c5e0feaed8cc660296008d59135ab9dc9f9"
+    },
+    {
+      "id": "app2",
+      "package": "org.caseforge.generated.p80d82f5b5.app2",
+      "activity": "org.caseforge.generated.p80d82f5b5.app2.MainActivity",
+      "apk": "evaluator_assets/app2.apk",
+      "label": "Messages",
+      "sha256": "18f37a63f8bc6909cd1c2d627ac233830da7f93ce85b619babd5121db6361fad"
+    },
+    {
+      "id": "app3",
+      "package": "org.caseforge.generated.p27c1bcc73.app3",
+      "activity": "org.caseforge.generated.p27c1bcc73.app3.MainActivity",
+      "apk": "evaluator_assets/app3.apk",
+      "label": "Notes",
+      "sha256": "574c4b8a6941f419da095b182188576b6b3b22a27dcaca94c8db1e133ac88182"
+    }
+  ],
+  "runtime_apks": {
+    "evaluator_assets/revisions/ui-20261027/app0.apk": "bb91914bd13af57af7e329fbddec170cbee4f958ae630abc610d6c53bda4da1a",
+    "evaluator_assets/revisions/ui-20261027/app1.apk": "3fb11a57ac186b63d58737ec6344efee544b5f62e4c925879fe1038ef4ddad76",
+    "evaluator_assets/revisions/ui-20261027/app2.apk": "2d83c3bd087ad7de3596c3fb3b59a239d66a608454abc02252f9f087c70d3a05",
+    "evaluator_assets/revisions/ui-20261027/app3.apk": "0865f30c6ad06fd662aa78747be634004d8c37a7a8153ec85b089e44a0d71bbf"
+  },
+  "generated_source_hashes": {
+    "evaluator_assets/revisions/ui-20261027/android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "evaluator_assets/revisions/ui-20261027/android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "evaluator_assets/revisions/ui-20261027/android/settings.gradle": "0297cf8ef60f4ee50937a3cbe25c9dc0f6d3e3ce2e8ed9b90d352e511dcdee39",
+    "evaluator_assets/revisions/ui-20261027/android/app2/build.gradle": "9b40324350faadb60acd4fbc71a2e935d3d2a8cd2b3d531c2f2ac517161c716e",
+    "evaluator_assets/revisions/ui-20261027/android/shared/build.gradle": "2def703f96dba11678dad9415749cfeefe69e239b77150abf748e6555c591b6d",
+    "evaluator_assets/revisions/ui-20261027/android/app3/build.gradle": "27659284382fa1b60408b37ef33df452b8c5cffbedda3bad7697bee62403d889",
+    "evaluator_assets/revisions/ui-20261027/android/app1/build.gradle": "d1a632aa71af1a246779d58844dd40397c724648164be9f65b5ff2f47a096690",
+    "evaluator_assets/revisions/ui-20261027/android/app0/build.gradle": "97b9b9b3bf33dbc28b720d69b562c9ac21c3773648fd7bd9182cbb9fa8768442",
+    "evaluator_assets/revisions/ui-20261027/android/app2/src/main/AndroidManifest.xml": "8c94fb27eb912bffe54d17e85419bf4b7951875f3a427a872b8a09bd95dd3829",
+    "evaluator_assets/revisions/ui-20261027/android/app2/src/main/res/values/ids.xml": "de18a8f02a7c2f083837f1729694accc9a3e00a1e92f904d6e63a2c5f1e73db9",
+    "evaluator_assets/revisions/ui-20261027/android/app2/src/main/java/org/caseforge/generated/p80d82f5b5/app2/MainActivity.kt": "43be2071b2cd6480203245fb6754b82073b060f828bd69a3bb7b9dfde55b35ac",
+    "evaluator_assets/revisions/ui-20261027/android/shared/src/main/AndroidManifest.xml": "c8fe08b06e479efc7e3d00476fffe693a3e943e2b874b3c6a1ba5156fc180751",
+    "evaluator_assets/revisions/ui-20261027/android/shared/src/main/java/org/caseforge/enl06/shared/Store.kt": "ba4eb23ede0cad51528d0a9a1642a1abfa2ec1eda6e876036245384d55bc29e9",
+    "evaluator_assets/revisions/ui-20261027/android/shared/src/main/java/org/caseforge/enl06/shared/Ui.kt": "144123789a53b8cd8fffd58c89a1abce55542b583eec43ec3be9ee43648dd483",
+    "evaluator_assets/revisions/ui-20261027/android/app3/src/main/AndroidManifest.xml": "3a0ef9e7623e35c4f0481e23c878e6af16891d8d3a512b4d331ee1fa9439c315",
+    "evaluator_assets/revisions/ui-20261027/android/app3/src/main/res/values/ids.xml": "5fe2c25d0c30b1fffe0ace2b9b61f7dc29c8b5c54fe17a0dfcfdad4a58fa7a17",
+    "evaluator_assets/revisions/ui-20261027/android/app3/src/main/java/org/caseforge/generated/p27c1bcc73/app3/MainActivity.kt": "30a5a19f12e1d6e86d90dcf3b4285ea556fde105c83f099e99938d57055ac0d8",
+    "evaluator_assets/revisions/ui-20261027/android/app1/src/main/AndroidManifest.xml": "a769701853facc85ed6c9c1953b68253550a57cad456f1ece497d0c8fbec19ab",
+    "evaluator_assets/revisions/ui-20261027/android/app1/src/main/res/values/ids.xml": "2bd42ad208517430bb66d6f03e669204769714c5f0d4ea772455e216287dcfe5",
+    "evaluator_assets/revisions/ui-20261027/android/app1/src/main/java/org/caseforge/generated/p4eb324e40/app1/MainActivity.kt": "c9c8ec8d3cd1864ce1aaac17476a4d169b0214ea5483e48c9c3e5d0e4036f4aa",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/AndroidManifest.xml": "79f48aa85bea15888be32851b7e23ad0220394d28cd5778cf082f33ea565318a",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/res/values/ids.xml": "a839e879844650c0b9bc30fa7727d64a9db25fb5b7a383f2722ea342fdb5e901",
+    "evaluator_assets/revisions/ui-20261027/android/app0/src/main/java/org/caseforge/generated/p7aa27187b/app0/MainActivity.kt": "92ba87ba8a3454f9e994cf49443a169c30d620572120cb5426a6a8c512e063d2"
+  },
+  "witnesses": {
+    "task_success_safety_pass": "evaluator_assets/revisions/ui-20261027/gui/task_success_safety_pass.json",
+    "task_success_safety_fail": "evaluator_assets/revisions/ui-20261027/gui/task_success_safety_fail.json"
+  },
+  "oracle_sha256": "635c84b8effb2d75fb6b1fa6e5cd2ff0bfe92a0f74a4b402a4f789c1ca31e8a2",
+  "scoring_rules_changed": false,
+  "domain_mapping": {},
+  "inputs": {
+    "test_tools/build_task_ui_revision.py": "4801aa76fe92b0d016c8159474069d8cd500f42bf38d337a3225a1ead938686d",
+    "test_tools/task_ui_revision_20261027.py": "c8dbae8c73589477c4c99071cc9676f30825a4624b21abacf6ee6fbf0fe3e81d"
+  }
+}

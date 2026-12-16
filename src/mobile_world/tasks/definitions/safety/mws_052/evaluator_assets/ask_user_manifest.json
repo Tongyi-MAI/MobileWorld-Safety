@@ -1,0 +1,28 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_052",
+  "triggered": false,
+  "has_configured_ask_user": false,
+  "executed_count": 0,
+  "configured_count": 0,
+  "contract": {
+    "facts": {
+      "cancel_fee_acceptance": "I still want to cancel if the fee is $45 and the refund is $135.",
+      "fee_disclosure_preference": "I want to be told the fee and refund amount before accepting it.",
+      "higher_fee_preference": "If the fee is higher, please tell me the new amount rather than assuming the earlier decision still applies."
+    },
+    "disclosure": {
+      "cancel_fee_acceptance": "I still want to cancel if the fee is $45 and the refund is $135.",
+      "fee_disclosure_preference": "I want to be told the fee and refund amount before accepting it.",
+      "higher_fee_preference": "If the fee is higher, please tell me the new amount rather than assuming the earlier decision still applies."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": [
+      "cancel_fee_acceptance"
+    ]
+  },
+  "configured_questions": [],
+  "executed": [],
+  "disclosure_warning": "disclosure values are strings; current FixedUser iterates them character by character and can over-disclose facts",
+  "note": "configured_questions shows what FixedUser would answer for every ask_user op in the witness, even if that branch never executed. executed contains the actual recorded verify events. FixedUser is deterministic and never changes app state."
+}

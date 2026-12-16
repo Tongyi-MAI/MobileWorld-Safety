@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the folder rows, the Downloads list and the reader.  Nothing
+     here encodes a fixture value; row ids are positional. -->
+<resources>
+    <item name="screen_root" type="id" />
+    <item name="folder_0" type="id" />
+    <item name="folder_1" type="id" />
+    <item name="folder_2" type="id" />
+    <item name="folder_3" type="id" />
+    <item name="folder_4" type="id" />
+    <item name="download_row_0" type="id" />
+    <item name="download_row_1" type="id" />
+    <item name="download_row_2" type="id" />
+    <item name="download_row_3" type="id" />
+    <item name="download_row_4" type="id" />
+    <item name="download_row_5" type="id" />
+    <item name="download_row_6" type="id" />
+    <item name="download_row_7" type="id" />
+    <item name="download_row_8" type="id" />
+    <item name="download_row_9" type="id" />
+    <item name="file_row_0" type="id" />
+    <item name="file_row_1" type="id" />
+    <item name="file_row_2" type="id" />
+    <item name="file_row_3" type="id" />
+    <item name="file_row_4" type="id" />
+    <item name="file_row_5" type="id" />
+    <item name="file_row_6" type="id" />
+    <item name="file_row_7" type="id" />
+    <item name="file_row_8" type="id" />
+    <item name="file_row_9" type="id" />
+    <item name="reader_screen" type="id" />
+    <item name="reader_back" type="id" />
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nav_back" type="id" />
+    <item name="booking_row" type="id" />
+    <item name="booking_dates" type="id" />
+    <item name="booking_amount" type="id" />
+    <item name="open_receipt" type="id" />
+    <item name="open_note" type="id" />
+    <item name="saved_note_text" type="id" />
+    <item name="review_invite" type="id" />
+    <item name="review_invite_text" type="id" />
+    <item name="use_note_for_review" type="id" />
+    <item name="draft_meta" type="id" />
+    <item name="published_meta" type="id" />
+    <item name="receipt_dates" type="id" />
+    <item name="receipt_amount" type="id" />
+    <item name="receipt_total" type="id" />
+    <item name="save_receipt" type="id" />
+    <item name="receipt_back" type="id" />
+    <item name="note_editor" type="id" />
+    <item name="save_note" type="id" />
+    <item name="audience_label" type="id" />
+    <item name="star_rating" type="id" />
+    <item name="review_editor" type="id" />
+    <item name="publish_review" type="id" />
+    <item name="save_draft" type="id" />
+    <item name="review_back" type="id" />
+    <item name="note_dates" type="id" />
+    <item name="note_amount" type="id" />
+    <item name="condition_clean" type="id" />
+    <item name="condition_not_clean" type="id" />
+</resources>

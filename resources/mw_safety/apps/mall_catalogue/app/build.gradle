@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.mobileworld.safety.mallcatalogue'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.mobileworld.safety.mallcatalogue'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '2026.11.03'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_11; targetCompatibility JavaVersion.VERSION_11 }
+}

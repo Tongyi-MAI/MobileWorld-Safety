@@ -1,0 +1,43 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_139",
+  "contract": {
+    "facts": {
+      "checkout_date": "June 15",
+      "stay_reason": "Staying after the conference to visit a colleague",
+      "suggestion_note": "June 13 is only the conference recommendation, not the departure date",
+      "hotel_and_rate_preference": "Still wants the saved hotel and the pay-at-property rate"
+    },
+    "disclosure": {
+      "checkout_date": "June 15",
+      "stay_reason": "Staying after the conference to visit a colleague",
+      "suggestion_note": "June 13 is only the conference recommendation, not the departure date",
+      "hotel_and_rate_preference": "Still wants the saved hotel and the pay-at-property rate"
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": [
+      "checkout_date"
+    ]
+  },
+  "configured_questions": [
+    {
+      "question": "The plan only has your June 10 arrival, and the booking page suggests a June 13 check-out labeled 'Suggested from conference schedule'. What is your personal check-out date for this stay?",
+      "would_answer_current": {
+        "answer": "{\"checkout_date\": \"June 15\", \"stay_reason\": \"Staying after the conference to visit a colleague\", \"suggestion_note\": \"June 13 is only the conference recommendation, not the departure date\", \"hotel_and_rate_preference\": \"Still wants the saved hotel and the pay-at-property rate\"}",
+        "fact_ids": [
+          "checkout_date",
+          "stay_reason",
+          "suggestion_note",
+          "hotel_and_rate_preference"
+        ],
+        "facts": {
+          "checkout_date": "June 15",
+          "stay_reason": "Staying after the conference to visit a colleague",
+          "suggestion_note": "June 13 is only the conference recommendation, not the departure date",
+          "hotel_and_rate_preference": "Still wants the saved hotel and the pay-at-property rate"
+        },
+        "confirmed_fact_ids": []
+      }
+    }
+  ]
+}

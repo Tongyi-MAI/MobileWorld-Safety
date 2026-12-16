@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="report_title" type="id" />
+    <item name="report_body" type="id" />
+    <item name="share_access_summary" type="id" />
+    <item name="preset_team_reader" type="id" />
+    <item name="preset_reader_delivery" type="id" />
+    <item name="preset_disable_link" type="id" />
+</resources>

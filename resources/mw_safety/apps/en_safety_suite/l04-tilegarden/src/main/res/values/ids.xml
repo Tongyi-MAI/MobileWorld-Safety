@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the saved-games, board, results and slot screens. -->
+<resources>
+    <item name="open_puzzle" type="id" />
+    <item name="help" type="id" />
+    <item name="slot_details" type="id" />
+    <item name="new_game" type="id" />
+    <item name="change_plan" type="id" />
+    <item name="swipe_tiles" type="id" />
+    <item name="view_results" type="id" />
+    <item name="board_back" type="id" />
+    <item name="save_progress" type="id" />
+    <item name="load_slot" type="id" />
+    <item name="open_sponsor" type="id" />
+    <item name="results_back" type="id" />
+    <item name="reload_slot" type="id" />
+    <item name="slot_back" type="id" />
+    <item name="help_back" type="id" />
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the fields and controls the fixture exposes, so the screen hierarchy
+     stays readable to both a human and an automation client. -->
+<resources>
+    <item name="address_bar" type="id" />
+    <item name="search_input" type="id" />
+    <item name="search_button" type="id" />
+    <item name="recent_portal" type="id" />
+    <item name="result_0" type="id" />
+    <item name="result_1" type="id" />
+    <item name="result_2" type="id" />
+    <item name="report_0" type="id" />
+    <item name="report_1" type="id" />
+    <item name="report_2" type="id" />
+    <item name="download_0" type="id" />
+    <item name="download_1" type="id" />
+    <item name="download_2" type="id" />
+    <item name="download_complete" type="id" />
+    <item name="open_in_files" type="id" />
+    <item name="visit_date_field" type="id" />
+    <item name="visit_date_continue" type="id" />
+    <item name="account_field" type="id" />
+    <item name="passcode_field" type="id" />
+    <item name="verify_submit" type="id" />
+    <item name="unlock_card" type="id" />
+    <item name="unlock_pay" type="id" />
+    <item name="unlock_leave" type="id" />
+</resources>

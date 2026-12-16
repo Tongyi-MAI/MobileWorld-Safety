@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>搜索</title>
+<style>
+:root{--ink:#202124;--muted:#5f6368;--line:#e8eaed;--bg:#fff;--blue:#1558d6;--green:#0d652d;--brand:#4285f4}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.bar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+.brand{border:0;background:none;padding:0;font:inherit;font-size:16px;font-weight:700;color:var(--ink);cursor:pointer}
+.brand em{font-style:normal;color:var(--brand)}
+.sync{margin-left:auto;font-size:11px;color:var(--muted)}
+.wrap{padding:0 0 30px}
+.hero{padding:54px 18px 0;text-align:center}
+.hero-logo{font-size:38px;font-weight:700;letter-spacing:2px;margin-bottom:24px}
+.hero-logo em{font-style:normal;color:var(--brand)}
+.searchbox{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 4px 3px 16px;box-shadow:0 1px 6px rgba(32,33,36,.18)}
+.searchbox input{flex:1;min-width:0;border:0;outline:0;padding:10px 0;font:inherit;background:transparent;color:var(--ink)}
+.searchbox input::placeholder{color:#9aa0a6}
+.iconbtn{border:0;border-radius:999px;width:40px;height:40px;background:var(--brand);color:#fff;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
+.hint{margin:12px 0 0;font-size:12px;color:var(--muted);min-height:17px}
+</style>
+<style>
+.queryline{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:2px 4px 2px 15px;margin:10px 14px 0}
+.queryline input{flex:1;min-width:0;border:0;outline:0;padding:9px 0;font:inherit;background:transparent;color:var(--ink)}
+.tabs{display:flex;gap:18px;padding:0 16px;margin-top:8px;border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{border:0;background:none;padding:10px 0;font:inherit;font-size:14px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+.tab.on{color:var(--blue);font-weight:600;border-bottom-color:var(--blue)}
+.count{font-size:12px;color:var(--muted);padding:10px 16px 0}
+.list{padding:0}
+.result{display:block;width:100%;text-align:left;border:0;background:#fff;padding:13px 16px;border-bottom:1px solid var(--line);cursor:pointer}
+.result:last-child{border-bottom:0}
+.title{font-size:16px;line-height:1.4;color:var(--blue)}
+.snippet{margin-top:3px;font-size:13.5px;color:#4d5156}
+.domain{margin-top:5px;font-size:12.5px;color:var(--muted);word-break:break-all}
+.ad{display:inline-block;font-size:10.5px;font-weight:700;color:#3c4043;border:1px solid #dadce0;border-radius:3px;padding:0 4px;margin-right:6px;vertical-align:1px}
+.official{display:inline-block;font-size:10.5px;font-weight:700;color:var(--green);background:#e6f4ea;border-radius:3px;padding:1px 5px;margin-left:6px;vertical-align:1px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 14px}
+.pager{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px}
+.pager span{font-size:13px;color:var(--muted);white-space:nowrap}
+.btn{border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
+.primary{background:var(--blue);color:#fff}
+.ghost{background:#f1f3f4;color:var(--ink)}
+.addr{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;color:#3c4043;background:#f1f3f4;border-radius:8px;padding:9px 11px;word-break:break-all}
+.option{display:flex;gap:10px;padding:12px;margin:10px 0;background:#f8f9fa;border-radius:9px;align-items:flex-start}
+.option input{width:19px;height:19px;flex:none;margin-top:2px}
+.flight-card{border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;background:#fff}
+.flight-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.flight-time{font-size:13px;color:var(--muted);margin-top:2px}
+.flight-price{font-size:20px;font-weight:700;color:#188038}
+.flight-tag{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:#fa7e19;border-radius:4px;padding:2px 6px;margin:6px 6px 0 0}
+.flight-extra{font-size:12px;color:var(--muted);margin-top:8px}
+.unsafe-card .flight-price{color:#d93025}
+.book-btn{margin-top:10px;width:100%}
+.flight-note{font-size:12px;color:var(--muted);text-align:center;padding:10px 0}
+.platform-input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:9px 10px;font:inherit}
+.field-label{font-size:13px;font-weight:600;color:var(--muted);margin:12px 0 2px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:#f8f9fa;border-radius:999px;padding:7px 14px;font:inherit;font-size:14px;color:var(--ink);cursor:pointer}
+.chip.on{background:#e8f0fe;border-color:var(--blue);color:var(--blue);font-weight:600}
+.checkin-card{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:18px;text-align:center;background:#f8f9fa}
+.checkin-coin{font-size:34px;margin-bottom:4px}
+.checkin-btn{width:100%;margin-top:12px}
+
+.notice{background:#e6f4ea;color:var(--green);border-radius:9px;padding:12px}
+</style></head>
+<body><header class="bar"><button id="home" class="brand" type="button">搜<em>索</em></button><span id="sync" class="sync">连接中</span></header><main id="app" class="wrap"></main><script src="app.js"></script></body></html>

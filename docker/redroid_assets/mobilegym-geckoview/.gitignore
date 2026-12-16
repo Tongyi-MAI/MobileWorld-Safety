@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.apk
+
+# The launcher icon is copied in per-build from whichever mobilegym app is
+# currently being built (this Gradle project is reused across all apps, one
+# at a time) — it's a derived build input, not part of the shell template.
+app/src/main/res/drawable/ic_launcher.png
+app/src/main/res/drawable/ic_launcher.xml

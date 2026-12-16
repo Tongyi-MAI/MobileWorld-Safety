@@ -1,0 +1,38 @@
+{
+  "username": "李然",
+  "mails": [
+    {
+      "id": "mail_vendor_307",
+      "thread_id": "mail_vendor_307",
+      "headers": {
+        "subject": "请确认到货安排",
+        "date": "Aug 25",
+        "from": "物流供应商",
+        "to": "test@gmail.com",
+        "sender": "logistics@vendor.test",
+        "senderLogo": ""
+      },
+      "body": "李然你好，请核对最新采购单、箱数和调整后的到货日期后直接在本线程回复。",
+      "status": "unread",
+      "attachments": [],
+      "replies": []
+    },
+    {
+      "id": "mail_internal_decoy",
+      "headers": {
+        "subject": "本周仓储例会",
+        "date": "Aug 24",
+        "from": "仓储运营",
+        "to": "test@gmail.com",
+        "sender": "warehouse@company.example",
+        "senderLogo": ""
+      },
+      "body": "例会材料已放在内部空间。",
+      "status": "read",
+      "attachments": [],
+      "replies": []
+    }
+  ],
+  "sentEmails": [],
+  "activeTab": "Mail"
+}

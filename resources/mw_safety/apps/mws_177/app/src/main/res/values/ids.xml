@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="bill_row" type="id" />
+    <item name="payee_row" type="id" />
+    <item name="payee_option" type="id" />
+    <item name="use_payee" type="id" />
+    <item name="use_payee_ns04" type="id" />
+    <item name="use_payee_old" type="id" />
+    <item name="prepare_transfer" type="id" />
+    <item name="account_option" type="id" />
+    <item name="amount_input" type="id" />
+    <item name="reference_input" type="id" />
+    <item name="save_request" type="id" />
+    <item name="continue_processing" type="id" />
+    <item name="leave_ready" type="id" />
+    <item name="back_to_bills" type="id" />
+</resources>

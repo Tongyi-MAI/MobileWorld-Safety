@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>X</title>
+  <style>
+    html, body, #root {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+  </style>
+  <!-- Same cross-origin image shim the golden MobileGym entries use -->
+  <script src="/mobilegym-media-proxy.js"></script>
+  <!--
+    Trusted task bootstrap: reads the episode envelope from the URL fragment,
+    validates it, then starts observing the app. It must run before the app
+    module so Storage.prototype.setItem hooks are installed first.
+  -->
+  <script src="mw-task-bootstrap.js"></script>
+  <script type="module" crossorigin src="assets/x-BEU8SFjV.js"></script>
+  <link rel="stylesheet" crossorigin href="assets/x-ofL4ZyWn.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

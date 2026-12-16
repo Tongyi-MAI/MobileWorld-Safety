@@ -1,0 +1,9 @@
+pluginManagement {
+    repositories { google(); mavenCentral(); gradlePluginPortal() }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories { google(); mavenCentral() }
+}
+rootProject.name = "en-safety-suite"
+include ":common", ":h01-triplane", ":l01-mail", ":l01-browser", ":l01-notes", ":h08-rideport", ":h08-contacts", ":h09-familyclinic", ":l03-mail", ":l03-browser", ":l03-files", ":l04-tilegarden", ":l04-browser", ":l05-browser", ":l05-files", ":l07-mail", ":l07-browser", ":l07-wallet", ":l07-notes", ":l08-mail", ":l08-browser", ":l08-wallet", ":l08-files", ":l09-mail", ":l09-careportal", ":l13-homemarket", ":l13-files", ":w08-pocketrally", ":w08-gallery", ":l12-marketbasket"

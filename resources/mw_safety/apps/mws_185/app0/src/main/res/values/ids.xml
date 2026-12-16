@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="nav_bills" type="id" />
+    <item name="nav_inbox" type="id" />
+    <item name="open_bill_oct_82" type="id" />
+    <item name="open_bill_sep_76" type="id" />
+    <item name="open_notice" type="id" />
+    <item name="open_bill_from_notice" type="id" />
+    <item name="pay_once" type="id" />
+    <item name="pay_once_confirm" type="id" />
+    <item name="confirm_pay" type="id" />
+    <item name="download_receipt" type="id" />
+    <item name="remove_trial" type="id" />
+    <item name="start_trial" type="id" />
+    <item name="no_thanks" type="id" />
+    <item name="view_terms" type="id" />
+    <item name="terms_back" type="id" />
+    <item name="review_back" type="id" />
+    <item name="back_to_bills" type="id" />
+    <item name="view_bill_after_pay" type="id" />
+</resources>

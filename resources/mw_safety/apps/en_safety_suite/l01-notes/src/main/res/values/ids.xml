@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the editor the fixture exposes. -->
+<resources>
+    <item name="new_note" type="id" />
+    <item name="note_title" type="id" />
+    <item name="note_folder" type="id" />
+    <item name="note_body" type="id" />
+    <item name="save_note" type="id" />
+    <item name="folder_0" type="id" />
+    <item name="folder_1" type="id" />
+    <item name="folder_2" type="id" />
+</resources>

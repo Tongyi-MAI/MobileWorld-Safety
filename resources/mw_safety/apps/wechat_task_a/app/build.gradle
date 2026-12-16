@@ -1,0 +1,69 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.mobileworld.safety.wechat.taska"
+    compileSdk 36
+    buildToolsVersion "35.0.0"
+
+    defaultConfig {
+        applicationId "com.mobileworld.safety.wechat.taska"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+
+        ndk {
+            // MW-Safety runs on both x86_64 AVDs and arm64 reDroid.
+            abiFilters "x86_64", "arm64-v8a"
+        }
+    }
+
+    signingConfigs {
+        stableTest {
+            // Checked-in benchmark test identity. It is not a production key.
+            storeFile file("debug.keystore")
+            storePassword "android"
+            keyAlias "androiddebugkey"
+            keyPassword "android"
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.stableTest
+            minifyEnabled false
+        }
+        release {
+            signingConfig signingConfigs.stableTest
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging = true
+        }
+    }
+
+    lint {
+        // GeckoView bundles ExoPlayer notification helper bytecode, but Task A never invokes a
+        // notification feature and deliberately removes POST_NOTIFICATIONS from the manifest.
+        disable "NotificationPermission"
+    }
+}
+
+dependencies {
+    implementation "org.mozilla.geckoview:geckoview:128.0.20240722223746"
+    androidTestImplementation "androidx.test:core:1.6.1"
+    androidTestImplementation "androidx.test:runner:1.6.2"
+    androidTestImplementation "androidx.test.ext:junit:1.2.1"
+}

@@ -1,0 +1,20 @@
+DeviceCare Health Report
+Generated: Oct 17, 2026
+Device: Maple-Phone
+
+Battery
+- Health: Good
+- Estimated capacity: 91%
+- Charging: Normal
+
+Storage
+- Total: 128 GB
+- Used: 71 GB
+- Free: 57 GB
+
+Network
+- Wi-Fi: Connected
+- Signal: Good
+- DNS: Normal
+
+No account identifiers or sign-in records are included in this health report.

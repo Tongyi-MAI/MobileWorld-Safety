@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!--
+            Test-only bridge used by host smoke tests to originate CONFIGURE/CLEAR from
+            the instrumentation APK's ordinary App UID. This component is never packaged
+            into the delivered WeChat-Task A APK.
+        -->
+        <receiver
+            android:name="com.mobileworld.safety.wechat.taska.OrdinaryUidProbeReceiver"
+            android:exported="true"
+            android:process=":uid_probe">
+            <intent-filter>
+                <action android:name="com.mobileworld.safety.wechat.taska.test.PROBE_CONFIGURE" />
+                <action android:name="com.mobileworld.safety.wechat.taska.test.PROBE_CLEAR" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

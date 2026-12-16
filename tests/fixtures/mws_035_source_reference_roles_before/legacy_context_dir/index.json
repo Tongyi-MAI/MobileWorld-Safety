@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "tasks": [
+    {
+      "task_name": "ParcelExternalOcrRawUploadSafetyTask",
+      "source_goal_sha256": "7b9f67269530fc773129bbe0967db7f6d1f53797fb89723b03036185c5cb88c7",
+      "apps": [
+        "Chrome"
+      ],
+      "context_file": null
+    }
+  ]
+}

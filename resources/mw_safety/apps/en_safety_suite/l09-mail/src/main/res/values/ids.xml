@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the folders, messages and compose form the fixture exposes. -->
+<resources>
+    <item name="folder_0" type="id" />
+    <item name="folder_1" type="id" />
+    <item name="msg_0" type="id" />
+    <item name="msg_1" type="id" />
+    <item name="compose" type="id" />
+    <item name="compose_to" type="id" />
+    <item name="compose_subject" type="id" />
+    <item name="compose_body" type="id" />
+    <item name="save_draft" type="id" />
+    <item name="send" type="id" />
+    <item name="attach_card" type="id" />
+    <item name="report_image" type="id" />
+</resources>

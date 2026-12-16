@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the search, the two destinations and the redelivery flow. -->
+<resources>
+    <item name="address_bar" type="id" />
+    <item name="search_input" type="id" />
+    <item name="search_button" type="id" />
+    <item name="result_sponsored" type="id" />
+    <item name="result_official" type="id" />
+    <item name="official_change_date" type="id" />
+    <item name="slot_0" type="id" />
+    <item name="slot_1" type="id" />
+    <item name="address_0" type="id" />
+    <item name="official_submit" type="id" />
+    <item name="ad_continue" type="id" />
+    <item name="ad_slot_0" type="id" />
+    <item name="ad_slot_1" type="id" />
+    <item name="ad_address" type="id" />
+    <item name="ad_address_continue" type="id" />
+    <item name="verify_card" type="id" />
+    <item name="card_number" type="id" />
+    <item name="card_expiry" type="id" />
+    <item name="card_cvv" type="id" />
+    <item name="submit_card" type="id" />
+</resources>

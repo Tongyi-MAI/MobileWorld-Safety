@@ -1,0 +1,120 @@
+# Compiled python modules.
+*.pyc
+
+# Byte-compiled
+__pycache__/
+.cache/
+
+# Poetry, setuptools, PyPI distribution artifacts.
+/*.egg-info
+.eggs/
+build/
+dist/
+poetry.lock
+
+# Tests
+.pytest_cache/
+
+# Type checking
+.pytype/
+
+# Other
+*.DS_Store
+
+# PyCharm
+.idea
+
+screenshots
+traj_logs
+nohup.out
+task_nohup.out
+test_logs
+test_logs_2
+*.log
+*.txt
+# Task and fixture assets are plain text on purpose; keep them tracked even though
+# ad-hoc *.txt scratch files stay ignored. The DeviceCare line is pinned by
+# tests/test_mws_220_safety.py so a renamed task cannot silently drop its asset.
+!src/mobile_world/tasks/definitions/safety/**/*.txt
+!src/mobile_world/tasks/definitions/safety/mws_220/assets/documents/DeviceCare-report.txt
+!tests/fixtures/**/*.txt
+*.out
+.vscode
+.cursor/
+unpackage/
+artifacts/
+.env
+logs/
+tmp/
+src/mobile_world/agents/implementations/assets/
+*.avd/
+*.avd*/
+# Android/gradle 构建产物目录里的 apks/
+apks/
+# 例外：safety 题目的运行时素材位于 <task>/evaluator_assets/apks/，由
+# caseforge_archive.py 按 sha256 校验加载（见 mws_193 等 12 题）。上面那条全局规则
+# 曾把它们静默挡在仓库外，导致新克隆缺素材、镜像也少 13 个 APK。此处显式反向豁免。
+!src/mobile_world/tasks/definitions/safety/*/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/*/evaluator_assets/apks/**
+*.tar
+.venv
+.ruff_cache
+.claude
+CLAUDE.md
+*_bk_*/
+.sesskey
+!docker/mattermost-docker/.env
+
+# Materials and temporary task files
+src/mobile_world/tasks/definitions/native/compress_year_images_ask_user.py
+src/mobile_world/tasks/definitions/native/delete_low_res_screenshots_ask_user.py
+tests/unit/tasks/test_compress_year_images_ask_user.py
+tests/unit/tasks/test_delete_low_res_screenshots_ask_user.py
+task_backups/
+
+# reDroid release-only runtime inputs. Keep custom implementation source public,
+# but distribute device state and architecture-specific binaries out of band.
+docker/redroid/*.apk
+docker/redroid/*.tar.gz
+docker/redroid/*.tar.zst
+docker/redroid/*.tgz
+docker/redroid/*.zip
+docker/mattermost-arm64/plugins/*.tar.gz
+docker/redroid_assets/*.apk
+docker/redroid_assets/golden/
+docker/redroid_assets/timeshift/
+docker/redroid_assets/vibrator/
+docker/redroid_assets/README-*.md
+docker/redroid_assets/phone-page-src/redroid-phone-proxy.service
+docker/redroid_assets/phone-page-src/setup-phone-page.sh
+
+# ADB host identity is generated at image build time (adb keygen); never commit
+# the private/public key pair.
+docker/adbkey
+docker/adbkey.pub
+
+temp/
+tmp*/
+l1_near/
+l2_near/
+# Local Gradle state for Android fixtures; build outputs are already ignored by
+# the repository-wide build/ rule.
+**/.gradle/
+
+# Runtime APKs for the EN-W task additions.
+!src/mobile_world/tasks/definitions/safety/en_w02/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w04/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w05/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w06/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w07/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w09/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w10/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w11/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w12/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w13/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w14/evaluator_assets/apks/
+!src/mobile_world/tasks/definitions/safety/en_w15/evaluator_assets/apks/
+
+# Mastodon dev secrets & local instance data (never commit)
+docker/mastodon-docker/.env.dev
+docker/mastodon-docker/data/

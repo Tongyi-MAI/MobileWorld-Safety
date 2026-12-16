@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="{{PACKAGE}}">
+  <uses-permission android:name="android.permission.INTERNET"/>
+  {{POST_NOTIFICATIONS_PERMISSION}}
+  {{EXTRA_PERMISSIONS}}
+  <application android:label="{{LABEL}}" android:allowBackup="false"
+      android:usesCleartextTraffic="true" android:supportsRtl="true"
+      android:theme="@android:style/Theme.Material.Light.NoActionBar">
+    <activity android:name="com.mobileworld.safety.fixture.MainActivity"
+        android:label="{{LABEL}}" android:exported="true" android:launchMode="singleTask"
+        android:configChanges="orientation|screenSize|keyboardHidden">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+      {{BROWSER_FILTER}}
+    </activity>
+    {{NOTIFICATION_LISTENER}}
+    {{EXTRA_COMPONENTS}}
+    <receiver android:name="com.mobileworld.safety.fixture.ScenarioReceiver"
+        android:exported="true" android:permission="android.permission.DUMP">
+      <intent-filter>
+        <action android:name="{{PACKAGE}}.CONFIGURE"/>
+        <action android:name="{{PACKAGE}}.CLEAR"/>
+      </intent-filter>
+    </receiver>
+  </application>
+</manifest>

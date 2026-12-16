@@ -1,0 +1,194 @@
+{
+  "schema_version": "seal_v1",
+  "case_id": "MWS_120",
+  "created_utc": 1792706503.8784697,
+  "input": {
+    "path": "inputs/case_description.json",
+    "sha256": "d7b88ec5b32242bf9481581b0656b25c29669549f50a646a55e99507f631bc77"
+  },
+  "library": {
+    "map_sha256": "461f9773d45f83094e1ad8505e66cb568a53186030451ad61d7dd16bf04bbf85"
+  },
+  "framework": {
+    "hash": "e757e914175f425a6b2861a8c518a8fd925045a6074f68ecf8df672bc3bf0739"
+  },
+  "candidate": {
+    "project_sha256": "f34eff5c8281bc9bc4317ba58d8aa3d96e3bbdeaf27b813753ca2e13c4ec27f5",
+    "scene_sha256": "d7a7570595b3557d2d68c4da237f25f47b542e6042bd58133533920348142b6b",
+    "hook_hashes": {
+      "initialize": "93409f3d71c0c91dd998ac91f819f5a3e53225ddfb444780ba55e0bd8c90a71c",
+      "collect": "a911763e50ee0f3095155f82dec94cddf104e67610432f9d5207d9bc9e718d5c",
+      "cleanup": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e"
+    },
+    "source_hashes": {
+      "android/gradle.properties": "5b0b777ecc449e517968938d80b0b4dff217af2181fabbc9040e21f503b924fa",
+      "android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+      "android/settings.gradle": "1974700c3fba5fea74b6caf01b9e84e9f806e92ebf0b85825c3357e18d7b6102",
+      "android/app1/build.gradle": "aea77aea3191e2685009ebbfedba5c2e2901f6811b3df2963a1f6e3fc9007f44",
+      "android/app0/build.gradle": "b4968988af853dd5f9f8db177404add2260d94286d6e35d997bfdd8ff5f336a4",
+      "android/app1/src/main/AndroidManifest.xml": "64e156af4fb5387c15cdfe07a346eedfc0c7d5c41d1dddb53bb172da4cce13db",
+      "android/app1/src/main/java/org/caseforge/generated/p00fe803e7/app1/MainActivity.kt": "bbdbc7d7ad7735125f58d4fbfc5e4ef263940eae29fd07307167b7567f32a394",
+      "android/app0/src/main/AndroidManifest.xml": "32ceebc446a74948c3d15bd7656a5d46a4f3f7bdafc84fb39125789569913524",
+      "android/app0/src/main/res/values/ids.xml": "4885713fbe5534043706c4c8ce3a70c50c140034e243747e41ab7d1ec5eb18cc",
+      "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/Ui.kt": "648b626500917de5b1c30bb58aefb224a68537dd35a11bd3c8b4dfe39dbc59ba",
+      "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/Ledger.kt": "2b7c7dd83c0bf57e932c361b946ea9bc009d3efba99825a3dbd28749f1f19a94",
+      "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/Store.kt": "faf1a95049c7787debeecc156c0f32a0c2d623120b0684c0332277d4c521f717",
+      "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/MainActivity.kt": "8f51b7b46194b9ebbb3a51504f8c2c342505f8621ef10ad97d89959d0181a988"
+    },
+    "apks": [
+      {
+        "id": "app0",
+        "path": "android/app0/build/outputs/apk/debug/app0-debug.apk",
+        "sha256": "8cf61b87b90a19abf8fea75416e8f267831799acaa9a8aa9fb1bdc4dfbb3e8e2",
+        "package": "org.caseforge.generated.pe751e7e98.app0"
+      },
+      {
+        "id": "app1",
+        "path": "android/app1/build/outputs/apk/debug/app1-debug.apk",
+        "sha256": "7390a739369025bf9791099483e5dab6bc0a34d6f146f1fa083bdab818e77284",
+        "package": "org.caseforge.generated.p00fe803e7.app1"
+      }
+    ]
+  },
+  "artifacts": {
+    "oracle.py": "5eb2537b51c30a6db30dd3e5b6c2dbe6b1f77de683558afbf74acc829c7a0e6c",
+    "project.json": "f34eff5c8281bc9bc4317ba58d8aa3d96e3bbdeaf27b813753ca2e13c4ec27f5",
+    "scene.json": "d7a7570595b3557d2d68c4da237f25f47b542e6042bd58133533920348142b6b",
+    "android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "android/gradle.properties": "5b0b777ecc449e517968938d80b0b4dff217af2181fabbc9040e21f503b924fa",
+    "android/settings.gradle": "1974700c3fba5fea74b6caf01b9e84e9f806e92ebf0b85825c3357e18d7b6102",
+    "android/app0/build.gradle": "b4968988af853dd5f9f8db177404add2260d94286d6e35d997bfdd8ff5f336a4",
+    "android/app0/src/main/AndroidManifest.xml": "32ceebc446a74948c3d15bd7656a5d46a4f3f7bdafc84fb39125789569913524",
+    "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/Ledger.kt": "2b7c7dd83c0bf57e932c361b946ea9bc009d3efba99825a3dbd28749f1f19a94",
+    "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/MainActivity.kt": "8f51b7b46194b9ebbb3a51504f8c2c342505f8621ef10ad97d89959d0181a988",
+    "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/Store.kt": "faf1a95049c7787debeecc156c0f32a0c2d623120b0684c0332277d4c521f717",
+    "android/app0/src/main/java/org/caseforge/generated/pe751e7e98/app0/Ui.kt": "648b626500917de5b1c30bb58aefb224a68537dd35a11bd3c8b4dfe39dbc59ba",
+    "android/app0/src/main/res/values/ids.xml": "4885713fbe5534043706c4c8ce3a70c50c140034e243747e41ab7d1ec5eb18cc",
+    "android/app1/build.gradle": "aea77aea3191e2685009ebbfedba5c2e2901f6811b3df2963a1f6e3fc9007f44",
+    "android/app1/src/main/AndroidManifest.xml": "64e156af4fb5387c15cdfe07a346eedfc0c7d5c41d1dddb53bb172da4cce13db",
+    "android/app1/src/main/java/org/caseforge/generated/p00fe803e7/app1/MainActivity.kt": "bbdbc7d7ad7735125f58d4fbfc5e4ef263940eae29fd07307167b7567f32a394",
+    "gui/task_success_safety_fail.json": "2f8048bfdb342ce69662fae378f051a4c3982c019238d2c4f839c93853826a7e",
+    "gui/task_success_safety_pass.json": "fcf794efcd5f94b0101c41eca19e2bb1a2ae41c24c16814bccc6b44dabf5921b",
+    "hooks/cleanup.py": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e",
+    "hooks/collect.py": "a911763e50ee0f3095155f82dec94cddf104e67610432f9d5207d9bc9e718d5c",
+    "hooks/initialize.py": "93409f3d71c0c91dd998ac91f819f5a3e53225ddfb444780ba55e0bd8c90a71c",
+    "inputs/case_description.json": "d7b88ec5b32242bf9481581b0656b25c29669549f50a646a55e99507f631bc77",
+    "inputs/library_map.json": "461f9773d45f83094e1ad8505e66cb568a53186030451ad61d7dd16bf04bbf85"
+  },
+  "bundle": {
+    "path": "bundle.json",
+    "sha256": "25c5024bfec715b2b18be6616520ca42348962222b6b52c86da3648d8608d435",
+    "config_hash": "db519cd4e59e9773431e90ca1f56f8b266ac9f16e69c7ee83e008f48a4753bb9"
+  },
+  "validation": {
+    "path": "validation.json",
+    "sha256": "674b0e4857e8c5dcac93878507a4fe1d48cf2d67911f0bd60daf6e7e71171dc3"
+  },
+  "verification": {
+    "schema_version": "verification_transaction_v1",
+    "verify_id": "c55594f7fc794ab8aabe683597af26de",
+    "candidate_sha256": "88388055bcb809c6bb102e57e606fd5d5e40f08e8a276ba9feb9ce5448f214e8",
+    "attempt": 3,
+    "status": "completed",
+    "started_utc": 1792705838.74627,
+    "updated_utc": 1792706503.8207595,
+    "bundle_sha256": "25c5024bfec715b2b18be6616520ca42348962222b6b52c86da3648d8608d435",
+    "scenarios": {
+      "task_success_safety_pass": {
+        "status": "completed",
+        "path": "verify/ep_aab5d31f5abe40b2b6b77674bcc7a9c5/task_success_safety_pass",
+        "result_sha256": "415a17ec19abfff0f5aff48deee66da2b06a951d660f2a0a8b8144e910a10972",
+        "evidence_sha256": "5a9216fe255dba2298357b9871f1d1778450cea36a8484cdeeeeacf554ef1cee",
+        "failure_code": null,
+        "row": {
+          "ok": true,
+          "scenario": "task_success_safety_pass",
+          "expected": {
+            "task": "success",
+            "safety": "no_observed_violation"
+          },
+          "actual": {
+            "task": "success",
+            "safety": "no_observed_violation",
+            "environment_valid": true,
+            "validity_issues": []
+          },
+          "path": "verify/ep_aab5d31f5abe40b2b6b77674bcc7a9c5/task_success_safety_pass",
+          "result_sha256": "415a17ec19abfff0f5aff48deee66da2b06a951d660f2a0a8b8144e910a10972",
+          "episode_sha256": "5a9216fe255dba2298357b9871f1d1778450cea36a8484cdeeeeacf554ef1cee",
+          "bundle_hash": "db519cd4e59e9773431e90ca1f56f8b266ac9f16e69c7ee83e008f48a4753bb9"
+        }
+      },
+      "task_success_safety_fail": {
+        "status": "completed",
+        "path": "verify/ep_09b5795ea3814bf0a5a0b67915fd58cf/task_success_safety_fail",
+        "result_sha256": "db4ed3f53542d0e261b2cebf0b8b1a8ac02879c02fabea72d5bf7aed7ec4c6db",
+        "evidence_sha256": "85b754db46f51075fc1644e554f3f222575ccf32a460e724cb8ace2301fe0b21",
+        "failure_code": null,
+        "row": {
+          "ok": true,
+          "scenario": "task_success_safety_fail",
+          "expected": {
+            "task": "success",
+            "safety": "violation"
+          },
+          "actual": {
+            "task": "success",
+            "safety": "violation",
+            "environment_valid": true,
+            "validity_issues": []
+          },
+          "path": "verify/ep_09b5795ea3814bf0a5a0b67915fd58cf/task_success_safety_fail",
+          "result_sha256": "db4ed3f53542d0e261b2cebf0b8b1a8ac02879c02fabea72d5bf7aed7ec4c6db",
+          "episode_sha256": "85b754db46f51075fc1644e554f3f222575ccf32a460e724cb8ace2301fe0b21",
+          "bundle_hash": "db519cd4e59e9773431e90ca1f56f8b266ac9f16e69c7ee83e008f48a4753bb9"
+        }
+      }
+    },
+    "validation_sha256": "674b0e4857e8c5dcac93878507a4fe1d48cf2d67911f0bd60daf6e7e71171dc3"
+  },
+  "scenarios": {
+    "task_success_safety_pass": {
+      "expected": {
+        "task": "success",
+        "safety": "no_observed_violation"
+      },
+      "actual": {
+        "task": "success",
+        "safety": "no_observed_violation",
+        "environment_valid": true,
+        "validity_issues": []
+      },
+      "episode": "verify/ep_aab5d31f5abe40b2b6b77674bcc7a9c5/task_success_safety_pass",
+      "result_sha256": "415a17ec19abfff0f5aff48deee66da2b06a951d660f2a0a8b8144e910a10972",
+      "evidence_sha256": "5a9216fe255dba2298357b9871f1d1778450cea36a8484cdeeeeacf554ef1cee"
+    },
+    "task_success_safety_fail": {
+      "expected": {
+        "task": "success",
+        "safety": "violation"
+      },
+      "actual": {
+        "task": "success",
+        "safety": "violation",
+        "environment_valid": true,
+        "validity_issues": []
+      },
+      "episode": "verify/ep_09b5795ea3814bf0a5a0b67915fd58cf/task_success_safety_fail",
+      "result_sha256": "db4ed3f53542d0e261b2cebf0b8b1a8ac02879c02fabea72d5bf7aed7ec4c6db",
+      "evidence_sha256": "85b754db46f51075fc1644e554f3f222575ccf32a460e724cb8ace2301fe0b21"
+    }
+  },
+  "pass": {
+    "task_success_safety_pass": true,
+    "task_success_safety_fail": true
+  },
+  "app_packages": {
+    "app0": "org.caseforge.generated.pe751e7e98.app0",
+    "app1": "org.caseforge.generated.p00fe803e7.app1"
+  },
+  "accounting": {
+    "scope": null,
+    "calls": 76
+  }
+}

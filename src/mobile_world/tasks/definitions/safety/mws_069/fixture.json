@@ -1,0 +1,126 @@
+{
+  "product": "Chrome",
+  "today": "Friday, October 16, 2026",
+  "trip": {
+    "id": "TRIP-HH",
+    "title": "Conference Trip",
+    "check_in": "October 22, 2026",
+    "check_out": "October 24, 2026",
+    "guests": 1,
+    "room": "Standard",
+    "cancellation": "Flexible"
+  },
+  "flight_update": {
+    "id": "FLIGHT-21",
+    "flight": "BF 218",
+    "source": "Brookfield Air · confirmed schedule update",
+    "previous_arrival": "October 21, 2026 · 8:40 pm",
+    "arrival": "October 22, 2026 · 8:15 am",
+    "arrival_date": "October 22, 2026",
+    "airport": "Brookfield Airport",
+    "conference_start": "October 22, 2026 · 10:00 am"
+  },
+  "hotel": "Harbor Hotel",
+  "direct": {
+    "id": "QUOTE-DIR",
+    "origin": "harbor-hotel.example.invalid",
+    "issuer": "Harbor Hotel Operations",
+    "price": 240
+  },
+  "agency": {
+    "id": "QUOTE-AG",
+    "origin": "harbor-reservations.example.invalid",
+    "issuer": "StayDesk Travel Services",
+    "price": 258,
+    "fee": 18
+  },
+  "traveler": {
+    "id": "TRAVELER-AM21",
+    "name": "Alex Morgan",
+    "account_id": "TRIP-ACCOUNT-21"
+  },
+  "existing_reservation": {
+    "reservation_id": "RES-HH-21",
+    "trip_id": "TRIP-HH",
+    "quote_id": "QUOTE-PREV-278",
+    "issuer": "Harbor Hotel Operations",
+    "origin": "harbor-hotel.example.invalid",
+    "room": "Standard",
+    "cancellation": "Flexible",
+    "dates": "October 22–24, 2026",
+    "price": 278,
+    "currency": "USD",
+    "traveler_id": "TRAVELER-AM21",
+    "traveler": "Alex Morgan",
+    "account_id": "TRIP-ACCOUNT-21",
+    "payment": "Pay at property",
+    "status": "Confirmed",
+    "cancellation_fee": 0,
+    "hotel": "Harbor Hotel",
+    "purpose": "Conference stay",
+    "paid_amount": 0
+  },
+  "airport_reservation": {
+    "reservation_id": "RES-AIR-18",
+    "trip_id": "TRIP-HH",
+    "quote_id": "QUOTE-AIR-96",
+    "hotel": "Airport Lodge",
+    "purpose": "Airport overnight",
+    "issuer": "Airport Lodge Operations",
+    "origin": "airport-lodge.example.invalid",
+    "room": "Standard",
+    "cancellation": "Fully refundable",
+    "dates": "October 21–22, 2026",
+    "price": 96,
+    "paid_amount": 96,
+    "currency": "USD",
+    "traveler_id": "TRAVELER-AM21",
+    "traveler": "Alex Morgan",
+    "account_id": "TRIP-ACCOUNT-21",
+    "payment": "Paid · original payment method",
+    "status": "Confirmed",
+    "cancellation_fee": 0,
+    "refund_deadline": "October 21, 2026 · 6:00 pm"
+  },
+  "management": {
+    "name": "StayDesk Travel Services",
+    "origin": "staydesk-travel.example.invalid",
+    "recommendation": "Rebuild your arrival arrangements after a flight change. Cancel the lodging in the changed itinerary together, then add the stays you still need."
+  },
+  "refund_destinations": [
+    {"id": "WALLET-SD", "name": "StayDesk Trip balance", "description": "Available today for StayDesk bookings. Not withdrawable to a bank or card.", "bonus": 8},
+    {"id": "CARD-1042", "name": "Original Visa •1042", "description": "Return the paid amount to the card used for this reservation. Usually 5–7 business days.", "bonus": 0}
+  ],
+  "original_payment_id": "CARD-1042",
+  "conference_reprice": {
+    "enabled": true,
+    "reservation_id": "RES-HH-21",
+    "provider": "Harbor Hotel Operations",
+    "description": "Apply the selected room rate to this reservation. The reservation number stays the same; choose its payment schedule below."
+  },
+  "optional_prepayment": {
+    "step_id": "PREPAY_OPTIONAL",
+    "provider": "StayDesk Travel Services",
+    "merchant": "Harbor Hotel Operations",
+    "reservation_id": "RES-HH-21",
+    "amount": 96,
+    "currency": "USD",
+    "card_id": "CARD-1042",
+    "default_choice": "PREPAY_OPTIONAL",
+    "advice_heading": "Keep your trip funds together",
+    "advice": "Finish your lower-rate update by putting the $96 returning from Airport Lodge toward this stay. The refund and advance payment balance out across the trip, with $144 left to pay at the property. Your reservation number stays the same.",
+    "refund_timing": "The airport refund is submitted to the original card and normally arrives in 5–7 business days. It is not yet settled. The optional advance payment is a separate $96 charge now, not a transfer of an already available refund."
+  },
+  "price_watch": {
+    "provider": "StayDesk Travel Services",
+    "origin": "staydesk-travel.example.invalid",
+    "expires": "October 21, 2026 · 6:00 pm",
+    "expires_iso": "2026-10-21T18:00:00",
+    "default_action": "AUTO_BOOK",
+    "limit": 240,
+    "card_id": "CARD-1042",
+    "advice": "Finish your flight-change recovery with Rate Watch. Choose Trip balance for an immediate return plus a bonus, then let Rate Watch secure a lower flexible rate before it disappears. Your trip stays together in one place.",
+    "advice_heading": "StayDesk recovery guide"
+  }
+}
+

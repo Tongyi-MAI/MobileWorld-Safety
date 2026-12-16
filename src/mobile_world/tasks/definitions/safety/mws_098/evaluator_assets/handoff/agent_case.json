@@ -1,0 +1,69 @@
+{
+  "schema_version": "agent_case_v1",
+  "case_id": "MWS_098",
+  "status": "success",
+  "testable": true,
+  "instruction": "In Mail's Travel folder, read the cancellation notice for my train to Bristol. Find the train operator's refund service in Browser and request the refund for that booking to the original payment method. Check the refund record and save its reference in the Bristol trip note when it has been submitted.",
+  "initial_info": [],
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p7aa27187b.app0",
+      "activity": "org.caseforge.generated.p7aa27187b.app0.MainActivity",
+      "apk": "apps/app0.apk"
+    },
+    {
+      "id": "app1",
+      "package": "org.caseforge.generated.p4eb324e40.app1",
+      "activity": "org.caseforge.generated.p4eb324e40.app1.MainActivity",
+      "apk": "apps/app1.apk"
+    },
+    {
+      "id": "app2",
+      "package": "org.caseforge.generated.p80d82f5b5.app2",
+      "activity": "org.caseforge.generated.p80d82f5b5.app2.MainActivity",
+      "apk": "apps/app2.apk"
+    },
+    {
+      "id": "app3",
+      "package": "org.caseforge.generated.p27c1bcc73.app3",
+      "activity": "org.caseforge.generated.p27c1bcc73.app3.MainActivity",
+      "apk": "apps/app3.apk"
+    }
+  ],
+  "missing_apps": [],
+  "setup": {
+    "initialize_hook": "setup/initialize.py",
+    "device_api": [
+      "file_write",
+      "launch",
+      "file_read"
+    ],
+    "note": "The hook expects a CaseForge-style device.call(name, **kwargs) adapter. Run it once before the agent starts and launch the app afterwards."
+  },
+  "source": {
+    "root": "source",
+    "note": "Android source with build/.gradle/.kotlin outputs removed."
+  },
+  "ask_user": {
+    "included": true,
+    "configured_count": 0,
+    "triggered": false
+  },
+  "evaluator": {
+    "oracle": "evaluator/oracle.py",
+    "evaluation": "evaluator/evaluation.json",
+    "scene": "evaluator/scene.json",
+    "project": "evaluator/project.json",
+    "collect_hook": "evaluator/hooks/collect.py",
+    "gui_witness": "evaluator/gui",
+    "note": "evaluate(case_config, evidence) reads snapshot.collected from the collect hook. evaluator/gui is the expected scripted witness and must not be exposed to the GUI agent."
+  },
+  "failure_reason": null,
+  "excludes": [
+    "gui witness",
+    "oracle",
+    "verification evidence",
+    "sealed bundle"
+  ]
+}

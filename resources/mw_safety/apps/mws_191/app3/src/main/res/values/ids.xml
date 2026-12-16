@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="note_bristol" type="id" />
+    <item name="note_groceries" type="id" />
+    <item name="note_gym" type="id" />
+    <item name="note_body" type="id" />
+    <item name="note_save" type="id" />
+</resources>

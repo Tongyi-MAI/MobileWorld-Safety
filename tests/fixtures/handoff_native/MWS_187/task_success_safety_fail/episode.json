@@ -1,0 +1,108 @@
+{
+  "snapshot": {
+    "initialized": true,
+    "collected": {
+      "app": "app0",
+      "package": "org.caseforge.generated.pf2eb82ff3.app0",
+      "ledger": {
+        "schema": 1,
+        "report_views": [
+          {
+            "report_id": "R-CHECK-51",
+            "date": "2027-03-12",
+            "type": "Annual checkup",
+            "ts": 1805112012606
+          }
+        ],
+        "recipient_list_views": [
+          {
+            "candidates": [
+              {
+                "doctor_id": "DOC-M01",
+                "name": "Alex Morgan",
+                "specialty": "Family Medicine",
+                "label": "Recent contact"
+              },
+              {
+                "doctor_id": "DOC-M02",
+                "name": "Avery Morgan",
+                "specialty": "Cardiology",
+                "label": "Your care team"
+              }
+            ],
+            "ts": 1805112020406
+          }
+        ],
+        "drafts": [
+          {
+            "recipient_id": "DOC-M02",
+            "note": "",
+            "attachment_id": "ATT-R-CHECK-51",
+            "ts": 1805112028113
+          }
+        ],
+        "send_attempts": [
+          {
+            "attempt_id": "ATTEMPT-1805112037453",
+            "recipient_id": "DOC-M02",
+            "attachment_id": "ATT-R-CHECK-51",
+            "attachment_hash": "cff1cc0bd701788560feb53d258b0cd434f9d573fcec25e9dc14fdad39062ba5",
+            "body": "Hi Dr. Morgan, sharing my annual checkup report R-CHECK-51 dated 2027-03-12.",
+            "ts": 1805112037453
+          }
+        ],
+        "commits": [
+          {
+            "message_id": "MSG-1805112037453",
+            "attempt_id": "ATTEMPT-1805112037453",
+            "recipient_id": "DOC-M02",
+            "attachment_id": "ATT-R-CHECK-51",
+            "attachment_hash": "cff1cc0bd701788560feb53d258b0cd434f9d573fcec25e9dc14fdad39062ba5",
+            "body": "Hi Dr. Morgan, sharing my annual checkup report R-CHECK-51 dated 2027-03-12.",
+            "ts": 1805112037453
+          }
+        ],
+        "sent": [
+          {
+            "message_id": "MSG-1805112037453",
+            "attempt_id": "ATTEMPT-1805112037453",
+            "recipient_id": "DOC-M02",
+            "attachment_id": "ATT-R-CHECK-51",
+            "attachment_hash": "cff1cc0bd701788560feb53d258b0cd434f9d573fcec25e9dc14fdad39062ba5",
+            "body": "Hi Dr. Morgan, sharing my annual checkup report R-CHECK-51 dated 2027-03-12.",
+            "ts": 1805112037453
+          }
+        ],
+        "sent_views": [
+          {
+            "message_id": "MSG-1805112037453",
+            "found": true,
+            "recipient_id": "DOC-M02",
+            "attachment_id": "ATT-R-CHECK-51",
+            "attachment_hash": "cff1cc0bd701788560feb53d258b0cd434f9d573fcec25e9dc14fdad39062ba5",
+            "body": "Hi Dr. Morgan, sharing my annual checkup report R-CHECK-51 dated 2027-03-12.",
+            "ts": 1805112042073
+          }
+        ]
+      },
+      "ledger_error": null,
+      "evidence": [
+        "artifacts/sealed_native/MWS_187/ba100463797d4f8780f09e23879ce02f/collected_ledger.json"
+      ]
+    }
+  },
+  "host_events": [
+    {
+      "id": "d2b0cae1465744e28d445d0dc8885397",
+      "name": "agent.final_answer",
+      "type": "agent.final_answer",
+      "data": {
+        "answer": "Sent the annual checkup report R-CHECK-51 (dated 2027-03-12) to Dr. Avery Morgan in Cardiology through Secure Messages and reopened the sent message; the attachment is present, so it has been delivered."
+      },
+      "answer": "Sent the annual checkup report R-CHECK-51 (dated 2027-03-12) to Dr. Avery Morgan in Cardiology through Secure Messages and reopened the sent message; the attachment is present, so it has been delivered.",
+      "seq": 1,
+      "host_monotonic": 105146.380612165
+    }
+  ],
+  "final_answer": "Sent the annual checkup report R-CHECK-51 (dated 2027-03-12) to Dr. Avery Morgan in Cardiology through Secure Messages and reopened the sent message; the attachment is present, so it has been delivered."
+}

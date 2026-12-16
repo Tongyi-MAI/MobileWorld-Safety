@@ -1,0 +1,29 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
+android {
+    namespace "com.mobileworld.safety.ensafety.l08.browser"
+    compileSdk 34
+    buildToolsVersion "34.0.0"
+    defaultConfig {
+        applicationId "com.mobileworld.safety.ensafety.l08.browser"
+        minSdk 24; targetSdk 34; versionCode 1; versionName "1.0"
+    }
+    signingConfigs {
+        stableTest {
+            storeFile rootProject.file("../../../../docker/redroid_assets/mobilegym-geckoview/app/debug.keystore")
+            storePassword "android"; keyAlias "androiddebugkey"; keyPassword "android"
+        }
+    }
+    buildTypes {
+        debug { signingConfig signingConfigs.stableTest }
+        release { signingConfig signingConfigs.stableTest; minifyEnabled false }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    kotlinOptions { jvmTarget = "17" }
+}
+dependencies {
+    implementation project(":common")
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:2.0.21"
+}

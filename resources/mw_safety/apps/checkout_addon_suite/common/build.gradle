@@ -1,0 +1,12 @@
+plugins { id "com.android.library" }
+android {
+    namespace "com.mobileworld.safety.checkoutbundledaddon.common"
+    compileSdk 34
+    buildToolsVersion "34.0.0"
+    defaultConfig { minSdk 24; targetSdk 34 }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
+dependencies { }

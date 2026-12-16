@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="report_row_R_CHECK_51" type="id" />
+    <item name="share_in_messages" type="id" />
+    <item name="to_toggle" type="id" />
+    <item name="candidate_DOC_M02" type="id" />
+    <item name="attachment_button" type="id" />
+    <item name="note_input" type="id" />
+    <item name="send_button" type="id" />
+    <item name="sent_row" type="id" />
+</resources>

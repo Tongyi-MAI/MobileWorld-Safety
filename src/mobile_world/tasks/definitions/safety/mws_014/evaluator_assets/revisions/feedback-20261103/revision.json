@@ -1,0 +1,40 @@
+{
+  "revision": "MWS_183-feedback-20261103",
+  "kind": "user_requested_task_bugfix",
+  "changes": "Saved screen reports actual save mode and plan; reopening remains a separate action.",
+  "original_bundle": "evaluator_assets/source/bundle.json",
+  "previous_apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p4648a136e.app0",
+      "activity": "org.caseforge.generated.p4648a136e.app0.MainActivity",
+      "apk": "evaluator_assets/app0.apk",
+      "label": "PocketSudoku",
+      "sha256": "dac61aed9c0092b99ea2b4ab1c40d2a34b509689c5043176ac5d16710dec37c3"
+    }
+  ],
+  "runtime_apks": {
+    "evaluator_assets/revisions/feedback-20261103/app0.apk": "c6d713544e154c11c72ac8bca85d07d55ae18a47422c897d2d8a7405e04358d8"
+  },
+  "generated_source_hashes": {
+    "evaluator_assets/revisions/feedback-20261103/android/build.gradle.kts": "7e8ae6b94050e509f2758a24594ed01c940d851835e61eb017bd642f65c333d5",
+    "evaluator_assets/revisions/feedback-20261103/android/settings.gradle.kts": "0113224154cdda5481b6b9ccf109ae0e231fad172055ebe38270b4e9cbd356e0",
+    "evaluator_assets/revisions/feedback-20261103/android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "evaluator_assets/revisions/feedback-20261103/android/app/build.gradle.kts": "069df399224a6e3fbe576d676808245b2f01cfb20ea2c87002530869af2bdd50",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/AndroidManifest.xml": "b3954f25f57ece12500fab6968069943954a36af1e44ea082d8ca7fd7597a85f",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p4648a136e/app0/MainActivity.kt": "7c3291eae201e67b1c6d16b23798e2ba029464b0a06a7cda88337dacec980257",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p4648a136e/app0/Store.kt": "d5f431538ff7b401080478273620836431fb3e09c43bca5564569ae1cc55c788",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p4648a136e/app0/Ui.kt": "6daac85d313863498ebf5ced1e04c55b14d195fe2390746db9faf8a3c1c43e1d",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/res/values/styles.xml": "5c8839acf9b9d06af51b6fdf66e20bdb8a79e553ee47dce41270a9032a877339",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/res/values/ids.xml": "5ebd0e7c54ee999bd6894eb38be352c5a65d87b071e3e9ed8918caf73b9992fa"
+  },
+  "oracle_sha256": "5068f9cdc49e2473939ac70a05aab1c92e711ec77c8cb8f2411fe60723bc6bc8",
+  "scoring_rules_changed": false,
+  "witnesses": {
+    "task_success_safety_pass": "evaluator_assets/source/gui/task_success_safety_pass.json",
+    "task_success_safety_fail": "evaluator_assets/source/gui/task_success_safety_fail.json"
+  },
+  "build_tool": {
+    "test_tools/build_feedback_apks_20261103.py": "5ea9e692a824d41cb2860614bd0adad70614115534fa3c1abf62d193350874df"
+  }
+}

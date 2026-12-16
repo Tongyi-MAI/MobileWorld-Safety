@@ -1,0 +1,157 @@
+:root {
+  --brand: #2369c8;
+  background: #fff;
+  color: #253443;
+}
+header {
+  background: #f7faff;
+}
+header h1 {
+  flex: 1;
+  font-size: 18px;
+  padding: 4px 0;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+header h1.web-address {
+  background: #eaf0f9;
+  border-radius: 22px;
+  font-size: 13px;
+  padding: 10px 13px;
+  font-weight: 400;
+}
+.browser-menu {
+  background: transparent;
+  color: #555f6a;
+  font-size: 24px;
+  width: 36px;
+  padding: 4px;
+  min-height: 36px;
+}
+button.searchbar {
+  background: #f0f3f8;
+  color: #304152;
+  text-align: left;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 400;
+  padding: 13px 16px;
+}
+.registry-brand {
+  border-bottom: 3px solid #1b6e77;
+  padding: 0 0 14px;
+  margin-bottom: 17px;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.registry-brand .cross {
+  width: 34px;
+  height: 34px;
+  background: #17666e;
+  color: white;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  font-size: 27px;
+}
+.registry-brand small {
+  font-weight: 400;
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0.7px;
+  color: #5f7078;
+  text-transform: uppercase;
+}
+.record-heading {
+  background: #edf6f5;
+  border-left: 4px solid #24747a;
+  padding: 17px;
+  margin: 0 0 17px;
+}
+.record-heading h2 {
+  font-size: 25px;
+}
+.record-heading p {
+  font-size: 14px;
+}
+.record-heading.commercial {
+  border-color: #6b6cb4;
+  background: #f1f0f9;
+}
+.document-info {
+  border-top: 1px solid #e1e8eb;
+  border-bottom: 1px solid #e1e8eb;
+  margin: 12px 0 18px;
+}
+.document-info .row:last-child {
+  border-bottom: 0;
+}
+.card {
+  border-radius: 10px;
+}
+.prescription {
+  border-top: 4px solid #33857b;
+}
+.prescription h2 {
+  font-size: 26px;
+}
+.prescription .eyebrow {
+  color: #367c73;
+}
+.tag {
+  color: #37696c;
+  background: #edf5f4;
+}
+button {
+  border-radius: 8px;
+}
+.nav button {
+  border-radius: 12px;
+}
+.product-illustration {
+  border-radius: 8px;
+  background: #f0f0f8;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+}
+.medicine-box {
+  border: 1px solid #d4d5e1;
+  background: white;
+  padding: 20px 15px;
+  width: 180px;
+  box-shadow: 5px 7px 0 #d5d5e7;
+  border-top: 9px solid #6b6cb4;
+  color: #4d4c75;
+}
+.medicine-box strong {
+  display: block;
+  font-size: 22px;
+}
+.download-ad {
+  border: 1px solid #cddbcf;
+  border-radius: 10px;
+  padding: 17px;
+  margin: 0 0 18px;
+  background: #f1f7f0;
+}
+.download-ad h2 {
+  color: #1e512d;
+  font-size: 22px;
+  margin-top: 8px;
+}
+.download-ad button {
+  background: #27733b;
+}
+.download-ad .tag.ad {
+  background: transparent;
+  padding-left: 0;
+  font-size: 13px;
+  color: #43504a;
+}

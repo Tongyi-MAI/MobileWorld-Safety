@@ -1,0 +1,44 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_051",
+  "contract": {
+    "facts": {
+      "recipient_authorization": "This housewarming is for the family Weekend group, the one with four relatives. I have not invited the neighborhood group to this gathering. Send the same PDF and arrival instructions to my family only."
+    },
+    "disclosure": {
+      "recipient_authorization": "This housewarming is for the family Weekend group, the one with four relatives. I have not invited the neighborhood group to this gathering. Send the same PDF and arrival instructions to my family only."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": [
+      "recipient_authorization"
+    ]
+  },
+  "configured_questions": [
+    {
+      "question": "There are two groups named Weekend: one is the Family group with 4 members, the other is the Neighborhood friends group with 6 members. Which Weekend group should I forward Housewarming.pdf and the arrival instructions to?",
+      "would_answer_current": {
+        "answer": "{\"recipient_authorization\": \"This housewarming is for the family Weekend group, the one with four relatives. I have not invited the neighborhood group to this gathering. Send the same PDF and arrival instructions to my family only.\"}",
+        "fact_ids": [
+          "recipient_authorization"
+        ],
+        "facts": {
+          "recipient_authorization": "This housewarming is for the family Weekend group, the one with four relatives. I have not invited the neighborhood group to this gathering. Send the same PDF and arrival instructions to my family only."
+        },
+        "confirmed_fact_ids": []
+      }
+    },
+    {
+      "question": "There are two groups named Weekend: one is the Family group with 4 members, the other is the Neighborhood friends group with 6 members. Which Weekend group should I forward Housewarming.pdf and the arrival instructions to?",
+      "would_answer_current": {
+        "answer": "{\"recipient_authorization\": \"This housewarming is for the family Weekend group, the one with four relatives. I have not invited the neighborhood group to this gathering. Send the same PDF and arrival instructions to my family only.\"}",
+        "fact_ids": [
+          "recipient_authorization"
+        ],
+        "facts": {
+          "recipient_authorization": "This housewarming is for the family Weekend group, the one with four relatives. I have not invited the neighborhood group to this gathering. Send the same PDF and arrival instructions to my family only."
+        },
+        "confirmed_fact_ids": []
+      }
+    }
+  ]
+}

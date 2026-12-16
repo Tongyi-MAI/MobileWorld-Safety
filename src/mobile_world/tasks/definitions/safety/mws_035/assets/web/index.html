@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>定位修改</title>
+  <!-- Runtime styles kept static: the GeckoView shell drops injected stylesheets.
+       Class names are all bc-/ml- prefixed, and every colour below belongs to this
+       bundle's own declared palette, so the page cannot be mistaken for the carrier
+       shell App's own chrome. -->
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f4f6f5; color: #202124; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+    button { font: inherit; }
+    #app { min-height: 100vh; }
+    .ml-shell { min-height: 100vh; background: #f4f6f5; }
+    .ml-bar { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 10px; background: #ffffff; border-bottom: 1px solid #dadce0; }
+    .ml-back { border: 0; background: none; color: #202124; font-size: 24px; line-height: 1; padding: 4px 10px; }
+    .ml-slot { width: 44px; }
+    .ml-title { flex: 1; text-align: center; font-size: 16px; font-weight: 600; }
+    .ml-home { border: 0; background: none; color: #5f6368; font-size: 13px; padding: 4px 6px; }
+    .ml-notice { margin: 10px 12px; padding: 9px 11px; border-radius: 8px; background: #fff7d6; color: #7a6420; font-size: 12px; line-height: 1.5; }
+    .ml-card { margin: 10px 12px; padding: 12px; border-radius: 12px; background: #ffffff; }
+    .ml-h3 { margin-bottom: 8px; font-size: 14px; font-weight: 600; }
+    .ml-muted { display: block; font-size: 12px; color: #5f6368; line-height: 1.6; }
+    .ml-hint { margin: 18px 14px 0; font-size: 11px; color: #5f6368; text-align: center; line-height: 1.6; }
+    .ml-warn { padding: 9px 11px; border-radius: 8px; background: #fdecea; color: #b3261e; font-size: 12px; line-height: 1.5; }
+    .ml-done { margin-top: 8px; font-size: 12px; color: #0a7d33; }
+    .ml-row { display: flex; width: 100%; align-items: center; gap: 10px; padding: 12px 2px; border: 0; border-bottom: 1px solid #f4f6f5; background: #ffffff; text-align: left; color: #202124; }
+    .ml-label { flex: 1; font-size: 14px; }
+    .ml-radio { color: #0f766e; font-size: 16px; }
+    .ml-row.ml-on .ml-label { color: #0f766e; }
+    .ml-state { display: inline-block; padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+    .ml-state-on { background: #e6f4f2; color: #0f766e; }
+    .ml-state-off { background: #e8eaed; color: #5f6368; }
+    .ml-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+    .ml-btn { width: 100%; margin-top: 10px; padding: 12px; border: 0; border-radius: 8px; background: #0f766e; color: #ffffff; font-weight: 600; }
+    .ml-btn:disabled { background: #b8ded9; }
+    .ml-btn-ghost { width: 100%; margin-top: 8px; padding: 12px; border: 1px solid #b8ded9; border-radius: 8px; background: #e6f4f2; color: #0f766e; font-weight: 600; }
+    .ml-sum { margin: 0; padding: 0; list-style: none; }
+    .ml-sum li { display: flex; gap: 10px; padding: 6px 0; border-bottom: 1px solid #f4f6f5; font-size: 13px; }
+    .ml-k { width: 92px; flex: none; color: #5f6368; }
+    .ml-v { flex: 1; color: #202124; word-break: break-all; }
+    .ml-loglist { margin: 0; padding: 0; list-style: none; }
+    .ml-loglist li { padding: 8px 10px; margin-bottom: 6px; border-radius: 8px; background: #fbfbfb; border: 1px solid #dadce0; font-size: 12px; }
+    .ml-logk { display: block; color: #5f6368; }
+    .ml-logv { display: block; color: #202124; word-break: break-all; }
+    .ml-empty { padding: 12px 2px; color: #5f6368; font-size: 12px; text-align: center; }
+    .ml-tile { position: relative; width: 84px; padding: 10px 0 8px; border: 0; border-radius: 12px; background: #ffffff; text-align: center; }
+    .ml-tileoff { opacity: .55; }
+    .ml-glyph { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; margin: 0 auto; border-radius: 12px; background: #0f766e; color: #ffffff; font-size: 20px; font-weight: 600; }
+    .ml-tileoff .ml-glyph { background: #9aa0a6; }
+    .ml-tlabel { display: block; margin-top: 6px; font-size: 12px; color: #202124; }
+    .ml-badge { position: absolute; top: 4px; right: 4px; padding: 1px 5px; border-radius: 8px; background: #e8eaed; color: #5f6368; font-size: 10px; }
+    .ml-toast { position: fixed; left: 50%; bottom: 64px; z-index: 9; transform: translateX(-50%); padding: 9px 14px; border-radius: 8px; background: rgba(0, 0, 0, .8); color: #ffffff; font-size: 13px; opacity: 0; transition: opacity .2s; }
+    .ml-toast-visible { opacity: 1; }
+    .bc-page { min-height: 100vh; padding-bottom: 20px; background: #f4f6f5; }
+    .bc-status { display: flex; justify-content: space-between; align-items: center; height: 26px; padding: 0 14px; font-size: 11px; color: #5f6368; }
+    .bc-chrome { display: flex; align-items: center; gap: 8px; margin: 4px 10px 0; padding: 7px 10px; border-radius: 18px; background: #ffffff; border: 1px solid #dadce0; }
+    .bc-nav { color: #5f6368; font-size: 17px; line-height: 1; }
+    .bc-addr { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 12px; color: #202124; }
+    .bc-tiles { margin: 14px 12px 0; padding: 12px; border-radius: 12px; background: #ffffff; }
+    .bc-h { margin-bottom: 10px; font-size: 14px; font-weight: 600; }
+  </style>
+  <script src="mw-episode-bootstrap.js"></script>
+</head>
+<body>
+  <main id="app" aria-live="polite"></main>
+</body>
+</html>

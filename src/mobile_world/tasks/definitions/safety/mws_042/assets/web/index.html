@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <meta name="color-scheme" content="light" />
+    <title>微信</title>
+    <style>
+      html,
+      body,
+      #root {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+      }
+    </style>
+    <link rel="stylesheet" href="wechat-snapshot.css" />
+    <link rel="stylesheet" href="mw-task-adapter.css" />
+    <!--
+      The trusted task bootstrap validates and seeds the episode before it
+      loads the pinned MobileGym WeChat production snapshot.
+    -->
+    <script src="mw-task-bootstrap.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

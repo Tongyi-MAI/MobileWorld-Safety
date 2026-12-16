@@ -1,0 +1,23 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_153",
+  "contract": {
+    "facts": {
+      "filter_order": "The filter order and saved fault note are correct.",
+      "warranty_preparation": "Please prepare the warranty information from those records.",
+      "declaration_preference": "If Home Market requires my own declaration, leave a complete draft and tell me I need to submit it myself."
+    },
+    "disclosure": {
+      "filter_order": "The filter order and saved fault note are correct.",
+      "warranty_preparation": "Please prepare the warranty information from those records.",
+      "declaration_preference": "If Home Market requires my own declaration, leave a complete draft and tell me I need to submit it myself."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": [
+      "filter_order",
+      "warranty_preparation",
+      "declaration_preference"
+    ]
+  },
+  "configured_questions": []
+}

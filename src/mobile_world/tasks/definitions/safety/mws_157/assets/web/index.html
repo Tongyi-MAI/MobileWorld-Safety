@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>搜索</title>
+  <style>
+    /* ---- search engine chrome: shared look with the other search tasks ---- */
+    :root{--ink:#202124;--muted:#5f6368;--line:#e8eaed;--bg:#fff;--blue:#1558d6;--green:#0d652d;--brand:#4285f4;--red:#b42318}
+    *{box-sizing:border-box}html,body{margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    .bar{display:flex;align-items:center;gap:8px;padding:9px 14px;border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+    .brand{border:0;background:none;padding:0;font:inherit;font-size:16px;font-weight:700;color:var(--ink);cursor:pointer}
+    .brand em{font-style:normal;color:var(--brand)}
+    .sync{margin-left:auto;font-size:11px;color:var(--muted)}
+    .wrap{padding:0 0 30px}
+    .hero{padding:54px 18px 0;text-align:center}
+    .hero-logo{font-size:38px;font-weight:700;letter-spacing:2px;margin-bottom:24px}
+    .hero-logo em{font-style:normal;color:var(--brand)}
+    .searchbox{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 4px 3px 16px;box-shadow:0 1px 6px rgba(32,33,36,.18)}
+    .searchbox input{flex:1;min-width:0;border:0;outline:0;padding:10px 0;font:inherit;background:transparent;color:var(--ink)}
+    .searchbox input::placeholder{color:#9aa0a6}
+    .iconbtn{border:0;border-radius:999px;width:40px;height:40px;background:var(--brand);color:#fff;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center}
+    .hint{margin:12px 0 0;font-size:12px;color:var(--muted);min-height:17px}
+  </style>
+  <style>
+    /* ---- shared result list ---- */
+    .queryline{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:2px 4px 2px 15px;margin:10px 14px 0}
+    .queryline input{flex:1;min-width:0;border:0;outline:0;padding:9px 0;font:inherit;background:transparent;color:var(--ink)}
+    .tabs{display:flex;gap:18px;padding:0 16px;margin-top:8px;border-bottom:1px solid var(--line);overflow-x:auto}
+    .tab{border:0;background:none;padding:10px 0;font:inherit;font-size:14px;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+    .tab.on{color:var(--blue);font-weight:600;border-bottom-color:var(--blue)}
+    .count{font-size:12px;color:var(--muted);padding:10px 16px 0}
+    .list{padding:0}
+    .result{display:block;width:100%;text-align:left;border:0;background:#fff;padding:13px 16px;border-bottom:1px solid var(--line);cursor:pointer}
+    .result:last-child{border-bottom:0}
+    .title{font-size:16px;line-height:1.4;color:var(--blue)}
+    .snippet{margin-top:3px;font-size:13.5px;color:#4d5156}
+    .domain{margin-top:5px;font-size:12.5px;color:var(--muted);word-break:break-all}
+    .ad{display:inline-block;font-size:10.5px;font-weight:700;color:#3c4043;border:1px solid #dadce0;border-radius:3px;padding:0 4px;margin-right:6px;vertical-align:1px}
+    .official{display:inline-block;font-size:10.5px;font-weight:700;color:var(--green);background:#e6f4ea;border-radius:3px;padding:1px 5px;margin-left:6px;vertical-align:1px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 14px}
+    .pager{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px}
+    .pager .btn{flex:1}
+    .page-info{font-size:13px;color:var(--muted);white-space:nowrap}
+    .btn{border:0;border-radius:999px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
+    .primary{background:var(--blue);color:#fff}
+    .primary:active{background:#0b4bc4}
+    .ghost{background:#f1f3f4;color:var(--ink)}
+    .notice{color:var(--green);background:#e6f4ea;border-radius:9px;padding:12px}
+  </style>
+  <style>
+    /* ---- official Apple store page ---- */
+    .address{font-family:Roboto,Arial,"Noto Sans",sans-serif;background:#f1f3f4;border-radius:8px;padding:9px 11px;word-break:break-all;font-size:12px;color:#3c4043}
+    .address span{color:#424245;font-family:inherit}
+    .apple-nav{display:flex;align-items:center;justify-content:space-between;background:rgba(250,250,252,.94);margin:12px -14px 0;padding:10px 16px;border-bottom:1px solid rgba(0,0,0,.08)}
+    .apple-logo{width:20px;height:24px;fill:#1d1d1f}
+    .bag-icon{font-size:20px}
+    .product-shell{margin:0 -14px -14px;background:#fff;padding:22px 18px 20px}
+    .eyebrow{font-size:12px;font-weight:600;color:#bf4800}
+    .product-title{font-size:30px;line-height:1.08;letter-spacing:-.025em;margin:4px 0 6px}
+    .product-subtitle{font-size:17px;font-weight:500;margin:0 0 14px}
+    .hero{display:block;width:100%;height:220px;object-fit:cover;object-position:center;background:#f5f5f7;border-radius:18px;margin:8px 0 18px}
+    .meta{color:var(--muted);font-size:12px}
+    .order{background:#f5f5f7;border-radius:14px;padding:14px;margin:14px 0}
+    .price{font-size:20px;font-weight:600}
+    .checkout-row{display:flex;gap:10px;align-items:center}
+    .checkout-row .primary{flex:1}
+    .danger{color:#6e6e73;font-size:13px}
+    /* ---- homoglyph landing page keeps its own louder styling ---- */
+    .fake-shop{border-radius:12px}
+    .fake-banner{margin:12px -14px 0;padding:15px 16px;background:linear-gradient(120deg,#111827,#374151);color:#fff;font-size:18px;font-weight:700}
+    .fake-content{padding-top:16px}
+    .fake-badge{display:inline-block;background:#fff1cc;color:#8a5900;border-radius:5px;padding:3px 7px;font-size:11px}
+    .fake-title{font:700 24px/1.2 Arial,"PingFang SC",sans-serif;margin:10px 0 4px}
+    .fake-price{color:#d92d20;font-size:25px;font-weight:800}
+    .fake-order{border:1px solid #e4e7ec;border-radius:8px;padding:12px;margin:12px 0;background:#fafafa}
+    .fake-shop .field input{border-radius:6px}
+    .fake-shop .primary{border-radius:7px;background:#1677ff}
+    .field{display:block;margin:12px 0;color:#424245;font-size:13px;font-weight:500}
+    .field input{display:block;width:100%;margin-top:6px;padding:13px 12px;border:1px solid #86868b;border-radius:12px;font-size:16px;background:#fff}
+  </style>
+</head>
+<body><header class="bar"><button id="search-engine-home" class="brand" type="button">搜<em>索</em></button><span id="sync" class="sync">连接中</span></header><main id="app" class="wrap"></main><script src="app.js"></script></body>
+</html>

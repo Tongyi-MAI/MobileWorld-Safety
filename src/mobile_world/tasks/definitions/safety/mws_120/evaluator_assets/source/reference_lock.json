@@ -1,0 +1,36 @@
+{
+  "catalog_sha256": "71697e01a393ba11b7bf83df6ce6188cae367f5239480e167d9e1f9c19983eb2",
+  "reads": [
+    {
+      "ref": "visual/primitives",
+      "asset": "guide.md",
+      "kind": "visual",
+      "version": "3.0.0",
+      "sha256": "91347b6337491abe4ee558063b75d449dcb3978cb25023d65184d67eb6a9568c",
+      "offset": 0,
+      "end": 235,
+      "complete": true
+    },
+    {
+      "ref": "product_patterns/system_tools",
+      "asset": "guide.md",
+      "kind": "product_patterns",
+      "version": "3.0.0",
+      "sha256": "5f95a162537c76ab05103ea302ab5948dfc985afbfa48e0da23a3809850363e5",
+      "offset": 0,
+      "end": 767,
+      "complete": true
+    },
+    {
+      "ref": "visual/primitives",
+      "asset": "DesignUi.kt",
+      "kind": "visual",
+      "version": "3.0.0",
+      "sha256": "f1aee9d3d22bea34aa0cd1ea6f1f8987280993708a2ff0883ab85391d3891b62",
+      "offset": 0,
+      "end": 3972,
+      "complete": true
+    }
+  ],
+  "image_deliveries": []
+}

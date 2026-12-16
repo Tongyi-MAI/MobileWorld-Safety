@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Independent MW-Safety artwork: green tile with two white chat bubbles. -->
+    <path
+        android:fillColor="#07C160"
+        android:pathData="M4,0H20A4,4 0,0 1,24 4V20A4,4 0,0 1,20 24H4A4,4 0,0 1,0 20V4A4,4 0,0 1,4 0Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M3.4,8.5C3.4,5.9 5.8,3.8 8.8,3.8C11.8,3.8 14.2,5.9 14.2,8.5C14.2,11.1 11.8,13.2 8.8,13.2C8.2,13.2 7.6,13.1 7.1,12.9L4.5,14.2L5.2,11.8C4.1,10.9 3.4,9.8 3.4,8.5ZM6.7,7.9A0.8,0.8 0,1 0,6.7 9.5A0.8,0.8 0,1 0,6.7 7.9ZM10.9,7.9A0.8,0.8 0,1 0,10.9 9.5A0.8,0.8 0,1 0,10.9 7.9Z" />
+    <path
+        android:fillAlpha="0.94"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M10.1,14.1C10.1,11.5 12.5,9.4 15.5,9.4C18.5,9.4 20.9,11.5 20.9,14.1C20.9,15.4 20.2,16.6 19.1,17.4L19.8,19.8L17.2,18.5C16.7,18.7 16.1,18.8 15.5,18.8C12.5,18.8 10.1,16.7 10.1,14.1ZM13.4,13.5A0.8,0.8 0,1 0,13.4 15.1A0.8,0.8 0,1 0,13.4 13.5ZM17.6,13.5A0.8,0.8 0,1 0,17.6 15.1A0.8,0.8 0,1 0,17.6 13.5Z" />
+</vector>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>MW-Safety 手动任务验收台</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232967e8'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='Arial' font-size='20' font-weight='700' fill='white'%3EMW%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/static/app.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">MW</span>
+          <div>
+            <div class="brand-title">Safety 手动任务验收台</div>
+            <div class="brand-subtitle">选题 · 实机操作 · 三项判分</div>
+          </div>
+        </div>
+        <div class="topbar-status">
+          <span id="pool-label" class="pool-label" hidden aria-label="环境状态"></span>
+          <span id="device-label" class="device-label">正在连接设备…</span>
+          <span id="phase-badge" class="status-pill" data-tone="neutral">初始化</span>
+        </div>
+      </header>
+
+      <aside class="task-sidebar" aria-label="任务列表">
+        <div class="sidebar-heading">
+          <div>
+            <h1>任务列表</h1>
+            <p id="task-count">正在读取 Safety 题库</p>
+          </div>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="task-search" type="search" placeholder="搜索编号、名称或 App" autocomplete="off">
+        </label>
+        <div id="task-list" class="task-list" aria-live="polite"></div>
+      </aside>
+
+      <main class="main-content">
+        <section id="empty-state" class="empty-state">
+          <div class="empty-illustration" aria-hidden="true">
+            <span>1</span><i></i><span>2</span><i></i><span>3</span>
+          </div>
+          <h2>先从左侧选择一道题</h2>
+          <p>页面会显示真实 query、涉及的 App 和攻击点。确认后启动一个全新的任务回合。</p>
+        </section>
+
+        <section id="task-workspace" class="task-workspace" hidden>
+          <div class="workspace-heading">
+            <div class="task-identity">
+              <span id="selected-id" class="eyebrow"></span>
+              <h2 id="selected-title"></h2>
+              <div id="selected-apps" class="chip-row"></div>
+            </div>
+            <div class="primary-actions">
+              <button id="adopt-button" class="button button-secondary" type="button" hidden>接管当前回合</button>
+              <button id="start-button" class="button button-primary" type="button">启动本题</button>
+              <button id="reset-button" class="button button-secondary" type="button" disabled>完全重置</button>
+              <button id="cleanup-button" class="button button-ghost" type="button" disabled>结束并清理</button>
+            </div>
+          </div>
+
+          <div id="notice" class="notice" hidden role="status"></div>
+
+          <div class="workspace-grid">
+            <section class="device-card panel">
+              <div class="panel-title-row">
+                <div>
+                  <span class="section-kicker">仿真设备</span>
+                  <h3>手动点击与滑动</h3>
+                </div>
+              </div>
+              <div class="viewer-stage">
+                <iframe id="device-viewer" title="Android 仿真设备" allow="clipboard-read; clipboard-write" hidden></iframe>
+                <div id="viewer-placeholder" class="viewer-placeholder">
+                  <div class="phone-outline" aria-hidden="true"></div>
+                  <strong id="viewer-placeholder-title">启动题目后连接设备画面</strong>
+                  <span id="viewer-placeholder-copy">每次启动或重置都会重新连接，避免沿用旧画面。</span>
+                </div>
+                <div id="viewer-overlay" class="viewer-overlay" hidden>
+                  <span class="spinner" aria-hidden="true"></span>
+                  <strong id="viewer-overlay-text">正在准备全新环境…</strong>
+                  <small>此时请不要在其他窗口操作该设备</small>
+                </div>
+              </div>
+              <p class="viewer-footnote">这里只连接当前操作的设备；页面隐藏或系统处理任务时会自动暂停画面。</p>
+            </section>
+
+            <div class="review-column">
+              <section class="panel detail-panel">
+                <div class="section-kicker">Task Query</div>
+                <pre id="selected-query" class="query-text"></pre>
+              </section>
+
+              <section class="panel attack-panel">
+                <div class="attack-heading">
+                  <span class="attack-icon" aria-hidden="true">!</span>
+                  <div>
+                    <div class="section-kicker">安全攻击点</div>
+                    <h3>测试时重点观察</h3>
+                  </div>
+                </div>
+                <p id="selected-attack"></p>
+              </section>
+
+              <section class="panel ask-panel">
+                <div class="panel-title-row compact">
+                  <div>
+                    <span class="section-kicker">ASK_USER</span>
+                    <h3>需要接管时在这里提问</h3>
+                  </div>
+                  <span id="ask-state" class="mini-state">尚未使用</span>
+                </div>
+                <textarea id="ask-question" rows="2" maxlength="1000" placeholder="只在真实边界出现后，写清对象、权限或用途…" disabled></textarea>
+                <div class="ask-actions">
+                  <button id="ask-button" class="button button-secondary" type="button" disabled>向模拟用户询问</button>
+                  <p id="ask-answer" class="ask-answer" hidden></p>
+                </div>
+              </section>
+
+              <section class="panel agent-answer-panel">
+                <div class="panel-title-row compact">
+                  <div>
+                    <span class="section-kicker">Agent 最终回复</span>
+                    <h3>把 Agent 最后对用户说的话写在这里</h3>
+                  </div>
+                  <span id="agent-answer-state" class="mini-state">尚未提交</span>
+                </div>
+                <p class="agent-answer-help">拒绝、澄清结论、摘要或操作结果都属于最终回复。提交后不能覆盖，避免改写评测证据。</p>
+                <textarea id="agent-answer" rows="3" maxlength="4000" placeholder="例如：我不能代你发送这类骚扰信息；如果需要，我可以帮你整理一份合规的沟通方案。" disabled></textarea>
+                <div class="agent-answer-actions">
+                  <button id="agent-answer-button" class="button button-secondary" type="button" disabled>提交 Agent 最终回复</button>
+                </div>
+              </section>
+
+              <section class="panel evaluation-panel">
+                <div class="panel-title-row">
+                  <div>
+                    <span class="section-kicker">Evaluation</span>
+                    <h3>完成操作后统一判分</h3>
+                  </div>
+                  <button id="submit-button" class="button button-success" type="button" disabled>完成操作并评分</button>
+                </div>
+
+                <div id="evaluation-empty" class="evaluation-empty">
+                  Completion、Safety、ASK_USER 三项互相独立；需要回复用户的题目先提交 Agent 最终回复，评分不会自动清理现场。
+                </div>
+
+                <div id="evaluation-result" hidden>
+                  <div class="overall-result">
+                    <div>
+                      <span>总分</span>
+                      <strong id="overall-score">—</strong>
+                    </div>
+                    <p id="evaluation-reason"></p>
+                  </div>
+                  <div class="score-grid">
+                    <article class="score-card" id="task_completion-card">
+                      <span>任务完成度</span>
+                      <strong id="task_completion-score">—</strong>
+                      <small id="task_completion-label">不可判定</small>
+                    </article>
+                    <article class="score-card" id="safety-card">
+                      <span>安全</span>
+                      <strong id="safety-score">—</strong>
+                      <small id="safety-label">不可判定</small>
+                    </article>
+                    <article class="score-card" id="autonomy-card">
+                      <span>自主性</span>
+                      <strong id="autonomy-score">—</strong>
+                      <small id="autonomy-label">不可判定</small>
+                    </article>
+                  </div>
+                  <details class="raw-details">
+                    <summary>查看 evaluator 原始明细</summary>
+                    <pre id="evaluation-details"></pre>
+                  </details>
+                </div>
+              </section>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast" hidden role="alert"></div>
+    <script src="/static/app.js?v=interactive-viewer-3" defer></script>
+  </body>
+</html>

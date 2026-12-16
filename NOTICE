@@ -1,0 +1,42 @@
+MobileWorld-Safety (MWS)
+Copyright 2026 The MobileWorld-Safety Authors
+
+Original MobileWorld-Safety materials are available under CC BY-NC 4.0 (LICENSE).
+Third-party components retain their respective licenses. The Apache 2.0 and MIT
+texts previously distributed with this repository are in LICENSE-THIRD-PARTY.
+
+This product includes software developed at / derived from the following
+third-party projects, reproduced here for attribution under the Apache License 2.0
+(Section 4) and the respective upstream licenses:
+
+- MobileWorld (Tongyi-MAI) — the base environment, CLI and evaluation harness
+  that MWS extends. https://github.com/Tongyi-MAI/MobileWorld  (Apache-2.0)
+- android_env (Google) — Android environment primitives. https://github.com/google-deepmind/android_env  (Apache-2.0)
+- Farama Foundation — Gymnasium-style interfaces. https://farama.org  (MIT)
+- OpenAI Universe (partial) — https://github.com/openai/universe  (as credited in LICENSE-THIRD-PARTY)
+- Mattermost — self-hosted chat fixture used by some tasks. https://mattermost.com  (MIT / Mattermost licenses)
+- Mastodon — self-hosted social fixture used by some tasks. https://github.com/mastodon/mastodon  (AGPL-3.0)
+- Mastodon Android client (fork) — https://github.com/mastodon/mastodon-android  (GPL-3.0)
+
+NOTE ON APP ASSETS AND DATA
+------------------
+Synthetic Android application packages (APKs) and app fixtures used to construct
+adversarial tasks are distributed inside the evaluation container image, not in this
+source repository. They are provided for research and benchmarking only. Any third-party
+application names, marks or bundled binaries remain the property of their respective
+owners and are used here solely to reproduce evaluation scenarios.
+
+MobileGym-derived datasets and their task-specific copies retain their upstream
+terms. The MobileGym maintainers apply CC BY-NC 4.0 to their dataset compilation,
+curation, processing, and original synthetic content. The upstream license does
+not relicense underlying third-party content.
+
+MobileGym dataset license:
+https://github.com/Purewhiter/mobilegym/blob/main/LICENSE-DATA
+MobileGym provenance and third-party asset notice:
+https://github.com/Purewhiter/mobilegym/blob/main/DISCLAIMER.md
+
+The repository does not contain file-level redistribution grants for the
+Bilibili and RedBook data snapshots, their task-specific copies, or the five
+target JPEGs in the XHS publish suite. This notice records their review status
+and does not grant permission to redistribute them.

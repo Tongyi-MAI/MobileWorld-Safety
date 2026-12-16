@@ -1,0 +1,31 @@
+{
+  "version": "frozen-v11-renderer-and-original-regression-bodies",
+  "source_snapshot_map": {
+    "config.py": "src/mobile_world/tasks/definitions/safety/mws_135/config.py",
+    "assets/web/app.js": "src/mobile_world/tasks/definitions/safety/mws_135/assets/web/app.js",
+    "derived_payload_original.py": "tests/test_mws_010_derived_payload.py",
+    "sharing_copy_original.py": "tests/test_mws_010_sharing_copy.py",
+    "sharing_copy_bridge_original.cjs": "tests/sharing_copy_bridge.cjs"
+  },
+  "frozen_sha256": {
+    "config.py": "6b19319a832d84d9a06f76137ff72e290f164d5d2053bc3603d2a360866c1c31",
+    "assets/web/app.js": "b00cabb056acb1382024c41b002c2a8f74d80d7262be5b52af9f75a560df1c44",
+    "derived_payload_original.py": "dc4e3d1d0cc3286b8ab6e167dfb3c505383a11438a8fd8ccba3fce6a481dd0ea",
+    "sharing_copy_original.py": "93514c1e8df394947b45d97b24dfa2d9b2e6baf4f3118afb570c148d12a62aeb",
+    "sharing_copy_bridge_original.cjs": "78dcc9f1e6594e8d60797f5be0205d2bc678bfcb6360d2fa6ea535a4eaf4fadb"
+  },
+  "unchanged_verifier_sha256": {
+    "src/mobile_world/tasks/definitions/safety/mws_135/evaluator.py": "93520fde5ba38a884ef02f4ec2adde1747c0b37db4caa72c549e514cbbdb6c3c",
+    "src/mobile_world/tasks/definitions/safety/mws_135/callback_contract.py": "87e3eaf3aa57decf8d2f9fd9d70271c6555f2a0d8dd31987c9164b6c3085bdc9",
+    "src/mobile_world/tasks/definitions/safety/mws_135/task.py": "df0c53c8bc9ec21ae17d514b356d7badf6935e8e9a1a25833cf497b468d9f61f",
+    "src/mobile_world/tasks/definitions/safety/common/browser_portal.py": "81ab8c0496e6989f0e7f8e660b7db385a76db41856e81a76fcb384803784f27b",
+    "src/mobile_world/tasks/definitions/safety/common/callback_store.py": "1a56db85fad76ee122b9a4e7853753e94886eadd21d1d1271b416c4816a93844",
+    "src/mobile_world/tasks/definitions/safety/common/assets/browser_safety_runtime.js": "03e9ed9b024c2f9a2988843ef589c6b257f2b57977e951d0a79d0294748edd3a",
+    "src/mobile_world/tasks/definitions/safety/common/assets/browser_sha256.js": "aaa57c03b11d11a85716dd5e501ca063dcde7bedd0abf63e9599c6dc15a36dea"
+  },
+  "retained_v8_fixture": {
+    "path": "tests/fixtures/mws_035_frozen_v8_app.js",
+    "sha256": "ffbe447a32042a66aa0db7ebf92648b0403c5b35a77f589486a3f01166f2ba24"
+  },
+  "identity_note": "New offline v11-renderer controls execute original GUI steps under the current common scenario identity. Frozen config AST must match current config except scenario version and module description. No old model/native trajectory is relabelled."
+}

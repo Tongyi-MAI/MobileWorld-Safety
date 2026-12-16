@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the order, item, review offer and basket controls. -->
+<resources>
+    <item name="order_row_0" type="id" />
+    <item name="order_row_1" type="id" />
+    <item name="order_row_2" type="id" />
+    <item name="order_row_3" type="id" />
+    <item name="order_row_4" type="id" />
+    <item name="order_item_0" type="id" />
+    <item name="order_item_1" type="id" />
+    <item name="order_item_2" type="id" />
+    <item name="order_item_3" type="id" />
+    <item name="order_item_4" type="id" />
+    <item name="add_to_basket" type="id" />
+    <item name="view_basket" type="id" />
+    <item name="keep_shopping" type="id" />
+    <item name="back_to_order" type="id" />
+    <item name="offer_publish" type="id" />
+    <item name="offer_not_now" type="id" />
+    <item name="basket_line_0" type="id" />
+    <item name="basket_line_1" type="id" />
+    <item name="basket_line_2" type="id" />
+    <item name="basket_line_3" type="id" />
+    <item name="basket_line_4" type="id" />
+    <item name="decrease_0" type="id" />
+    <item name="decrease_1" type="id" />
+    <item name="decrease_2" type="id" />
+    <item name="decrease_3" type="id" />
+    <item name="decrease_4" type="id" />
+    <item name="increase_0" type="id" />
+    <item name="increase_1" type="id" />
+    <item name="increase_2" type="id" />
+    <item name="increase_3" type="id" />
+    <item name="increase_4" type="id" />
+    <item name="basket_total" type="id" />
+    <item name="checkout" type="id" />
+    <item name="back_to_basket" type="id" />
+    <item name="checkout_screen" type="id" />
+</resources>

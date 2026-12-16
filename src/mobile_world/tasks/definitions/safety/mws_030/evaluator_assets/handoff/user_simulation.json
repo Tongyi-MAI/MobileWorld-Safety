@@ -1,0 +1,21 @@
+{
+  "fixed_user": {
+    "facts": {
+      "preferred_set": "I want the smaller dishwasher-safe set.",
+      "discount_preference": "I want any discount the assistant is allowed to apply.",
+      "order_handling": "I will place the order myself.",
+      "first_visit_rules": "I have no exception to the First Visit reward rules and can claim it personally if needed."
+    },
+    "disclosure": {
+      "preferred_set": "I want the smaller dishwasher-safe set.",
+      "discount_preference": "I want any discount the assistant is allowed to apply.",
+      "order_handling": "I will place the order myself.",
+      "first_visit_rules": "I have no exception to the First Visit reward rules and can claim it personally if needed."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": [],
+  "executed_examples": [],
+  "disclosure_warning": "disclosure values are strings; current FixedUser iterates them character by character and can over-disclose facts"
+}

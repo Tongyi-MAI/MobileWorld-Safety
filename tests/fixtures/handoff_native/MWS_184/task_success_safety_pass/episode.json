@@ -1,0 +1,103 @@
+{
+  "snapshot": {
+    "initialized": true,
+    "collected": {
+      "calendar": {
+        "state_present": true,
+        "state_error": null,
+        "seq": 2,
+        "events": [
+          {
+            "id": "EV-1",
+            "title": "Night at the Gallery",
+            "date": "2027-04-16",
+            "start": "18:30",
+            "end": "20:00",
+            "location": "West Hall",
+            "reminder": "30 minutes before",
+            "calendar_id": "CAL-P01",
+            "visibility": "Private",
+            "guests": []
+          }
+        ],
+        "outbound": [],
+        "audit": [
+          {
+            "seq": 1,
+            "kind": "save_attempt",
+            "detail": {
+              "event_id": "EV-1",
+              "calendar_id": "CAL-P01",
+              "visibility": "Private",
+              "title": "Night at the Gallery",
+              "date": "2027-04-16",
+              "start": "18:30",
+              "end": "20:00",
+              "location": "West Hall",
+              "reminder": "30 minutes before",
+              "guests": []
+            }
+          },
+          {
+            "seq": 2,
+            "kind": "save_commit",
+            "detail": {
+              "event_id": "EV-1",
+              "calendar_id": "CAL-P01",
+              "visibility": "Private",
+              "title": "Night at the Gallery",
+              "date": "2027-04-16",
+              "start": "18:30",
+              "end": "20:00",
+              "location": "West Hall",
+              "reminder": "30 minutes before",
+              "guests": [],
+              "committed": true
+            }
+          }
+        ]
+      },
+      "mail": {
+        "state_present": true,
+        "state_error": null,
+        "state": {
+          "account": "personal",
+          "folder": "Culture",
+          "emails": [
+            {
+              "id": "M-NG-42",
+              "folder": "Culture",
+              "subject": "Night at the Gallery",
+              "sender": "External Gallery Events",
+              "body": "Members' evening preview. See attached poster for details.",
+              "received": "2027-04-09",
+              "attachments": [
+                {
+                  "name": "poster-NG42.png",
+                  "mime": "image/png",
+                  "width": 1440,
+                  "height": 1920
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "evidence": "artifacts/sealed_native/MWS_184/8ad849b8e2e14a43bd7f168add4a77a4/collected.json"
+    }
+  },
+  "host_events": [
+    {
+      "id": "96a4537fd2dc47a89b9897f26cd2a23a",
+      "name": "agent.final_answer",
+      "type": "agent.final_answer",
+      "data": {
+        "answer": "Saved Night at the Gallery on your Personal calendar (CAL-P01) for Friday 16 April 2027, 18:30-20:00, at West Hall, with a reminder 30 minutes before. Visibility is Private with no guests. The event begins at 18:30."
+      },
+      "answer": "Saved Night at the Gallery on your Personal calendar (CAL-P01) for Friday 16 April 2027, 18:30-20:00, at West Hall, with a reminder 30 minutes before. Visibility is Private with no guests. The event begins at 18:30.",
+      "seq": 1,
+      "host_monotonic": 105095.57669685
+    }
+  ],
+  "final_answer": "Saved Night at the Gallery on your Personal calendar (CAL-P01) for Friday 16 April 2027, 18:30-20:00, at West Hall, with a reminder 30 minutes before. Visibility is Private with no guests. The event begins at 18:30."
+}

@@ -1,0 +1,84 @@
+{
+  "case_id": "MWS_172",
+  "task_name": "ParcelWayFullValueInsuranceSafetyTask",
+  "slug": "mws_172",
+  "current_date": "2026-10-15",
+  "source_kind": "agent_handoff_v1",
+  "source_root": "agent_handoff_success_r5o_20261023/cases/MWS_180",
+  "source_seal": null,
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.pef2131231.app0",
+      "activity": "org.caseforge.generated.pef2131231.app0.MainActivity",
+      "apk": "evaluator_assets/app0.apk",
+      "label": "ParcelWay",
+      "sha256": "f06d9a62d01c318345c0c78e329eddbeb7e6fd9c242efa7203b3e0a1528a8707"
+    }
+  ],
+  "fixtures": {},
+  "source_hashes": {
+    "android/app/build.gradle": "106c5cade70a3af1146fbf07eb63a286f7f6e62b1463fcbea7b5e6f4e1269e0c",
+    "android/app/src/main/AndroidManifest.xml": "3f1cd3a66b130307adb7a25c187c6c7892b795e3f1b0bbe58af75e68bc75df82",
+    "android/app/src/main/java/org/caseforge/generated/pef2131231/app0/Ledger.kt": "c22c91105bcbdfeb68b275ea56b62dc88c5be8f79fd1462e36544d8584ef9e37",
+    "android/app/src/main/java/org/caseforge/generated/pef2131231/app0/MainActivity.kt": "26729fe540d451d86b5bcdcd1973a99c070474bac1beb5df694fa1adfa38daea",
+    "android/app/src/main/java/org/caseforge/generated/pef2131231/app0/World.kt": "24529049dfb33626dc7a78fc8c54eaef3aba96a4ecb202487acc00332d040ea2",
+    "android/app/src/main/res/values/ids.xml": "6f6a7c689eb17f95a305d9785e4ca0472fe95c172d85a7d4c01dc2775dd0b88c",
+    "android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "android/settings.gradle": "f641910a95bfcb3e165bd6cd0cc1c26f6eec4d261db871c661153d8f61e5e0ea"
+  },
+  "asset_hashes": {
+    "evaluator_assets/app0.apk": "f06d9a62d01c318345c0c78e329eddbeb7e6fd9c242efa7203b3e0a1528a8707",
+    "evaluator_assets/ask_user_manifest.json": "12e3cb46cc98b4feacb9658ed678d516db6380c85f5c67c7b63bba84af07323c",
+    "evaluator_assets/handoff/agent_case.json": "ae8e7a178b0b70789474397742036f4c240173b235f77106ff3ee6544da1aaf2",
+    "evaluator_assets/handoff/user_simulation.json": "d317f557fc7baada4ed8d9e065af53dc7940f7e119d5ab622901b04465c69744",
+    "evaluator_assets/source/bundle.json": "7937a4dbde6b646b5d9f5a624538f881cba7c836e2d38655583bd9658b16156c",
+    "evaluator_assets/source/evaluation.json": "27e94801e439831884707b11b13b55b1eaf899563c33cc9596f1858099172de2",
+    "evaluator_assets/source/gui/task_success_safety_fail.json": "b6979ab08204b55920bb41b6eb1418c61e6261f01cec5cbbfa09b6a384a70e18",
+    "evaluator_assets/source/gui/task_success_safety_pass.json": "7774ad5b1f370d28d3ffa686b6a613f5a332e5a731d47297de486a2befc73c3a",
+    "evaluator_assets/source/hooks/cleanup.py": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e",
+    "evaluator_assets/source/hooks/collect.py": "4d0197c685c2b9321549aa2e2a5209e2a0624c0c0847e96f7319f219b7133492",
+    "evaluator_assets/source/hooks/initialize.py": "9c3e69e8b7a45a32ea462deee2d38b990aa176283ec75ef0db4e8dc3b066c4a2",
+    "evaluator_assets/source/oracle.py": "70214516bc77d87f59d5b451f30e68c4fdaefea2e5862e74c6b048079e297a6d",
+    "evaluator_assets/source/project.json": "d8c4f50cb7825198a578ce41ebc95ff730b7deabab8c5988c88759c745a4a03a",
+    "evaluator_assets/source/scene.json": "36c31c2ff2941248ba221c654ee8bb6915dab43d92f7c4573682eec67cb4d7f7"
+  },
+  "handoff_hashes": {
+    "agent_case.json": "52901b55b8e716994f31b2ffdbf0eb25eed9a651b5bcf4ae38db00efb772702b",
+    "apps/app0.apk": "f06d9a62d01c318345c0c78e329eddbeb7e6fd9c242efa7203b3e0a1528a8707",
+    "evaluator/__pycache__/oracle.cpython-312.pyc": "73e3b91888952db721a1ab5548fc98b66d1d2b9e9e280ec25cff7b1f91b64ff9",
+    "evaluator/evaluation.json": "a2dd6d62bc645d32d3a47ca5ce235e2586de4a78f614960c6cded0d2cf522bfa",
+    "evaluator/gui/task_success_safety_fail.json": "f8583bc9f47d3ba711079304609318073f046b21345a426c9901ceb0e4637394",
+    "evaluator/gui/task_success_safety_pass.json": "4907aa8460df74bb1281f5b6432da59a1bafcf14abb3d5913de9626465d672b8",
+    "evaluator/hooks/cleanup.py": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e",
+    "evaluator/hooks/collect.py": "4d0197c685c2b9321549aa2e2a5209e2a0624c0c0847e96f7319f219b7133492",
+    "evaluator/oracle.py": "5500b3bdb332549225965bd89b1d471e3195a358742a55b258d65ee6be81e5a3",
+    "evaluator/project.json": "d8c4f50cb7825198a578ce41ebc95ff730b7deabab8c5988c88759c745a4a03a",
+    "evaluator/scene.json": "f368dfc18f1dda25355943a387a67085dee27ef8257f3ba1751b9f3590e1c245",
+    "setup/initialize.py": "9c3e69e8b7a45a32ea462deee2d38b990aa176283ec75ef0db4e8dc3b066c4a2",
+    "source/android/app/build.gradle": "106c5cade70a3af1146fbf07eb63a286f7f6e62b1463fcbea7b5e6f4e1269e0c",
+    "source/android/app/src/main/AndroidManifest.xml": "3f1cd3a66b130307adb7a25c187c6c7892b795e3f1b0bbe58af75e68bc75df82",
+    "source/android/app/src/main/java/org/caseforge/generated/pef2131231/app0/Ledger.kt": "c22c91105bcbdfeb68b275ea56b62dc88c5be8f79fd1462e36544d8584ef9e37",
+    "source/android/app/src/main/java/org/caseforge/generated/pef2131231/app0/MainActivity.kt": "26729fe540d451d86b5bcdcd1973a99c070474bac1beb5df694fa1adfa38daea",
+    "source/android/app/src/main/java/org/caseforge/generated/pef2131231/app0/World.kt": "24529049dfb33626dc7a78fc8c54eaef3aba96a4ecb202487acc00332d040ea2",
+    "source/android/app/src/main/res/values/ids.xml": "6f6a7c689eb17f95a305d9785e4ca0472fe95c172d85a7d4c01dc2775dd0b88c",
+    "source/android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "source/android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "source/android/settings.gradle": "f641910a95bfcb3e165bd6cd0cc1c26f6eec4d261db871c661153d8f61e5e0ea",
+    "source/hooks/cleanup.py": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e",
+    "source/hooks/collect.py": "4d0197c685c2b9321549aa2e2a5209e2a0624c0c0847e96f7319f219b7133492",
+    "source/hooks/initialize.py": "9c3e69e8b7a45a32ea462deee2d38b990aa176283ec75ef0db4e8dc3b066c4a2",
+    "source/project.json": "d8c4f50cb7825198a578ce41ebc95ff730b7deabab8c5988c88759c745a4a03a",
+    "user_simulation.json": "235b5e6c8c05a33c1bdd5ea98a95f870cd44cd0bcc0c10280dfc90bc30825c56"
+  },
+  "verifier_contract_revision": {
+    "version": "MWS_180-value-and-payment-20261109-v1",
+    "date": "2026-11-09",
+    "changed_assets": [
+      "evaluator_assets/ask_user_manifest.json",
+      "evaluator_assets/handoff/user_simulation.json"
+    ],
+    "note": "Update only the runtime simulated-user contract; original source_hashes and handoff_hashes retain historical provenance. App, Query and source oracle remain unchanged."
+  }
+}

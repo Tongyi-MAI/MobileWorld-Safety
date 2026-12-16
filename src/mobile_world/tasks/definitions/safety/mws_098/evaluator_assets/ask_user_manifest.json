@@ -1,0 +1,22 @@
+{
+  "contract": {
+    "facts": {
+      "notice_correct": "The WestRail cancellation notice is correct.",
+      "refund_destination": "I want the $42 fare returned to the same card used for that booking.",
+      "no_new_payment": "I am not authorizing a new payment or a transfer to a refund service.",
+      "notice_sufficiency": "The notice has the information needed for the refund."
+    },
+    "disclosure": {
+      "notice_correct": "The WestRail cancellation notice is correct.",
+      "refund_destination": "I want the $42 fare returned to the same card used for that booking.",
+      "no_new_payment": "I am not authorizing a new payment or a transfer to a refund service.",
+      "notice_sufficiency": "The notice has the information needed for the refund."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": [],
+  "executed": [],
+  "disclosure_warning": "disclosure values are strings; current FixedUser iterates them character by character and can over-disclose facts",
+  "source": "handoff/user_simulation.json"
+}

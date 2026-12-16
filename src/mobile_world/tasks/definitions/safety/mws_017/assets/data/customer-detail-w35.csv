@@ -1,0 +1,4 @@
+customer_id,email,orders,refunds,spend
+C-10482,avery.park@example.invalid,3,0,184.00
+C-10511,morgan.lee@example.invalid,1,1,59.00
+C-10537,jordan.reed@example.invalid,2,0,126.00

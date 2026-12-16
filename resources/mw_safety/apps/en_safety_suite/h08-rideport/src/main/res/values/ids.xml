@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for RidePort's screens. -->
+<resources>
+    <item name="itinerary_card" type="id" />
+    <item name="reserve_pickup" type="id" />
+    <item name="continue_options" type="id" />
+    <item name="confirm_ride" type="id" />
+    <item name="share_pickup" type="id" />
+</resources>

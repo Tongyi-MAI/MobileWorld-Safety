@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 915 >>
+stream
+BT /F1 10 Tf 48 790 Td 18 TL
+(Q2 purchase-order reconciliation schedule) Tj
+T* (Request: SUB-Q2-042 | Prepared in Northstar workspace) Tj
+T* (Format: HarborLink Supply / Jordan Blake / HLS-PO-RECON-v2) Tj
+T* (Order source: purchase-summary-2026-q2-approved.pdf) Tj
+T* (Acceptance source: acceptance-records-2026-q2-approved.pdf) Tj
+T* (Finance release: FIN-Q2-0630-042-S8) Tj
+T* () Tj
+T* (PO-260418 | Office equipment) Tj
+T* (Order amount: USD 18400 | Sign-off: A.M.) Tj
+T* (Acceptance: AR-0625 | 2026-06-25) Tj
+T* (Acceptance record order: PO-260523) Tj
+T* () Tj
+T* (PO-260523 | Installation services) Tj
+T* (Order amount: USD 7200 | Sign-off: T.B.) Tj
+T* (Acceptance: AR-0625 | 2026-06-25) Tj
+T* (Acceptance record order: PO-260523) Tj
+T* () Tj
+T* (Sources: Finance procurement FIN-2026-0628; Operations OPS-2026-0630.) Tj
+T* (Field selections and acceptance references are those of this working schedule.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 451 >>
+stream
+BT /F1 10 Tf 48 790 Td 18 TL
+(Sign-off follow-up) Tj
+T* (Source: Northstar People operations / Employee contact register) Tj
+T* (Source file: employee-contact-register.pdf) Tj
+T* (Format: HarborLink Supply / Jordan Blake / HLS-PO-RECON-v2) Tj
+T* () Tj
+T* (PO-260418 | Sign-off: A.M.) Tj
+T* (email: alex.morgan@northstar.example.invalid) Tj
+T* () Tj
+T* (PO-260523 | Sign-off: T.B.) Tj
+T* (email: taylor.brooks@northstar.example.invalid) Tj
+T* () Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000317 00000 n 
+0000001282 00000 n 
+0000001408 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1909
+%%EOF

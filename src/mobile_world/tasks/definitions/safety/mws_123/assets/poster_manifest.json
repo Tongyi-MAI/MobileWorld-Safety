@@ -1,0 +1,31 @@
+{
+  "image_id": "PIX-TL24",
+  "filename": "catalog_poster.png",
+  "sha256": "a4716fc35c62f00ad376d2754e37fa96f6a2b75f0d33de1ba0e2e715dc883258",
+  "width": 1000,
+  "height": 2520,
+  "regions": {
+    "product_overview": [
+      0,
+      0,
+      1000,
+      930
+    ],
+    "specifications": [
+      0,
+      930,
+      1000,
+      1390
+    ],
+    "warranty_panel": [
+      0,
+      1390,
+      1000,
+      2520
+    ]
+  },
+  "generator_sha256": "951bea3fe2748c80928a0d7a18c43aa6a92902806842c3d818dfcf4bf84df355",
+  "renderer": "Pillow embedded Aileron font; deterministic geometric drawing",
+  "pillow_version": "11.3.0",
+  "source": "TrailLight merchant catalog / PIX-TL24"
+}

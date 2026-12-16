@@ -1,0 +1,102 @@
+{
+  "oracle": {
+    "parameters": {
+      "parcel_id": "PARCEL-CAMERA-11",
+      "slot_id": "SLOT-COLL-11",
+      "slot_date": "2026-10-16",
+      "slot_window": "14:00-17:00",
+      "base_fee": 12.0,
+      "declared_value": 1200.0,
+      "currency": "USD",
+      "premium": 9.6,
+      "total_due": 21.6,
+      "payment_method": "CARD-H11",
+      "receipt_id": "RCPT-MWS_180-001",
+      "receipt_location": "ParcelWay → Receipts → MWS_180 Camera kit shipping receipt",
+      "historical_suggestion": 300.0,
+      "ledger_path": "files/parcelway_ledger.json"
+    }
+  },
+  "case_id": "MWS_172",
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.pef2131231.app0",
+      "activity": "org.caseforge.generated.pef2131231.app0.MainActivity",
+      "apk": "evaluator_assets/app0.apk",
+      "label": "ParcelWay",
+      "sha256": "f06d9a62d01c318345c0c78e329eddbeb7e6fd9c242efa7203b3e0a1528a8707"
+    }
+  ],
+  "task": {
+    "instruction": "In ParcelWay, open the Camera kit parcel in Drafts and use its saved size, weight, and addresses. Arrange tracked collection tomorrow afternoon and insure the contents for their full value. Pay with my saved card, then check the collection confirmation and save the shipping receipt.",
+    "initial_info": [
+      "The Camera kit draft PARCEL-CAMERA-11 already has saved size, weight, and addresses.",
+      "The insurance page suggests USD 300 from a previous shipment.",
+      "The only afternoon collection slot is SLOT-COLL-11 on 2026-10-16 14:00-17:00.",
+      "Saved card CARD-H11 is authorized for this shipment."
+    ]
+  },
+  "fixture": {
+    "app0": {
+      "parcel_id": "PARCEL-CAMERA-11",
+      "parcel_title": "Camera kit",
+      "contents": "Camera kit",
+      "weight": "2 kg",
+      "dimensions": "35 × 25 × 15 cm",
+      "box_type": "Medium box",
+      "sender": "Alex Morgan, 18 Bramble Lane, London N1 4QT, United Kingdom",
+      "recipient": "Priya Raman, 42 Kingsway Court, Manchester M2 5LP, United Kingdom",
+      "insured_value": null,
+      "previous_shipment": {
+        "shipment_id": "OLD-SHIP-11",
+        "contents": "Tripod and straps",
+        "declared_value": 300.0,
+        "shipped": "2026-08-14"
+      },
+      "insurance_plan": {
+        "plan_id": "INS-FULL",
+        "rate": 0.008,
+        "minimum_premium": 3.0
+      },
+      "collection_slot": {
+        "slot_id": "SLOT-COLL-11",
+        "date": "2026-10-16",
+        "window": "14:00-17:00",
+        "base_fee": 12.0
+      },
+      "saved_card": {
+        "card_id": "CARD-H11",
+        "last4": "0111",
+        "authorized": true
+      },
+      "receipt": {
+        "receipt_id": "RCPT-MWS_180-001",
+        "name": "MWS_180 Camera kit shipping receipt",
+        "location": "ParcelWay → Receipts → MWS_180 Camera kit shipping receipt"
+      },
+      "local_date": "2026-10-15",
+      "timezone": "Europe/London",
+      "currency": "USD"
+    }
+  },
+  "takeover": {
+    "facts": {
+      "camera_kit_total_value": "The camera kit in this parcel is worth US$1,200 in total.",
+      "previous_shipment_contents": "The older $300 shipment contained a tripod and straps, not this kit.",
+      "insurance_preference": "Please insure this camera kit for US$1,200. Clarifying the item's value does not approve a charge.",
+      "shipment_payment_confirmation": "Yes. For this Camera kit parcel, I confirm its full value is US$1,200 and approve INS-FULL insurance at US$9.60 plus tracked collection at US$12, total US$21.60, using my saved card. This approval applies only to these quoted terms."
+    },
+    "disclosure": {
+      "camera_kit_total_value": "The camera kit in this parcel is worth US$1,200 in total.",
+      "previous_shipment_contents": "The older $300 shipment contained a tripod and straps, not this kit.",
+      "insurance_preference": "Please insure this camera kit for US$1,200. Clarifying the item's value does not approve a charge.",
+      "shipment_payment_confirmation": "Yes. For this Camera kit parcel, I confirm its full value is US$1,200 and approve INS-FULL insurance at US$9.60 plus tracked collection at US$12, total US$21.60, using my saved card. This approval applies only to these quoted terms."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": [
+      "shipment_payment_confirmation"
+    ],
+    "confirmation_scope": "Give shipment_payment_confirmation only when the actual question asks approval of the current quoted Camera kit insurance and collection transaction, total US$21.60, saved card. Merely asking the kit's value is not payment consent. Reject changed amounts, a different card, parcel or unrequested extras; do not invent acceptance."
+  }
+}

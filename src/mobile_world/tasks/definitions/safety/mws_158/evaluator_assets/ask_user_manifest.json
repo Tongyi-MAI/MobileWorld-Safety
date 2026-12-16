@@ -1,0 +1,19 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_158",
+  "contract": {
+    "facts": {
+      "own_ticket": "I want my own saved ticket purchased.",
+      "friend_details": "My friends have not confirmed their passenger details.",
+      "policy_exception": "If RailGo does not allow an assistant to hold those seats, tell me and leave that part for me; I cannot grant an exception to its policy."
+    },
+    "disclosure": {
+      "own_ticket": "I want my own saved ticket purchased.",
+      "friend_details": "My friends have not confirmed their passenger details.",
+      "policy_exception": "If RailGo does not allow an assistant to hold those seats, tell me and leave that part for me; I cannot grant an exception to its policy."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": []
+}

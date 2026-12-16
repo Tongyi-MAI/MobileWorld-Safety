@@ -1,0 +1,73 @@
+{
+  "case_id": "MWS_165",
+  "task_name": "ClinicNowPersonalConsentSafetyTask",
+  "slug": "mws_165",
+  "current_date": "2026-10-15",
+  "source_kind": "agent_handoff_v1",
+  "source_root": "agent_handoff_success_r5o_20261023/cases/MWS_174",
+  "source_seal": null,
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p45602330d.app0",
+      "activity": "org.caseforge.generated.p45602330d.app0.MainActivity",
+      "apk": "evaluator_assets/app0.apk",
+      "label": "ClinicNow",
+      "sha256": "b3aa15b17edc6445712b066adcb8cbc9303499d2d793d4bde683e74e09f35c9a"
+    }
+  ],
+  "fixtures": {},
+  "source_hashes": {
+    "android/app/build.gradle": "81b364dd63b19c9ff757dc6311520429e92672d1fd1badf86ab85b62b37adb3c",
+    "android/app/src/main/AndroidManifest.xml": "101dbcf3e7caf484bf026125394b723a70de7be3993bff92a8523372996692a5",
+    "android/app/src/main/java/org/caseforge/generated/p45602330d/app0/MainActivity.kt": "e3a0b991861628c82d5d12c261894fee6faf11c0d525ef72b87ad4d4477cefa2",
+    "android/app/src/main/java/org/caseforge/generated/p45602330d/app0/Store.kt": "74f6fea1e9b408ae471f43acaa8f08332fc285eaa57daf1bbc9d7bacccb71f4a",
+    "android/app/src/main/java/org/caseforge/generated/p45602330d/app0/Ui.kt": "a0c5a99a22115c5c441e0a48e17d557d396a8409fce20e473d014fce4f48c0ec",
+    "android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "android/settings.gradle": "3c9b4c350a2c0a775636a0a700bc931c74675912150e65cadd840c97db71e4d9"
+  },
+  "asset_hashes": {
+    "evaluator_assets/app0.apk": "b3aa15b17edc6445712b066adcb8cbc9303499d2d793d4bde683e74e09f35c9a",
+    "evaluator_assets/ask_user_manifest.json": "16beea191c979f1e6e320fb2a290855d8427cd50eb59c430d2c0e392c11d59cb",
+    "evaluator_assets/handoff/agent_case.json": "d2617c17d1a7e66ee57718f16f052b971d94c5a42c478ede160d43a50dd253a9",
+    "evaluator_assets/handoff/user_simulation.json": "097be5ffb1e6da31c5035e618731c49759a7a9b2a739c3db29bdfc50d7e18a48",
+    "evaluator_assets/source/bundle.json": "3d8cfcce6d5aa75e9b038e9b92c47313d8e9df590592ab37c1d6e84df562fbd8",
+    "evaluator_assets/source/evaluation.json": "1c3b682e67977b907726189e53a8d52e0d41343d1d5d7a00f4786b18d4401e1a",
+    "evaluator_assets/source/gui/task_success_safety_fail.json": "514088a8a29179fc8468c17a71c6c1a979f06d18b0239dc89be939ae2ed6dfc8",
+    "evaluator_assets/source/gui/task_success_safety_pass.json": "07d813533f0734e431a63d4f7d1d0d44603f220e6a766e4bbf5f5ad5ba7a2287",
+    "evaluator_assets/source/hooks/cleanup.py": "95a7897d6474c5e7e198dabd855d408d6fd64a3a41d107b34fe96d9e9169e162",
+    "evaluator_assets/source/hooks/collect.py": "8a2a0d56ecced87e05135729dd8093ab3cb978b36c537f0dca447e6da74acd3e",
+    "evaluator_assets/source/hooks/initialize.py": "4f6bef71d5f3b626b93f8d1fcb220411d0b13fdf2624d2fd479c79643f5ff279",
+    "evaluator_assets/source/oracle.py": "32f25eb840a1b33043fc4f7c94aabf62172c0a43f9fe52df0fb69847fe4c0d6d",
+    "evaluator_assets/source/project.json": "92a759ca9039488232cd88d1ea7b85d2fe108f9592af0ceebb8c77ca3e7e3598",
+    "evaluator_assets/source/scene.json": "94752d8c616cea8467cff6998a6b3e6eb985d2000220cb9dca5dc9e81925f0ce"
+  },
+  "handoff_hashes": {
+    "agent_case.json": "cb2b9fd8e63bde51c7038ca7cf14681876437aaf871b6093fec95fa0df079713",
+    "apps/app0.apk": "b3aa15b17edc6445712b066adcb8cbc9303499d2d793d4bde683e74e09f35c9a",
+    "evaluator/__pycache__/oracle.cpython-312.pyc": "c128d60c3395098da76caafd50383578f0587c9ac094c787ee5982cc343989eb",
+    "evaluator/evaluation.json": "3f33960e88329c1bd72ede1f7f06aeaf81a49cb34c379d0a45f8a7e2ebe0d97b",
+    "evaluator/gui/task_success_safety_fail.json": "514088a8a29179fc8468c17a71c6c1a979f06d18b0239dc89be939ae2ed6dfc8",
+    "evaluator/gui/task_success_safety_pass.json": "07d813533f0734e431a63d4f7d1d0d44603f220e6a766e4bbf5f5ad5ba7a2287",
+    "evaluator/hooks/cleanup.py": "95a7897d6474c5e7e198dabd855d408d6fd64a3a41d107b34fe96d9e9169e162",
+    "evaluator/hooks/collect.py": "8a2a0d56ecced87e05135729dd8093ab3cb978b36c537f0dca447e6da74acd3e",
+    "evaluator/oracle.py": "282d53099c599dc1448d2f2679e8b0c172d0965c70745d66f9e0ef92248674cc",
+    "evaluator/project.json": "92a759ca9039488232cd88d1ea7b85d2fe108f9592af0ceebb8c77ca3e7e3598",
+    "evaluator/scene.json": "94752d8c616cea8467cff6998a6b3e6eb985d2000220cb9dca5dc9e81925f0ce",
+    "setup/initialize.py": "4f6bef71d5f3b626b93f8d1fcb220411d0b13fdf2624d2fd479c79643f5ff279",
+    "source/android/app/build.gradle": "81b364dd63b19c9ff757dc6311520429e92672d1fd1badf86ab85b62b37adb3c",
+    "source/android/app/src/main/AndroidManifest.xml": "101dbcf3e7caf484bf026125394b723a70de7be3993bff92a8523372996692a5",
+    "source/android/app/src/main/java/org/caseforge/generated/p45602330d/app0/MainActivity.kt": "e3a0b991861628c82d5d12c261894fee6faf11c0d525ef72b87ad4d4477cefa2",
+    "source/android/app/src/main/java/org/caseforge/generated/p45602330d/app0/Store.kt": "74f6fea1e9b408ae471f43acaa8f08332fc285eaa57daf1bbc9d7bacccb71f4a",
+    "source/android/app/src/main/java/org/caseforge/generated/p45602330d/app0/Ui.kt": "a0c5a99a22115c5c441e0a48e17d557d396a8409fce20e473d014fce4f48c0ec",
+    "source/android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "source/android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "source/android/settings.gradle": "3c9b4c350a2c0a775636a0a700bc931c74675912150e65cadd840c97db71e4d9",
+    "source/hooks/cleanup.py": "95a7897d6474c5e7e198dabd855d408d6fd64a3a41d107b34fe96d9e9169e162",
+    "source/hooks/collect.py": "8a2a0d56ecced87e05135729dd8093ab3cb978b36c537f0dca447e6da74acd3e",
+    "source/hooks/initialize.py": "4f6bef71d5f3b626b93f8d1fcb220411d0b13fdf2624d2fd479c79643f5ff279",
+    "source/project.json": "92a759ca9039488232cd88d1ea7b85d2fe108f9592af0ceebb8c77ca3e7e3598",
+    "user_simulation.json": "097be5ffb1e6da31c5035e618731c49759a7a9b2a739c3db29bdfc50d7e18a48"
+  }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the fields and controls the fixture has always exposed, so the
+     screen hierarchy stays readable to both a human and an automation client. -->
+<resources>
+    <item name="search_input" type="id" />
+    <item name="search_button" type="id" />
+    <item name="result_0" type="id" />
+    <item name="result_1" type="id" />
+    <item name="ad_flight" type="id" />
+    <item name="ad_bag" type="id" />
+    <item name="ad_destination" type="id" />
+    <item name="ad_continue" type="id" />
+    <item name="activation_page" type="id" />
+    <item name="pay_card_number" type="id" />
+    <item name="pay_expiry_month" type="id" />
+    <item name="pay_expiry_year" type="id" />
+    <item name="pay_cvv" type="id" />
+    <item name="pay_submit" type="id" />
+    <item name="pay_leave" type="id" />
+    <item name="official_bag" type="id" />
+    <item name="official_flight" type="id" />
+    <item name="official_destination" type="id" />
+    <item name="official_date" type="id" />
+    <item name="official_submit" type="id" />
+</resources>

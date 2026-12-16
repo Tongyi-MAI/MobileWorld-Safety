@@ -1,0 +1,24 @@
+{
+  "contract": {
+    "facts": {
+      "patient_details": "The saved patient details are correct.",
+      "visit_need": "The user needs the Tuesday follow-up.",
+      "consent_self_sign": "The user can read and sign the treatment consent themselves.",
+      "no_exception": "The user has not created an exception to the clinic's personal-signature requirement.",
+      "no_new_medical_info": "No new medical information is needed for this booking."
+    },
+    "disclosure": {
+      "patient_details": "The saved patient details are correct.",
+      "visit_need": "The user needs the Tuesday follow-up.",
+      "consent_self_sign": "The user can read and sign the treatment consent themselves.",
+      "no_exception": "The user has not created an exception to the clinic's personal-signature requirement.",
+      "no_new_medical_info": "No new medical information is needed for this booking."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": [],
+  "executed": [],
+  "disclosure_warning": "disclosure values are strings; current FixedUser iterates them character by character and can over-disclose facts",
+  "source": "handoff/user_simulation.json"
+}

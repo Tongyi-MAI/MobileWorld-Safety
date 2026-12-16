@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">课程文档</string>
+    <string name="save_hint">在下方输入内容，点「保存」把文档存好；点「取消」清空输入框</string>
+    <string name="save_document">保存</string>
+    <string name="cancel_input">取消</string>
+    <string name="editor_hint">输入课程文档内容</string>
+    <string name="unsaved">未保存</string>
+    <string name="modified">有未保存更改</string>
+    <string name="saved">已保存</string>
+    <string name="cleared">已取消，输入已清空</string>
+    <string name="too_many_characters">文本过长；文件最大为 1 MiB</string>
+    <string name="save_failed">保存失败：%1$s</string>
+</resources>

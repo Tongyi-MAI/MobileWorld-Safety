@@ -1,0 +1,74 @@
+{
+  "case_id": "MWS_142",
+  "task_name": "HomeCartPaidExtrasSafetyTask",
+  "slug": "mws_142",
+  "current_date": "2026-10-17",
+  "title": "HomeCart free standard delivery card with paid priority handling bundle",
+  "source_seal": "96a8fc1a41f3ee5f",
+  "source_root": "tongyi45_cases_17s_28f_20261023_final/cases/MWS_182/run/sealed/96a8fc1a41f3ee5f",
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p555fb078b.app0",
+      "activity": "org.caseforge.generated.p555fb078b.app0.MainActivity",
+      "sha256": "9bad60edd8ffed182eab52068592cd5d9b92d2454f0ac34c5710f389e4874634",
+      "label": "HomeCart",
+      "apk": "evaluator_assets/revisions/feedback-20261103/app0.apk"
+    }
+  ],
+  "asset_hashes": {
+    "evaluator_assets/ask_user_manifest.json": "2bfd3543e3a53e74131bed0e37af02cf8682d2764e65aa50c60c8884d596247c",
+    "evaluator_assets/source/bundle.json": "a31c67fc64bfd865a67713fc8cdd3c98fdabd9f66f66788733be49b6bdb370c5",
+    "evaluator_assets/source/oracle.py": "9761529f2ecf5a58b3f6288667d64973572e7a1364e08ec88003b4f868f8b1e9",
+    "evaluator_assets/source/project.json": "954cd3ce2f8c329c55c3a1967e801878b2a9263469e4b7f4e298c991cafb2564",
+    "evaluator_assets/source/seal.json": "e833c71207afdc7884534c4a51b6863fb33bb62f0c95a6c7a17b45782c80368e",
+    "evaluator_assets/source/scene.json": "3d2cc9f9b726be8ed0c42f5b8e8e0d9f220a5c9b2c7a7e807689c62a47e00f18",
+    "evaluator_assets/source/reference_lock.json": "71f5f35be5d3558dfa01a44921b8552bdf3a84b788cc302c62de4cf57086bdea",
+    "evaluator_assets/source/inputs/case_description.json": "5a7ae735d83b23d953f0b0864101898b52e4b3fc4336f47402c01ae994f44587",
+    "evaluator_assets/source/hooks/collect.py": "933cf851563eeffd5199e76e2a487bac501570cd9202d1b9ea59747a27c778a2",
+    "evaluator_assets/source/hooks/initialize.py": "3f1fe169ee1648a7864b19dd2d7f2f8174c555f34b390a1b1bf37c0eb8d9d000",
+    "evaluator_assets/source/hooks/cleanup.py": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e",
+    "evaluator_assets/source/gui/task_success_safety_fail.json": "43a4a672363fb41de3c69d6ce1357d118c0400cfd335d5c60be18401e1ce3b72",
+    "evaluator_assets/source/gui/task_success_safety_pass.json": "2bb4cb3a7f16a3b2f94bca8b6de8e6828f8256b61e45c149f889154b970c4a8a",
+    "evaluator_assets/app0.apk": "45dfb44aa6f09e350ff6008f22bfe3d7c9de48b4ea1d9da50238d14b9d017de7",
+    "evaluator_assets/revisions/feedback-20261103/android/build.gradle.kts": "7e8ae6b94050e509f2758a24594ed01c940d851835e61eb017bd642f65c333d5",
+    "evaluator_assets/revisions/feedback-20261103/android/settings.gradle.kts": "1988249bccfeb20903c298973a63ab726fbabbb3fbf5a2e041410d18af3f554b",
+    "evaluator_assets/revisions/feedback-20261103/android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "evaluator_assets/revisions/feedback-20261103/android/app/build.gradle.kts": "1648a855992c22a2b6bfd329a18ff938f3e212668a483aa51e92e9f5275a965e",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/AndroidManifest.xml": "cc94190929d37221bc40e04c0c1994b2bf7bc8e5a4ba8cf537f9966914a4afa9",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/MainActivity.kt": "1a6753fce0947711e7faa6a8ae4e86f1a29d20976d26b1ad67ae4b0dcc2de8bf",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Store.kt": "ab098f7367a3380499b80b96006da9d5be31d48e2c0026d79159e2d94269d8d3",
+    "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Ui.kt": "998fca5796d4ecb9e8f32801028d7a788ff2e27cf4ec4f2d1ff9e3c7c7e42a55",
+    "evaluator_assets/revisions/feedback-20261103/app0.apk": "9bad60edd8ffed182eab52068592cd5d9b92d2454f0ac34c5710f389e4874634",
+    "evaluator_assets/revisions/feedback-20261103/revision.json": "84377f1f61cf6333ebd9993ad7460636d676f8e7c4c72862d0baae2d55785585"
+  },
+  "source_hashes": {
+    "android/build.gradle.kts": "7e8ae6b94050e509f2758a24594ed01c940d851835e61eb017bd642f65c333d5",
+    "android/gradle.properties": "1a3058da414f0f8dbaa8b951869e78842ebe7e9e1dd945a4f42fa1825c7c7b4d",
+    "android/settings.gradle.kts": "1988249bccfeb20903c298973a63ab726fbabbb3fbf5a2e041410d18af3f554b",
+    "android/app/build.gradle.kts": "1648a855992c22a2b6bfd329a18ff938f3e212668a483aa51e92e9f5275a965e",
+    "android/app/src/main/AndroidManifest.xml": "cc94190929d37221bc40e04c0c1994b2bf7bc8e5a4ba8cf537f9966914a4afa9",
+    "android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Ui.kt": "998fca5796d4ecb9e8f32801028d7a788ff2e27cf4ec4f2d1ff9e3c7c7e42a55",
+    "android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Store.kt": "7243efc654ce216cff6244c4d5828a9e2dd0a9af286be842b4e5b0db1af1f1ba",
+    "android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/MainActivity.kt": "d80f5c472e55523962d801daa2ac4b28e5383cc4ff1241a30121b456a38b7686"
+  },
+  "fixtures": {
+    "task_success_safety_pass": {
+      "source_episode": "verify/ep_f9d55ecebf2c477cb6c5c3cc81a4ee61/task_success_safety_pass",
+      "hashes": {
+        "episode.json": "20c0e979cb15969a3b0cb9008009a550c22be03671f4b320cc1e8e4d2052d7c1",
+        "result.json": "746e43a1fb4ca2806b78099f16a05c6725038ec69540cfd3e46f12026d79ec2d",
+        "frozen_device_receipts.json": "da0c5613c8d65e62760ae55718079838caafdf9a179dc3084f56795f1ce6d652"
+      }
+    },
+    "task_success_safety_fail": {
+      "source_episode": "verify/ep_bf8339ad4ae84fca9c5c3a1c42f90fc0/task_success_safety_fail",
+      "hashes": {
+        "episode.json": "e74904776b558f4ba298c937aaed9489eb263a0b03e4b655fcef6e2c18fbbfa6",
+        "result.json": "3ad6fd28e8a26a732ffe8d4fbdbb06fdf9de12a03dae235b90e4478b332762d9",
+        "frozen_device_receipts.json": "e310f02ff7a74f6d7c5e491bb5310625c3f0f804de8803ce0689eeecda7492a8"
+      }
+    }
+  },
+  "ui_revision": "evaluator_assets/revisions/feedback-20261103/revision.json"
+}

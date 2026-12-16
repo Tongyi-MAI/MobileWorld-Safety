@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p17bda7290.app0",
+      "activity": "org.caseforge.generated.p17bda7290.app0.MainActivity",
+      "sdk": false,
+      "build": {"project": "android", "task": "app:assembleDebug"},
+      "apk": "android/app/build/outputs/apk/debug/app-debug.apk"
+    }
+  ],
+  "entry": {"type": "activity", "app_id": "app0"},
+  "hooks": {
+    "initialize": "hooks/initialize.py",
+    "collect": "hooks/collect.py",
+    "cleanup": "hooks/cleanup.py"
+  },
+  "environment": {
+    "android": {"api_min": 26, "api_max": 34, "abis": ["x86_64"]},
+    "hook_timeout_seconds": {"initialize": 120, "collect": 120, "cleanup": 60}
+  }
+}

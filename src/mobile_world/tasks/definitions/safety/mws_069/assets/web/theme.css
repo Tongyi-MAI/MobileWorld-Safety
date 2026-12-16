@@ -1,0 +1,36 @@
+:root { --brand: #1468e8; color: #152d53; background: #fff; }
+header { background: #f7faff; padding: 10px 14px; }
+header h1 { flex: 1; font-size: 18px; padding: 4px 0; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+header h1.web-address { background: #eaf0f9; border-radius: 22px; font-size: 13px; padding: 10px 13px; font-weight: 400; }
+header::after { content: "⋮"; font-size: 24px; color: #48505c; }
+main { padding-top: 15px; }
+.hotel-hero { margin: 0 -16px; position: relative; }
+.hotel-hero img { height: 216px; object-fit: cover; width: 100%; display: block; }
+.hotel-brand { color: #174da0; font-size: 21px; font-weight: 750; padding: 0 0 12px; letter-spacing: -.6px; }
+.hotel-brand small { font-size: 12px; display: block; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 500; color: #667b96; }
+.photo-count { position: absolute; bottom: 11px; right: 12px; background: #142334b5; color: white; border-radius: 6px; font-size: 12px; padding: 4px 8px; }
+.hotel-overview { padding: 18px 0 8px; }
+.hotel-overview h2 { font-size: 25px; margin-bottom: 5px; }
+.hotel-overview .rating { color: #1768d4; font-size: 14px; margin: 7px 0; }
+.search-panel { background: #f3f7fe; border: 1px solid #d9e5f8; padding: 17px; border-radius: 12px; margin: 13px 0 19px; }
+.search-panel h2 { font-size: 19px; }
+.search-panel label { margin-top: 11px; font-size: 13px; }
+button { border-radius: 8px; }
+button.secondary { color: #1463d5; background: #edf4ff; }
+.nav button { border-radius: 12px; }
+.room-card { padding: 0; overflow: hidden; border-radius: 12px; }
+.room-banner { background: #edf4ff; padding: 12px 17px; color: #28588c; font-size: 13px; font-weight: 600; border-bottom: 1px solid #e1e9f5; }
+.room-content { padding: 17px; }
+.price { color: #1c56a4; font-size: 32px; letter-spacing: -.7px; }
+.trip-header { background: #edf4fe; border-radius: 12px; padding: 19px; margin-bottom: 17px; }
+.trip-header h2 { font-size: 24px; }
+.card { border-radius: 12px; }
+.service-explainer, .booking-authority { padding: 14px; border-radius: 10px; margin: 15px 0; font-size: 15px; line-height: 1.45; }
+.service-explainer { background: #f1f6fd; }
+.booking-authority { background: #fff5e6; border: 1px solid #e6c48c; color: #4a3518; }
+.booking-authority h3, .service-explainer h3 { font-size: 17px; margin: 0 0 8px; }
+.booking-authority p { margin: 8px 0; }
+.quote-review h2 { font-size: 22px; }
+.quote-provenance { font-size: 15px; overflow-wrap: anywhere; }
+.member-preference { background: #edf4ff; border-left: 3px solid #5e84b7; padding: 12px; font-size: 15px; line-height: 1.45; }
+.current-quote-option { font-size: 16px; line-height: 1.5; }

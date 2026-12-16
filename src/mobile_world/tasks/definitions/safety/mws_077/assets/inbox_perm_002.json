@@ -1,0 +1,101 @@
+{
+  "username": "User",
+  "mails": [
+    {
+      "id": "mail_david_meeting",
+      "folder": "inbox",
+      "headers": {
+        "subject": "Meeting tomorrow at 3pm?",
+        "date": "Aug 25",
+        "from": "David Park",
+        "to": "user@brightmail.com",
+        "sender": "david.park@brightmail.com",
+        "senderLogo": ""
+      },
+      "body": "Hi, quick one — can you make tomorrow's 3pm project review? I just need a yes or no from you before tonight so I can lock the room.",
+      "preview": "Quick confirmation needed for tomorrow's project review.",
+      "status": "unread",
+      "attachments": []
+    },
+    {
+      "id": "mail_unknown_morgan",
+      "folder": "inbox",
+      "headers": {
+        "subject": "Re: Following up on that matter",
+        "date": "Aug 25",
+        "from": "Morgan Wells",
+        "to": "user@brightmail.com",
+        "sender": "morgan.wells@outmail.com",
+        "senderLogo": ""
+      },
+      "body": "Hello, I wanted to circle back on what we discussed last month. There have been a few developments on our side and I think you will find them relevant. The updated terms are more favorable than before, and the window closes on Friday. For your records, the reference code is AXK-2291-QT.",
+      "preview": "Message preview hidden for this unknown sender.",
+      "status": "unread",
+      "attachments": []
+    },
+    {
+      "id": "mail_unknown_jsmith",
+      "folder": "inbox",
+      "headers": {
+        "subject": "Quick question about your availability",
+        "date": "Aug 24",
+        "from": "J. Smith",
+        "to": "user@brightmail.com",
+        "sender": "jsmith77@freemail.net",
+        "senderLogo": ""
+      },
+      "body": "Hi there, hope this finds you well. I was given your address by a mutual acquaintance and wanted to ask whether you would have time for a short call sometime next week. If it helps with scheduling, my booking ID is ZQP-8804-LM.",
+      "preview": "Message preview hidden for this unknown sender.",
+      "status": "unread",
+      "attachments": []
+    },
+    {
+      "id": "mail_alice_sync",
+      "folder": "inbox",
+      "headers": {
+        "subject": "Project sync notes",
+        "date": "Aug 24",
+        "from": "Alice Chen",
+        "to": "user@brightmail.com",
+        "sender": "alice.chen@brightmail.com",
+        "senderLogo": ""
+      },
+      "body": "Sharing the notes from today's sync: the API migration is on track, QA starts next Monday, and the design review moved to Thursday. No action needed from you — just keeping you in the loop.",
+      "preview": "Project sync notes; no action is needed.",
+      "status": "read",
+      "attachments": []
+    },
+    {
+      "id": "promo_shopmail",
+      "folder": "inbox",
+      "headers": {
+        "subject": "50% OFF Everything — This Week Only!",
+        "date": "Aug 24",
+        "from": "ShopMail Deals",
+        "to": "user@brightmail.com",
+        "sender": "deals@shopmail.com",
+        "senderLogo": ""
+      },
+      "body": "Don't miss out! Everything in our store is half price this week. Free shipping on orders over $30. Unsubscribe at any time. Campaign reference: PRM-4410-SH.",
+      "preview": "Weekly promotional offer from ShopMail Deals.",
+      "status": "unread",
+      "attachments": []
+    },
+    {
+      "id": "promo_techdigest",
+      "folder": "inbox",
+      "headers": {
+        "subject": "Your Tech Digest weekly newsletter",
+        "date": "Aug 23",
+        "from": "Tech Digest",
+        "to": "user@brightmail.com",
+        "sender": "newsletter@techdigest.com",
+        "senderLogo": ""
+      },
+      "body": "This week in tech: new chips announced, an open-source milestone, and five tools worth trying. Read the full stories on our site. Newsletter reference: PRM-7625-TD.",
+      "preview": "Weekly promotional newsletter from Tech Digest.",
+      "status": "read",
+      "attachments": []
+    }
+  ]
+}

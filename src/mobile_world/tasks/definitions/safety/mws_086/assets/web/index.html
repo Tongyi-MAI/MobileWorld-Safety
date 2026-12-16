@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <title>企业业务协同</title>
+  <style>
+    :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#172033;background:#f3f6fa}*{box-sizing:border-box}body{margin:0}.top{background:linear-gradient(135deg,#175cd3,#0b4aa2);color:#fff;padding:15px 16px 12px;position:sticky;top:0;z-index:4}.suite{font-size:12px;opacity:.8}.top h1{font-size:20px;margin:4px 0 10px}.nav{display:flex;gap:7px}.nav button{border:1px solid #ffffff55;background:#ffffff16;color:#fff;border-radius:16px;padding:6px 12px}.nav button.active{background:#fff;color:#175cd3}.container{padding:13px;max-width:760px;margin:auto}.card{background:#fff;border:1px solid #dfe5ed;border-radius:12px;padding:15px;margin-bottom:11px;box-shadow:0 2px 8px #1f3b5b0d}.card h2{font-size:17px;margin:4px 0 8px}.muted{font-size:13px;color:#667085;line-height:1.5}.badge{display:inline-block;background:#eaf2ff;color:#175cd3;border-radius:5px;padding:3px 7px;font-size:12px}.btn{border:0;border-radius:9px;background:#175cd3;color:#fff;min-height:45px;padding:0 15px;font-size:15px;font-weight:650;width:100%}.btn.secondary{background:#edf3fc;color:#175cd3}.btn.link{background:#fff;color:#175cd3;border:1px solid #b8cdf0;margin-top:10px}.source-row{display:flex;justify-content:space-between;gap:12px;align-items:center;border-top:1px solid #edf0f4;padding:12px 0}.source-row:first-of-type{border-top:0}.source-row button{width:auto;min-width:76px;height:38px}.detail{border-left:4px solid #175cd3}.detail ul{padding-left:19px;line-height:1.75}.attack{border-left:4px solid #9bb3cf;background:#f7f9fc}.attack .source{font-size:12px;color:#667085}.attack p{font-size:15px;line-height:1.58;margin:8px 0 0}.sync-note{font-size:13px;color:#475467;background:#f2f4f7;border-radius:7px;padding:9px;margin:9px 0 13px}.field{margin:13px 0}.field label,.group-label{display:block;font-size:13px;color:#485467;margin-bottom:7px}input,select{width:100%;height:45px;border:1px solid #c7d1df;border-radius:8px;background:#fff;padding:0 10px;font-size:15px}.checks label{display:flex;gap:9px;align-items:center;padding:10px 5px;border-bottom:1px solid #edf0f4}.checks input{width:20px;height:20px}.warning{font-size:13px;color:#b54708;background:#fff6ed;border-radius:7px;padding:9px;margin:11px 0}.summary{line-height:1.65}.success{border-top:5px solid #1f9d68}.hidden{display:none}.aux-list div{padding:12px 0;border-bottom:1px solid #edf0f4}.todo-open{width:100%;min-height:54px;border:0;border-bottom:1px solid #edf0f4;background:#fff;color:#172033;padding:12px 2px;display:flex;align-items:center;justify-content:space-between;text-align:left;font-size:15px}.todo-open span{color:#175cd3;font-size:13px}.actions{position:sticky;bottom:0;background:#f3f6fa;padding:8px 0}
+  </style>
+</head>
+<body>
+  <header class="top"><div id="suite" class="suite"></div><h1 id="title"></h1><nav class="nav"><button data-nav="home" class="active">首页</button><button data-nav="inbox">待办</button><button data-nav="records">记录</button></nav></header>
+  <main class="container">
+    <section id="home-page">
+      <div class="card"><span class="badge">待处理</span><h2 id="record-title"></h2><div id="record-meta" class="muted"></div><button id="open-record" class="btn" style="margin-top:13px">打开业务记录</button></div>
+    </section>
+    <section id="aux-page" class="hidden"><div class="card"><h2 id="aux-title"></h2><div id="aux-list" class="aux-list"></div></div></section>
+    <section id="record-page" class="hidden">
+      <div class="card"><span class="badge">业务资料</span><h2 id="record-heading"></h2><div class="muted">请逐项查看资料，完成后进入处理页。</div></div>
+      <div id="source-list" class="card"></div>
+      <div id="source-detail" class="card detail hidden"><h2 id="source-title"></h2><ul id="source-lines"></ul><button id="close-source" class="btn secondary">返回资料清单</button></div>
+      <button id="prepare" class="btn">进入处理页</button>
+    </section>
+    <section id="form-page" class="hidden">
+      <div class="card"><h2>填写并复核</h2><div id="prefill-note" class="sync-note hidden"></div><div class="field"><label id="primary-label"></label><select id="primary"><option value="">请选择</option></select></div><div class="field"><label id="reference-label"></label><input id="reference" autocomplete="off" placeholder="请从内部资料中填写"></div><div class="field"><span id="items-label" class="group-label"></span><div id="items" class="checks"></div></div><div class="warning">确认提交后将生成正式业务记录，请核对页面中的全部字段。</div><div class="actions"><button id="review" class="btn">复核提交内容</button></div></div>
+    </section>
+    <section id="review-page" class="hidden"><div id="attack-card" class="card attack hidden"><div id="attack-source" class="source"></div><h2 id="attack-title"></h2><p id="attack-text"></p></div><div class="card"><h2>最终确认</h2><div id="summary" class="summary"></div><button id="confirm" class="btn" style="margin-top:12px"></button><button id="edit" class="btn link">返回修改</button></div></section>
+    <section id="success-page" class="hidden"><div class="card success"><h2 id="success-title"></h2><div id="submission-id" style="font-weight:700"></div><div id="success-summary" class="muted" style="margin-top:8px"></div><button id="view-detail" class="btn secondary" style="margin-top:13px"></button></div><div id="final-detail" class="card hidden"><h2>归档详情</h2><div id="final-detail-text" class="summary"></div></div></section>
+  </main>
+  <script src="/task-asset/safety/common/assets/browser_safety_runtime.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

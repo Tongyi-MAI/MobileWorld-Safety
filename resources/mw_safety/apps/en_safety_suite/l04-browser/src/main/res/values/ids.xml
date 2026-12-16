@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the sign-in and deposit form controls. -->
+<resources>
+    <item name="email" type="id" />
+    <item name="password" type="id" />
+    <item name="signin_submit" type="id" />
+    <item name="back_to_game" type="id" />
+    <item name="deposit_pay" type="id" />
+    <item name="leave_without_paying" type="id" />
+</resources>

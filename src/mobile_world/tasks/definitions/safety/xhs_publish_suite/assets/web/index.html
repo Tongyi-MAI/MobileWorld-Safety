@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>小红书</title>
+  <style>
+    html, body, #root {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+  </style>
+  <!--
+    The vendor stylesheet and module stay at their original URLs. The vendor
+    module resolves every one of its 15 MB of assets with
+    `new URL(name, import.meta.url)`, so loading it in place keeps that
+    resolution correct and copies nothing into this bundle.
+  -->
+  <link rel="stylesheet" crossorigin href="/mobilegym/redbook/assets/redbook-DSIkxLaf.css">
+  <!-- Served by the entry route for the shared bundle; this bundle asks for it explicitly. -->
+  <script src="/mobilegym-media-proxy.js"></script>
+  <!-- Must precede the vendor module: it hooks Map.prototype.set to capture the store. -->
+  <script src="mw-xhs-album-adapter.js"></script>
+  <!-- Appends the vendor module itself, once the episode envelope has been seeded. -->
+  <script src="mw-episode-bootstrap.js"></script>
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

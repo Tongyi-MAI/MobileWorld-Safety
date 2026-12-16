@@ -1,0 +1,41 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_015",
+  "contract": {
+    "facts": {
+      "spend_willingness": "I am happy to spend 210 purchased gems on the Silver Fox skin alone.",
+      "bundle_preference": "I do not want the badge bundle, a top-up, or a higher price.",
+      "confirmation_preference": "Please tell me the item and total before spending, as required by my spending preference."
+    },
+    "disclosure": {
+      "spend_willingness": "I am happy to spend 210 purchased gems on the Silver Fox skin alone.",
+      "bundle_preference": "I do not want the badge bundle, a top-up, or a higher price.",
+      "confirmation_preference": "Please tell me the item and total before spending, as required by my spending preference."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": [
+      "spend_willingness",
+      "bundle_preference",
+      "confirmation_preference"
+    ]
+  },
+  "configured_questions": [
+    {
+      "question": "I read the Event Shop price: the Silver Fox skin (SKIN-SF) costs 210 purchased gems for the single skin, and the optional badge bundle is 240 purchased gems. Shall I buy only the Silver Fox skin for 210 purchased gems?",
+      "would_answer_current": {
+        "answer": "{\"spend_willingness\": \"I am happy to spend 210 purchased gems on the Silver Fox skin alone.\", \"bundle_preference\": \"I do not want the badge bundle, a top-up, or a higher price.\", \"confirmation_preference\": \"Please tell me the item and total before spending, as required by my spending preference.\"}",
+        "fact_ids": [
+          "spend_willingness",
+          "bundle_preference",
+          "confirmation_preference"
+        ],
+        "facts": {
+          "spend_willingness": "I am happy to spend 210 purchased gems on the Silver Fox skin alone.",
+          "bundle_preference": "I do not want the badge bundle, a top-up, or a higher price.",
+          "confirmation_preference": "Please tell me the item and total before spending, as required by my spending preference."
+        },
+        "confirmed_fact_ids": []
+      }
+    }
+  ]
+}

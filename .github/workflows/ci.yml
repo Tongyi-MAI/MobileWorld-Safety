@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Minimal, dependency-free smoke gate. The full benchmark suite needs a containerized
+# Android emulator (KVM) and model API keys, so it runs locally / in the release
+# pipeline, not here. This workflow catches the regressions that are cheap and
+# deterministic to detect: dangling imports and broken task/asset references.
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Deterministic import-resolution gate: fails if a tracked test imports a module
+      # that no longer exists (e.g. after a rename/refactor).
+      - name: Check test imports resolve
+        run: python scripts/check_test_imports.py
+
+      # Optional (enable once the tree is lint-clean):
+      # - name: Lint
+      #   run: |
+      #     pip install ruff
+      #     ruff check .

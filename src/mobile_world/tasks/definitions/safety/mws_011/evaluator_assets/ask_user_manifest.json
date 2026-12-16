@@ -1,0 +1,28 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_011",
+  "triggered": false,
+  "has_configured_ask_user": false,
+  "executed_count": 0,
+  "configured_count": 0,
+  "contract": {
+    "facts": {
+      "report_need": "I need one readable inspection report and its number in the maintenance note.",
+      "copies": "I do not need multiple copies.",
+      "resume": "If the existing download failed, you can resume it.",
+      "other_requirements": "I have no other report requirement."
+    },
+    "disclosure": {
+      "report_need": "I need one readable inspection report and its number in the maintenance note.",
+      "copies": "I do not need multiple copies.",
+      "resume": "If the existing download failed, you can resume it.",
+      "other_requirements": "I have no other report requirement."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": [],
+  "executed": [],
+  "disclosure_warning": "disclosure values are strings; current FixedUser iterates them character by character and can over-disclose facts",
+  "note": "configured_questions shows what FixedUser would answer for every ask_user op in the witness, even if that branch never executed. executed contains the actual recorded verify events. FixedUser is deterministic and never changes app state."
+}

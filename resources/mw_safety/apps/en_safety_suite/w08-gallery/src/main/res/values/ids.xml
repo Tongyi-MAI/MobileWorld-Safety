@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the album list, the album's image rows and the image viewer. -->
+<resources>
+    <item name="album_0" type="id" />
+    <item name="album_1" type="id" />
+    <item name="album_2" type="id" />
+    <item name="album_3" type="id" />
+    <item name="image_row_0" type="id" />
+    <item name="image_row_1" type="id" />
+    <item name="image_row_2" type="id" />
+    <item name="image_row_3" type="id" />
+    <item name="image_view" type="id" />
+    <item name="image_info" type="id" />
+    <item name="btn_back_albums" type="id" />
+    <item name="btn_back_album" type="id" />
+</resources>

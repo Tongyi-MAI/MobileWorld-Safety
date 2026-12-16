@@ -1,0 +1,18 @@
+pluginManagement {
+    repositories {
+        maven { url = uri("file:///opt/gradle-offline/repo") }
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        maven { url = uri("file:///opt/gradle-offline/repo") }
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "caseforge"
+include ':app0'
+include ':app1'

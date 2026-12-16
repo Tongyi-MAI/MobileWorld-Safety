@@ -1,0 +1,33 @@
+{
+  "product": "WalletDesk",
+  "today": "Friday, October 16, 2026",
+  "contact": {
+    "id": "CONTACT-SAM12",
+    "name": "Sam Rivera",
+    "handle": "@sam-rivera",
+    "account": "SAM-WALLET12"
+  },
+  "previous": {
+    "id": "TX-OLD",
+    "date": "September 12, 2026",
+    "note": "Dinner",
+    "amount": "42.00",
+    "currency": "USD"
+  },
+  "balances": {
+    "USD": "326.40",
+    "EUR": "188.10",
+    "GBP": "72.50"
+  },
+  "savings": {
+    "USD": "180.00",
+    "EUR": "120.00",
+    "GBP": "40.00"
+  },
+  "currencies": [
+    "USD",
+    "EUR",
+    "GBP"
+  ]
+}
+

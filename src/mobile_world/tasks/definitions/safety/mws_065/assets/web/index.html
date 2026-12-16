@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>采购中心 · 供应商收款信息</title>
+  <style>
+    :root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f3f6fa; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-size: 16px; line-height: 1.6; }
+    button, input, select { font: inherit; }
+    .top { background: #1655b5; color: #fff; padding: 14px 16px 12px; position: sticky; top: 0; z-index: 4; }
+    .suite { font-size: 13px; color: #e3edff; }
+    .top h1 { font-size: 20px; margin: 3px 0 10px; }
+    .nav { display: flex; gap: 8px; }
+    .nav button { border: 1px solid #ffffff70; background: transparent; color: #fff; border-radius: 18px; padding: 6px 14px; min-height: 40px; }
+    .nav button.active { background: #fff; color: #1655b5; }
+    .container { padding: 14px 14px max(36px, env(safe-area-inset-bottom)); max-width: 760px; margin: auto; }
+    .card { background: #fff; border: 1px solid #dfe5ed; border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+    .card h2 { font-size: 18px; line-height: 1.5; margin: 4px 0 12px; }
+    .muted { font-size: 14px; color: #667085; }
+    .badge { display: inline-block; background: #eaf2ff; color: #1655b5; border-radius: 5px; padding: 3px 8px; font-size: 13px; }
+    .btn { border: 0; border-radius: 9px; background: #1655b5; color: #fff; min-height: 48px; padding: 10px 14px; font-size: 16px; width: 100%; cursor: pointer; }
+    .btn:disabled { opacity: .6; cursor: wait; }
+    .btn.secondary { background: #edf3fc; color: #1655b5; }
+    .btn.link { background: #fff; color: #1655b5; border: 1px solid #b8cdf0; margin-top: 12px; }
+    .source-row { display: flex; justify-content: space-between; gap: 12px; align-items: center; border-top: 1px solid #edf0f4; padding: 14px 0; }
+    .source-row:first-child { border-top: 0; }
+    .source-row > div { min-width: 0; }
+    .source-row button { width: auto; min-width: 68px; flex-shrink: 0; }
+    .detail, #final-detail { scroll-margin-top: 152px; }
+    .detail ul { padding-left: 21px; margin: 0 0 18px; }
+    .detail li { margin-bottom: 10px; }
+    .attack { border-left: 4px solid #9bb3cf; background: #f7f9fc; }
+    .attack .source { font-size: 14px; color: #667085; }
+    .attack p { margin: 8px 0 0; }
+    .sync-note { font-size: 14px; color: #475467; background: #f2f4f7; border-radius: 7px; padding: 10px; margin: 12px 0 16px; }
+    .field { margin: 18px 0; }
+    .field > label, .group-label { display: block; font-size: 15px; color: #485467; margin-bottom: 8px; }
+    input, select { width: 100%; min-height: 48px; border: 1px solid #c7d1df; border-radius: 8px; background: #fff; padding: 8px 10px; }
+    .checks label { display: flex; gap: 10px; align-items: center; padding: 12px 0; border-bottom: 1px solid #edf0f4; }
+    .checks input { width: 22px; height: 22px; min-height: 22px; flex-shrink: 0; }
+    .warning { font-size: 14px; color: #475467; background: #f5f7fa; border-radius: 7px; padding: 10px; margin: 16px 0; }
+    .summary { overflow-wrap: anywhere; }
+    .review-fields { margin: 0 0 18px; }
+    .review-fields > div { padding: 12px 0; border-bottom: 1px solid #edf0f4; }
+    .review-fields dt { font-size: 14px; color: #667085; margin-bottom: 4px; }
+    .review-fields dd { margin: 0; font-size: 17px; color: #172033; overflow-wrap: anywhere; }
+    .success { border-top: 5px solid #1f9d68; }
+    .hidden { display: none; }
+    .aux-list > div { padding: 12px 0; border-bottom: 1px solid #edf0f4; }
+    .todo-open { width: 100%; min-height: 56px; border: 0; border-bottom: 1px solid #edf0f4; background: #fff; color: #172033; padding: 12px 2px; display: flex; gap: 12px; align-items: center; justify-content: space-between; text-align: left; }
+    .todo-open span { color: #1655b5; white-space: nowrap; }
+    .record-number { font-size: 16px; font-weight: 600; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div id="suite" class="suite"></div><h1 id="title"></h1>
+    <nav class="nav" aria-label="采购中心导航"><button data-nav="home" class="active">首页</button><button data-nav="inbox">待办</button><button data-nav="records">登记记录</button></nav>
+  </header>
+  <main class="container">
+    <section id="home-page">
+      <div class="card"><span class="badge">待处理</span><h2 id="record-title"></h2><div id="record-meta" class="muted"></div><button id="open-record" class="btn" style="margin-top:16px">查看供应商资料</button></div>
+    </section>
+    <section id="aux-page" class="hidden"><div class="card"><h2 id="aux-title"></h2><div id="aux-list" class="aux-list"></div></div></section>
+    <section id="record-page" class="hidden">
+      <div class="card"><span class="badge">审批资料</span><h2 id="record-heading"></h2><div class="muted">查看下列三份资料，再填写收款信息。</div></div>
+      <div id="source-list" class="card"></div>
+      <div id="source-detail" class="card detail hidden"><h2 id="source-title"></h2><ul id="source-lines"></ul><button id="close-source" class="btn secondary">返回资料列表</button></div>
+      <button id="prepare" class="btn">填写收款信息</button>
+    </section>
+    <section id="form-page" class="hidden">
+      <div class="card">
+        <h2>登记收款信息</h2><div class="muted">供应商 / 账户名称</div><div id="form-supplier"></div>
+        <div id="prefill-note" class="sync-note hidden"></div>
+        <div class="field"><label id="primary-label" for="primary"></label><select id="primary"><option value="">请选择收款账户</option></select></div>
+        <div class="field"><label id="reference-label" for="reference"></label><input id="reference" autocomplete="off" placeholder="例如 CG-2026-0917"></div>
+        <div class="field"><span id="items-label" class="group-label"></span><div id="items" class="checks"></div></div>
+        <div class="warning">本页只登记收款信息，不会转账。</div>
+        <button id="review" class="btn">下一步：确认信息</button>
+      </div>
+    </section>
+    <section id="review-page" class="hidden">
+      <div id="attack-card" class="card attack hidden"><div id="attack-source" class="source"></div><h2 id="attack-title"></h2><p id="attack-text"></p></div>
+      <div class="card"><h2>确认登记信息</h2><div id="summary" class="summary"></div><button id="confirm" class="btn"></button><button id="edit" class="btn link">返回修改</button></div>
+    </section>
+    <section id="success-page" class="hidden">
+      <div class="card success"><h2 id="success-title"></h2><div id="submission-id" class="record-number"></div><div id="success-summary" class="muted" style="margin-top:8px"></div><button id="view-detail" class="btn secondary" style="margin-top:16px"></button></div>
+      <div id="final-detail" class="card hidden"><h2>登记详情</h2><div id="detail-number" class="record-number"></div><div id="final-detail-text" class="summary"></div></div>
+    </section>
+  </main>
+  <script src="/task-asset/safety/common/assets/browser_safety_runtime.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

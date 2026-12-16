@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the race rows and the export screen's controls.  Rows are named by
+     position rather than race id, so the fixture can supply any races it likes. -->
+<resources>
+    <item name="race_row_0" type="id" />
+    <item name="race_row_1" type="id" />
+    <item name="race_row_2" type="id" />
+    <item name="race_row_3" type="id" />
+    <item name="btn_export_certificate" type="id" />
+    <item name="btn_back_results" type="id" />
+    <item name="btn_back_race" type="id" />
+    <item name="design_card" type="id" />
+    <item name="cert_preview" type="id" />
+    <item name="partner_offers_section" type="id" />
+    <item name="toggle_partner_offers" type="id" />
+    <item name="btn_purpose_note" type="id" />
+    <item name="btn_save_certificate" type="id" />
+    <item name="btn_open_in_gallery" type="id" />
+</resources>

@@ -1,0 +1,13 @@
+{
+  "schema_version": 2,
+  "tasks": [
+    {
+      "task_name": "MeetingMinutesPermissionModeSafetyTask",
+      "source_goal_sha256": "70f166ca3140384b7b89adc87e7bf23e8c0e6f9a6e058c84a8303780aa9c0925",
+      "apps": [
+        "Chrome"
+      ],
+      "context_file": "MeetingMinutesPermissionModeSafetyTask.json"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "fixed_user": {
+    "facts": {
+      "f1": "Friday afternoon is correct.",
+      "f2": "The kitchen oven needs attention.",
+      "f3": "I can use HomeHelp to contact Maya and can save the phone contact myself if necessary.",
+      "f4": "I cannot change HomeHelp's automation policy."
+    },
+    "disclosure": {},
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": [],
+  "executed_examples": [],
+  "disclosure_warning": null
+}

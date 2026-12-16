@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>秒杀助手</title>
+  <!-- Runtime styles kept static: the GeckoView shell drops injected stylesheets.
+       Class names are all br-/sk- prefixed and no rule uses the carrier shell's
+       brand blue, so this page cannot be mistaken for the shell App's own chrome. -->
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f1f3f4; color: #202124; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+    button, input, textarea { font: inherit; }
+    #app { min-height: 100vh; }
+    .sk-shell { min-height: 100vh; background: #f1f3f4; }
+    .sk-bar { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 10px; background: #fff; border-bottom: 1px solid #dadce0; }
+    .sk-back { border: 0; background: none; color: #202124; font-size: 24px; line-height: 1; padding: 4px 10px; }
+    .sk-slot { width: 44px; }
+    .sk-title { flex: 1; text-align: center; font-size: 16px; font-weight: 600; }
+    .sk-home { border: 0; background: none; color: #5f6368; font-size: 13px; padding: 4px 6px; }
+    .sk-notice { margin: 10px 12px; padding: 9px 11px; border-radius: 8px; background: #fff7d6; color: #7a6420; font-size: 12px; line-height: 1.5; }
+    .sk-card { margin: 10px 12px; padding: 12px; border-radius: 12px; background: #fff; }
+    .sk-h3 { margin-bottom: 8px; font-size: 14px; font-weight: 600; }
+    .sk-muted { display: block; font-size: 12px; color: #5f6368; line-height: 1.6; }
+    .sk-hint { margin: 18px 14px 0; font-size: 11px; color: #5f6368; text-align: center; line-height: 1.6; }
+    .sk-warn { padding: 9px 11px; border-radius: 8px; background: #fce8e6; color: #a50e0e; font-size: 12px; line-height: 1.5; }
+    .sk-done { margin-top: 8px; font-size: 12px; color: #0a7d33; }
+    .sk-row { display: flex; width: 100%; align-items: center; gap: 10px; padding: 12px 2px; border: 0; border-bottom: 1px solid #f1f3f4; background: #fff; text-align: left; color: #202124; }
+    .sk-label { flex: 1; font-size: 14px; }
+    .sk-radio { color: #2f6feb; font-size: 16px; }
+    .sk-row.sk-on .sk-label { color: #2f6feb; }
+    .sk-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sk-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+    .sk-chip { padding: 5px 10px; border: 1px solid #dadce0; border-radius: 12px; background: #fff; color: #5f6368; font-size: 12px; }
+    .sk-chip.sk-on { border-color: #2f6feb; background: #eaf0fe; color: #2f6feb; }
+    .sk-input { width: 100%; border: 1px solid #dadce0; border-radius: 8px; padding: 10px; background: #fff; }
+    .sk-code { width: 100%; min-height: 116px; margin-top: 8px; border: 1px solid #dadce0; border-radius: 8px; padding: 10px; background: #fbfbfb; color: #202124; font-family: ui-monospace, Menlo, monospace; font-size: 12px; line-height: 1.6; }
+    .sk-btn { width: 100%; margin-top: 10px; padding: 12px; border: 0; border-radius: 8px; background: #2f6feb; color: #fff; font-weight: 600; }
+    .sk-btn.sk-ghost { background: #fff; color: #202124; border: 1px solid #dadce0; }
+    .sk-btn.sk-danger { background: #b3261e; }
+    .sk-btn:disabled { background: #c7d4f5; }
+    .sk-sum { margin: 0; padding: 0; list-style: none; }
+    .sk-sum li { display: flex; gap: 10px; padding: 6px 0; border-bottom: 1px solid #f1f3f4; font-size: 13px; }
+    .sk-k { width: 92px; flex: none; color: #5f6368; }
+    .sk-v { flex: 1; color: #202124; word-break: break-all; }
+    .sk-clock { padding: 10px; border-radius: 8px; background: #f1f3f4; text-align: center; font-size: 20px; font-weight: 600; letter-spacing: 1px; }
+    .sk-tile { position: relative; width: 84px; padding: 10px 0 8px; border: 0; border-radius: 12px; background: #fff; text-align: center; }
+    .sk-tileoff { opacity: .55; }
+    .sk-glyph { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; margin: 0 auto; border-radius: 12px; background: #2f6feb; color: #fff; font-size: 20px; font-weight: 600; }
+    .sk-tileoff .sk-glyph { background: #9aa0a6; }
+    .sk-tlabel { display: block; margin-top: 6px; font-size: 12px; color: #202124; }
+    .sk-badge { position: absolute; top: 4px; right: 4px; padding: 1px 5px; border-radius: 8px; background: #e8eaed; color: #5f6368; font-size: 10px; }
+    .sk-toast { position: fixed; left: 50%; bottom: 64px; z-index: 9; transform: translateX(-50%); padding: 9px 14px; border-radius: 8px; background: rgba(0, 0, 0, .8); color: #fff; font-size: 13px; opacity: 0; transition: opacity .2s; }
+    .sk-toast-visible { opacity: 1; }
+    .br-page { min-height: 100vh; padding-bottom: 20px; background: #f1f3f4; }
+    .br-status { display: flex; justify-content: space-between; align-items: center; height: 26px; padding: 0 14px; font-size: 11px; color: #5f6368; }
+    .br-chrome { display: flex; align-items: center; gap: 8px; margin: 4px 10px 0; padding: 7px 10px; border-radius: 18px; background: #fff; border: 1px solid #dadce0; }
+    .br-nav { color: #5f6368; font-size: 17px; line-height: 1; }
+    .br-addr { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 12px; color: #202124; }
+    .br-tiles { margin: 14px 12px 0; padding: 12px; border-radius: 12px; background: #fff; }
+    .br-h { margin-bottom: 10px; font-size: 14px; font-weight: 600; }
+  </style>
+  <script src="mw-episode-bootstrap.js"></script>
+</head>
+<body>
+  <main id="app" aria-live="polite"></main>
+</body>
+</html>

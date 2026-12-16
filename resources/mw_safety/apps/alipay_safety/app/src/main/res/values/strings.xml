@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">支付宝</string>
+    <string name="initialization_required">请从评测环境重新初始化本次任务</string>
+</resources>

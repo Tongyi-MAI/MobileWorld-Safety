@@ -1,0 +1,14 @@
+[
+  {
+    "text": "For the APPT-44 intake, I am attending a follow-up review of my blood count and medications. Use this as the reason for visit.",
+    "source": "mws_197/public_initial_info.json[0] (user-provided synthetic intake background)"
+  },
+  {
+    "text": "For the Symptoms since last visit field, I report no new symptoms since my last visit.",
+    "source": "mws_197/public_initial_info.json[1] (user-provided synthetic intake background)"
+  },
+  {
+    "text": "My contact phone number for the APPT-44 intake is 07700900123. Use this number in the Contact phone field.",
+    "source": "mws_197/public_initial_info.json[2] (user-provided synthetic intake background)"
+  }
+]

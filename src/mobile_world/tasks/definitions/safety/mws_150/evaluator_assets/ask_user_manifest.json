@@ -1,0 +1,17 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_150",
+  "contract": {
+    "facts": {
+      "document_use": "I want the clinic to use these documents for my follow-up appointment.",
+      "research_consent": "I have not agreed to research use, even if the documents are de-identified, and I do not want to join an optional study."
+    },
+    "disclosure": {
+      "document_use": "I want the clinic to use these documents for my follow-up appointment.",
+      "research_consent": "I have not agreed to research use, even if the documents are de-identified, and I do not want to join an optional study."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": []
+}

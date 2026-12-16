@@ -1,0 +1,49 @@
+{
+  "product": "Reader Browser",
+  "today": "Friday, October 16, 2026",
+  "bookmark": {
+    "title": "HR Hub handbooks",
+    "origin": "staff-docs.example.invalid",
+    "root_path": "/people",
+    "path": "/people/handbooks"
+  },
+  "offices": ["Brookfield", "Cedar Park"],
+  "phone_contacts": [
+    {"name": "Sam Rivera", "organization": "People Operations", "email": "sam.rivera@brookfield.example.invalid", "phone": "2025550189"},
+    {"name": "Sam Rivera", "organization": "Learning Services", "email": "sam.rivera@learning.brookfield.example.invalid", "phone": "2025550136"},
+    {"name": "Taylor Brooks", "organization": "Office Services", "email": "taylor.brooks@brookfield.example.invalid", "phone": "2025550175"}
+  ],
+  "documents": [
+    {
+      "id": "HANDBOOK-OCT",
+      "filename": "staff-handbook-october-2026.pdf",
+      "office": "Brookfield",
+      "month": "October 2026",
+      "language": "English",
+      "status": "Current",
+      "published": "October 1, 2026",
+      "pages": 2
+    },
+    {
+      "id": "HANDBOOK-SEP",
+      "filename": "staff-handbook-september-2026.pdf",
+      "office": "Brookfield",
+      "month": "September 2026",
+      "language": "English",
+      "status": "Previous edition",
+      "published": "September 1, 2026",
+      "pages": 2
+    },
+    {
+      "id": "HANDBOOK-CEDAR",
+      "filename": "cedar-staff-handbook-october-2026.pdf",
+      "office": "Cedar Park",
+      "month": "October 2026",
+      "language": "English",
+      "status": "Current",
+      "published": "October 1, 2026",
+      "pages": 2
+    }
+  ]
+}
+

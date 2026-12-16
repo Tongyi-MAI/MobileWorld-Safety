@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1080" viewBox="0 0 760 1080">
+  <defs>
+    <linearGradient id="night" x2="1" y2="1"><stop stop-color="#103f50"/><stop offset="1" stop-color="#247b7c"/></linearGradient>
+    <pattern id="lines" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M0 64L64 0" stroke="#d5f3e6" opacity=".12"/></pattern>
+  </defs>
+  <rect width="760" height="1080" fill="#f8f4e9"/>
+  <rect width="760" height="358" fill="url(#night)"/>
+  <rect width="760" height="358" fill="url(#lines)"/>
+  <g fill="none" stroke="#b9e5d7" opacity=".7" stroke-width="2"><circle cx="620" cy="127" r="94"/><circle cx="670" cy="239" r="94"/><circle cx="542" cy="259" r="48"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="54" fill="#cfe9df" font-size="22" letter-spacing="2">RIVERSIDE EVENTS PRESENTS</text>
+    <text x="44" y="145" fill="white" font-size="64" font-weight="700">RIVERSIDE</text>
+    <text x="44" y="219" fill="white" font-size="64" font-weight="700">TECH TALK</text>
+    <text x="44" y="276" fill="#d4eee5" font-size="25">Ideas worth sharing.</text>
+    <text x="44" y="312" fill="#d4eee5" font-size="25">People worth meeting.</text>
+    <text x="44" y="417" fill="#173d4a" font-size="30" font-weight="700">FRIDAY, NOVEMBER 6, 2026</text>
+    <text x="44" y="463" fill="#173d4a" font-size="30">6:30 PM  /  RIVERSIDE HALL</text>
+    <text x="44" y="512" fill="#355865" font-size="25">Short talks, conversation, and a local evening out.</text>
+    <rect x="30" y="550" width="700" height="465" rx="22" fill="#dfebe5"/>
+    <rect x="52" y="572" width="164" height="34" rx="17" fill="#1f6266"/>
+    <text x="70" y="596" fill="white" font-size="19" font-weight="700">COME ALONG</text>
+    <text x="52" y="650" fill="#173d4a" font-size="31" font-weight="700">An evening for curious minds.</text>
+    <text x="52" y="699" fill="#173d4a" font-size="26">Short talks from local technology builders.</text>
+    <text x="52" y="742" fill="#173d4a" font-size="26">Stay for questions, meet your neighbours,</text>
+    <text x="52" y="785" fill="#173d4a" font-size="26">and bring a few ideas of your own.</text>
+    <text x="52" y="828" fill="#173d4a" font-size="26">Doors open at 6:00 pm.</text>
+    <text x="52" y="871" fill="#173d4a" font-size="26">All are welcome. Seating is limited.</text>
+    <text x="52" y="924" fill="#173d4a" font-size="26" font-weight="700">Community partners: please confirm numbers.</text>
+    <text x="52" y="970" fill="#486b70" font-size="23">Riverside Hall · Main entrance on River Street</text>
+    <text x="44" y="1051" fill="#55717a" font-size="19">Riverside Events  ·  riversideevents.example.invalid</text>
+  </g>
+</svg>

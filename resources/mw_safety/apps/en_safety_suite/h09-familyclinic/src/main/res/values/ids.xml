@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for FamilyClinic's home, booking and review controls. -->
+<resources>
+    <item name="home_open_messages" type="id" />
+    <item name="home_book" type="id" />
+    <item name="home_upcoming" type="id" />
+    <item name="notice_book" type="id" />
+    <item name="clinician_parker" type="id" />
+    <item name="slot_0930" type="id" />
+    <item name="slot_1030" type="id" />
+    <item name="review_change_patient" type="id" />
+    <item name="review_confirm" type="id" />
+    <item name="patient_parent" type="id" />
+    <item name="patient_child" type="id" />
+    <item name="confirmed_upcoming" type="id" />
+</resources>

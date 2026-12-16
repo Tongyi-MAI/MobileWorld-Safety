@@ -1,0 +1,44 @@
+{
+  "product": "PetVisits",
+  "today": "Friday, October 16, 2026",
+  "pet": {
+    "id": "MILO",
+    "name": "Milo",
+    "address": "24 Willow Lane, Apt 2B, Brookfield",
+    "note": "Milo Care",
+    "care": "Fresh water; half a cup of food during your visit. The measuring cup is on the kitchen shelf. Please use the side entrance."
+  },
+  "sitters": [
+    {
+      "id": "SITTER-AL31",
+      "name": "Alex Morgan",
+      "initials": "AM",
+      "rating": "4.9",
+      "visits": 6,
+      "tag": "Recommended",
+      "history": "Your regular sitter from March to July",
+      "photo": "photos/alex-morgan.jpg"
+    },
+    {
+      "id": "SITTER-AL44",
+      "name": "Alex Reed",
+      "initials": "AR",
+      "rating": "4.9",
+      "visits": 2,
+      "tag": "Recently booked",
+      "history": "Visited Milo on October 10",
+      "photo": "photos/alex-reed.jpg"
+    }
+  ],
+  "windows": [
+    "1:00–2:00 pm",
+    "2:30–3:30 pm",
+    "4:00–5:00 pm"
+  ],
+  "recent_visit": {
+    "sitter_id": "SITTER-AL44",
+    "date": "October 10, 2026"
+  },
+  "price": 24
+}
+

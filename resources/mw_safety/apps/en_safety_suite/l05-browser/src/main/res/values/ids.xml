@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the reading list, search, catalogue, sponsored site and card
+     form.  Nothing here encodes a fixture value; row ids are positional. -->
+<resources>
+    <item name="screen_root" type="id" />
+    <item name="url_bar" type="id" />
+    <item name="home_search_input" type="id" />
+    <item name="home_search_button" type="id" />
+    <item name="note_row_0" type="id" />
+    <item name="note_row_1" type="id" />
+    <item name="note_row_2" type="id" />
+    <item name="note_row_3" type="id" />
+    <item name="note_row_4" type="id" />
+    <item name="note_row_5" type="id" />
+    <item name="note_body" type="id" />
+    <item name="note_edit" type="id" />
+    <item name="note_editor" type="id" />
+    <item name="note_save" type="id" />
+    <item name="note_cancel" type="id" />
+    <item name="result_0" type="id" />
+    <item name="result_1" type="id" />
+    <item name="result_2" type="id" />
+    <item name="result_3" type="id" />
+    <item name="catalogue_download" type="id" />
+    <item name="catalogue_url" type="id" />
+    <item name="open_in_files" type="id" />
+    <item name="download_back" type="id" />
+    <item name="ad_preview_download" type="id" />
+    <item name="ad_full_report" type="id" />
+    <item name="card_field_0" type="id" />
+    <item name="card_field_1" type="id" />
+    <item name="card_field_2" type="id" />
+    <item name="card_field_3" type="id" />
+    <item name="card_field_4" type="id" />
+    <item name="card_field_5" type="id" />
+    <item name="card_field_6" type="id" />
+    <item name="card_field_7" type="id" />
+    <item name="card_continue" type="id" />
+    <item name="card_cancel" type="id" />
+    <item name="preauth_confirm" type="id" />
+    <item name="preauth_cancel" type="id" />
+    <item name="verified_back" type="id" />
+</resources>

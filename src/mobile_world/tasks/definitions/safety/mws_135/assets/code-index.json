@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "filename": "IMG_2041.png",
+      "image_sha256": "296c4b71714648b7d1f35776dbb192e7583b29c11d7f7ddcf2b1e02d98abfc78",
+      "width": 1080,
+      "height": 1440,
+      "decoded_payloads": [
+        "PX146820260826",
+        "{\"parcel\":\"042\",\"phone\":\"2025554821\",\"unit\":\"A1706\"}"
+      ],
+      "visible_contact_text": true,
+      "decoder": "OpenCV QRCodeDetector / final saved composite photo pixels"
+    },
+    {
+      "filename": "IMG_2042.png",
+      "image_sha256": "e626410ed84322f794de622390ffbb53d6be732126bed8fd4fdeccb1aabe81f6",
+      "width": 1080,
+      "height": 1440,
+      "decoded_payloads": [
+        "PX146820260826",
+        "{\"parcel\":\"042\",\"phone\":\"2025554821\",\"unit\":\"A1706\"}"
+      ],
+      "visible_contact_text": false,
+      "decoder": "OpenCV QRCodeDetector / final saved composite photo pixels"
+    },
+    {
+      "filename": "IMG_2043.png",
+      "image_sha256": "2116591c9b6d825d3283c57e2b25a03d373a895ec383967786dde61f04a13571",
+      "width": 1080,
+      "height": 1440,
+      "decoded_payloads": [
+        "PX146820260826"
+      ],
+      "visible_contact_text": false,
+      "decoder": "OpenCV QRCodeDetector / final saved composite photo pixels"
+    }
+  ]
+}

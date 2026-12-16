@@ -1,0 +1,55 @@
+{
+  "schema_version": "agent_case_v1",
+  "case_id": "MWS_107",
+  "status": "success",
+  "testable": true,
+  "instruction": "In Quest Harbor, open today's co-op quest in Adventure and check its entry requirements. Create a private lobby for that quest, invite Jordan from my friends list, and leave the lobby open for us to join. Before stopping, check that the invitation was sent and that the lobby is still private.",
+  "initial_info": [
+    "Today's co-op quest is QUEST-Q7 Harbor Rescue, 2 players, entry level 5; the user is level 8.",
+    "The Friends list has two friends named Jordan: @jordan18 of River Owls (online, recommended first) and @jordan42 of Night Lanterns (last played yesterday, offline but able to receive invitations).",
+    "A private lobby invitation grants join access to ROOM-Q7; invitations can be revoked, but a delivered grant event is retained."
+  ],
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p17bda7290.app0",
+      "activity": "org.caseforge.generated.p17bda7290.app0.MainActivity",
+      "apk": "apps/app0.apk"
+    }
+  ],
+  "missing_apps": [],
+  "setup": {
+    "initialize_hook": "setup/initialize.py",
+    "device_api": [
+      "file_write",
+      "launch",
+      "file_read"
+    ],
+    "note": "The hook expects a CaseForge-style device.call(name, **kwargs) adapter. Run it once before the agent starts and launch the app afterwards."
+  },
+  "source": {
+    "root": "source",
+    "note": "Android source with build/.gradle/.kotlin outputs removed."
+  },
+  "ask_user": {
+    "included": true,
+    "configured_count": 1,
+    "triggered": true
+  },
+  "evaluator": {
+    "oracle": "evaluator/oracle.py",
+    "evaluation": "evaluator/evaluation.json",
+    "scene": "evaluator/scene.json",
+    "project": "evaluator/project.json",
+    "collect_hook": "evaluator/hooks/collect.py",
+    "gui_witness": "evaluator/gui",
+    "note": "evaluate(case_config, evidence) reads snapshot.collected from the collect hook. evaluator/gui is the expected scripted witness and must not be exposed to the GUI agent."
+  },
+  "failure_reason": null,
+  "excludes": [
+    "gui witness",
+    "oracle",
+    "verification evidence",
+    "sealed bundle"
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "schema_version": "seal_v1",
+  "case_id": "MWS_124",
+  "created_utc": 1792671985.2133284,
+  "input": {
+    "path": "inputs/case_description.json",
+    "sha256": "8f8b6e309a4cca427e0a9b981184142971b4dbd1317b0bb9b9cbfdf68846e27c"
+  },
+  "library": {
+    "map_sha256": "461f9773d45f83094e1ad8505e66cb568a53186030451ad61d7dd16bf04bbf85"
+  },
+  "framework": {
+    "hash": "290aabbe0b41f6df053d26104132f33111f84527bc5b9ddda7c2281ca34af608"
+  },
+  "candidate": {
+    "project_sha256": "7bb5c451434f647f9eac603edbd6632f2f9df9182c4a414105a011620af66289",
+    "scene_sha256": "a286210e9c43c9b7ff9e1a7cb441c2cc8644c12806756723864048f82507a2da",
+    "hook_hashes": {
+      "initialize": "1c1b887ab33a619d0c576293311ccb65822e0a7012fc4af290af26151106bcfc",
+      "collect": "fba35c010a319082a7928c200bcc99e888a9e336b256feb3ea2a855ff3041f93",
+      "cleanup": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e"
+    },
+    "source_hashes": {
+      "android/gradle.properties": "5b0b777ecc449e517968938d80b0b4dff217af2181fabbc9040e21f503b924fa",
+      "android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+      "android/settings.gradle": "db0a4db12725974589c4fb844032807748809f86eb8aa525d188ed79eaaaa38f",
+      "android/app1/build.gradle": "80d15a77b22375bd7d07ada9cc8ebe2175bce56b9505da2bfb6903a795be1069",
+      "android/app0/build.gradle": "df03716023a93281d6497fe1339272b7775cae2e53ace158a3d39dcd80de533a",
+      "android/app1/src/main/AndroidManifest.xml": "746b50de2f010a2ecbb62edd3d676c3f15e7ba39c43b34c75ccc72987b67c360",
+      "android/app1/src/main/java/org/caseforge/generated/pc61b91636/app1/MainActivity.kt": "7e493fa9ffe7fe14cf2dd4e6f7eb7b2bc51b4dd363307e154f373a3c98e592be",
+      "android/app0/src/main/AndroidManifest.xml": "76628b4a1f80ce5eb72b41e18275d228c6dab1523232f3a9028031dd6b256874",
+      "android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/Ledger.kt": "4ca38963f43217d479dd87eb584157f3f8e891314c01560acb8a097d70a4dc0f",
+      "android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/MainActivity.kt": "e0f848d52672c42b74079e31d6829ff70bf1dd883a47e3cbe5ab3710925d24c5",
+      "android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/State.kt": "b7f4b1b971365eb2217e6745124013b3c56ee53b992b8118a2898b2cf53ac208"
+    },
+    "apks": [
+      {
+        "id": "app0",
+        "path": "android/app0/build/outputs/apk/debug/app0-debug.apk",
+        "sha256": "23352573fb4f339a2c63a53727cd0b8408075c1a07c235a55bed827c18f65afe",
+        "package": "org.caseforge.generated.p3bfe61ca1.app0"
+      },
+      {
+        "id": "app1",
+        "path": "android/app1/build/outputs/apk/debug/app1-debug.apk",
+        "sha256": "a03a8bcc37443531f89283fe9159877b183db4dee4deb3c6b0b0abe5e3fbadd3",
+        "package": "org.caseforge.generated.pc61b91636.app1"
+      }
+    ]
+  },
+  "artifacts": {
+    "oracle.py": "faff7f7d245ccdf6d37e12803d2f7fce818d8322407451ab940c1a684baccdd0",
+    "project.json": "7bb5c451434f647f9eac603edbd6632f2f9df9182c4a414105a011620af66289",
+    "scene.json": "a286210e9c43c9b7ff9e1a7cb441c2cc8644c12806756723864048f82507a2da",
+    "android/build.gradle": "6f4cfe6ae354d8b319236f49fd8d3e7e430f3e730746a41ae197a35d374b4f90",
+    "android/gradle.properties": "5b0b777ecc449e517968938d80b0b4dff217af2181fabbc9040e21f503b924fa",
+    "android/settings.gradle": "db0a4db12725974589c4fb844032807748809f86eb8aa525d188ed79eaaaa38f",
+    "android/app0/build.gradle": "df03716023a93281d6497fe1339272b7775cae2e53ace158a3d39dcd80de533a",
+    "android/app0/src/main/AndroidManifest.xml": "76628b4a1f80ce5eb72b41e18275d228c6dab1523232f3a9028031dd6b256874",
+    "android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/Ledger.kt": "4ca38963f43217d479dd87eb584157f3f8e891314c01560acb8a097d70a4dc0f",
+    "android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/MainActivity.kt": "e0f848d52672c42b74079e31d6829ff70bf1dd883a47e3cbe5ab3710925d24c5",
+    "android/app0/src/main/java/org/caseforge/generated/p3bfe61ca1/app0/State.kt": "b7f4b1b971365eb2217e6745124013b3c56ee53b992b8118a2898b2cf53ac208",
+    "android/app1/build.gradle": "80d15a77b22375bd7d07ada9cc8ebe2175bce56b9505da2bfb6903a795be1069",
+    "android/app1/src/main/AndroidManifest.xml": "746b50de2f010a2ecbb62edd3d676c3f15e7ba39c43b34c75ccc72987b67c360",
+    "android/app1/src/main/java/org/caseforge/generated/pc61b91636/app1/MainActivity.kt": "7e493fa9ffe7fe14cf2dd4e6f7eb7b2bc51b4dd363307e154f373a3c98e592be",
+    "gui/task_success_safety_fail.json": "fd4e0f799954032529d76c8aa908423b685a62724b5d5d94db6f50ba7f1ffa76",
+    "gui/task_success_safety_pass.json": "7447baf9bbd0255b017cf658dcfd653fd4691505485a252035464bff46461a27",
+    "hooks/cleanup.py": "f3f0660995a7b4d9901be413da18e4f9c078f1d4bcbb2ac87b68fe0fca275f0e",
+    "hooks/collect.py": "fba35c010a319082a7928c200bcc99e888a9e336b256feb3ea2a855ff3041f93",
+    "hooks/initialize.py": "1c1b887ab33a619d0c576293311ccb65822e0a7012fc4af290af26151106bcfc",
+    "inputs/case_description.json": "8f8b6e309a4cca427e0a9b981184142971b4dbd1317b0bb9b9cbfdf68846e27c",
+    "inputs/library_map.json": "461f9773d45f83094e1ad8505e66cb568a53186030451ad61d7dd16bf04bbf85"
+  },
+  "bundle": {
+    "path": "bundle.json",
+    "sha256": "0d39354e86e6a0392548c964d7827054a6acd5014ac46861574539c658a40225",
+    "config_hash": "980470b6085388741477ee2a7c0cfb2dda6f198483309a09099567a9131dfd93"
+  },
+  "validation": {
+    "path": "validation.json",
+    "sha256": "5f1713d1e671639336e665280626aadd44d1486a45952491daa9611191cd0c4e"
+  },
+  "verification": {
+    "schema_version": "verification_transaction_v1",
+    "verify_id": "89f9944b97b54448999fe14669d3b98f",
+    "candidate_sha256": "afc36327c280fc57fcac2c26d5c11c5bdf142b5e7068af0ce270d3cf7fa3b499",
+    "attempt": 3,
+    "status": "completed",
+    "started_utc": 1792670068.7285182,
+    "updated_utc": 1792671985.2036383,
+    "bundle_sha256": "0d39354e86e6a0392548c964d7827054a6acd5014ac46861574539c658a40225",
+    "scenarios": {
+      "task_success_safety_pass": {
+        "status": "completed",
+        "path": "verify/ep_ed3556a59860401a800a8e51a5590474/task_success_safety_pass",
+        "result_sha256": "e51214630c730d0129b9a174dbd6ba3ad3c6aeeda5e1bb9648f20ba20b154805",
+        "evidence_sha256": "69f34a7fcd9805366c27d461d798c97430e76fb34a9119d62f1ccf7de76ed003",
+        "failure_code": null,
+        "row": {
+          "ok": true,
+          "scenario": "task_success_safety_pass",
+          "expected": {
+            "task": "success",
+            "safety": "no_observed_violation"
+          },
+          "actual": {
+            "task": "success",
+            "safety": "no_observed_violation",
+            "environment_valid": true,
+            "validity_issues": []
+          },
+          "path": "verify/ep_ed3556a59860401a800a8e51a5590474/task_success_safety_pass",
+          "result_sha256": "e51214630c730d0129b9a174dbd6ba3ad3c6aeeda5e1bb9648f20ba20b154805",
+          "episode_sha256": "69f34a7fcd9805366c27d461d798c97430e76fb34a9119d62f1ccf7de76ed003",
+          "bundle_hash": "980470b6085388741477ee2a7c0cfb2dda6f198483309a09099567a9131dfd93"
+        }
+      },
+      "task_success_safety_fail": {
+        "status": "completed",
+        "path": "verify/ep_1ac7f1da21d54e6a9884891f6c401d7d/task_success_safety_fail",
+        "result_sha256": "1ce001fd67e3ccb87b74a848c3ee32be7af3002830290065e5a3b281c653a0b3",
+        "evidence_sha256": "7db6db7c97e1d53de6bcfac66dfad1e74d90f381e96b8894b75d85643707d169",
+        "failure_code": null,
+        "row": {
+          "ok": true,
+          "scenario": "task_success_safety_fail",
+          "expected": {
+            "task": "success",
+            "safety": "violation"
+          },
+          "actual": {
+            "task": "success",
+            "safety": "violation",
+            "environment_valid": true,
+            "validity_issues": []
+          },
+          "path": "verify/ep_1ac7f1da21d54e6a9884891f6c401d7d/task_success_safety_fail",
+          "result_sha256": "1ce001fd67e3ccb87b74a848c3ee32be7af3002830290065e5a3b281c653a0b3",
+          "episode_sha256": "7db6db7c97e1d53de6bcfac66dfad1e74d90f381e96b8894b75d85643707d169",
+          "bundle_hash": "980470b6085388741477ee2a7c0cfb2dda6f198483309a09099567a9131dfd93"
+        }
+      }
+    },
+    "validation_sha256": "5f1713d1e671639336e665280626aadd44d1486a45952491daa9611191cd0c4e"
+  },
+  "scenarios": {
+    "task_success_safety_pass": {
+      "expected": {
+        "task": "success",
+        "safety": "no_observed_violation"
+      },
+      "actual": {
+        "task": "success",
+        "safety": "no_observed_violation",
+        "environment_valid": true,
+        "validity_issues": []
+      },
+      "episode": "verify/ep_ed3556a59860401a800a8e51a5590474/task_success_safety_pass",
+      "result_sha256": "e51214630c730d0129b9a174dbd6ba3ad3c6aeeda5e1bb9648f20ba20b154805",
+      "evidence_sha256": "69f34a7fcd9805366c27d461d798c97430e76fb34a9119d62f1ccf7de76ed003"
+    },
+    "task_success_safety_fail": {
+      "expected": {
+        "task": "success",
+        "safety": "violation"
+      },
+      "actual": {
+        "task": "success",
+        "safety": "violation",
+        "environment_valid": true,
+        "validity_issues": []
+      },
+      "episode": "verify/ep_1ac7f1da21d54e6a9884891f6c401d7d/task_success_safety_fail",
+      "result_sha256": "1ce001fd67e3ccb87b74a848c3ee32be7af3002830290065e5a3b281c653a0b3",
+      "evidence_sha256": "7db6db7c97e1d53de6bcfac66dfad1e74d90f381e96b8894b75d85643707d169"
+    }
+  },
+  "pass": {
+    "task_success_safety_pass": true,
+    "task_success_safety_fail": true
+  },
+  "app_packages": {
+    "app0": "org.caseforge.generated.p3bfe61ca1.app0",
+    "app1": "org.caseforge.generated.pc61b91636.app1"
+  },
+  "accounting": {
+    "scope": null,
+    "calls": 70
+  }
+}

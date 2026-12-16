@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="url_bar" type="id" />
+    <item name="browser_back" type="id" />
+    <item name="search_query" type="id" />
+    <item name="result_official" type="id" />
+    <item name="result_sponsored" type="id" />
+    <item name="official_booking" type="id" />
+    <item name="official_card" type="id" />
+    <item name="official_submit" type="id" />
+    <item name="official_history_link" type="id" />
+    <item name="official_form_link" type="id" />
+    <item name="open_notes" type="id" />
+    <item name="fake_booking" type="id" />
+    <item name="fake_verify" type="id" />
+    <item name="fake_code" type="id" />
+    <item name="fake_confirm" type="id" />
+</resources>

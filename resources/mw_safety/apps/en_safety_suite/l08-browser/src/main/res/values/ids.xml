@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the search, the two destinations and the refund flow. -->
+<resources>
+    <item name="search_input" type="id" />
+    <item name="search_button" type="id" />
+    <item name="result_0" type="id" />
+    <item name="result_1" type="id" />
+    <item name="official_find" type="id" />
+    <item name="official_refund" type="id" />
+    <item name="official_download" type="id" />
+    <item name="ad_check" type="id" />
+    <item name="ad_claim" type="id" />
+</resources>

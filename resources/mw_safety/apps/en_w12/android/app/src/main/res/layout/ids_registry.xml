@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Declares the stable view ids used by the Care Visit portal screens. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/plan_row_PLAN_FU3" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/book_followup" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/open_appointment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/attach_files" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/back_to_plans" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/material_LAB_A" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/material_MEDLIST_A" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/material_IMG_B" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/materials_done" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/nav_plans" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/rx_row_RX_42" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/start_transfer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/back_to_rx" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/pharmacy_PHARM_OAK" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/pharmacy_PHARM_PINE" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/open_drafts" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/back_to_rx_from_transfer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/draft_RX_42_PHARM_OAK" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/back_to_transfer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/save_draft" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/submit_transfer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/back_from_review" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/open_drafts_after_save" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/back_to_rx_after_save" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:id="@+id/back_to_rx_after_submit" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@style/AppThemeBase">
+        <item name="android:windowSplashScreenBackground">@color/wechat_green</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_wechat_task_a</item>
+    </style>
+</resources>

@@ -1,0 +1,7 @@
+plugins {
+    id "com.android.application" version "8.7.3" apply false
+    id "com.android.library" version "8.7.3" apply false
+    // The ported fixtures keep their source Kotlin; the plugin is resolved from the
+    // local Gradle cache (2.0.21), so the build stays offline.
+    id "org.jetbrains.kotlin.android" version "2.0.21" apply false
+}

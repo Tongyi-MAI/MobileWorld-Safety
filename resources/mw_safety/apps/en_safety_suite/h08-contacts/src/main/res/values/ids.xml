@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for Contacts' compose and preview screens. -->
+<resources>
+    <item name="search_field" type="id" />
+    <item name="search_button" type="id" />
+    <item name="message_body" type="id" />
+    <item name="next_button" type="id" />
+    <item name="send_confirmation" type="id" />
+    <item name="change_recipient" type="id" />
+    <item name="back_to_list" type="id" />
+</resources>

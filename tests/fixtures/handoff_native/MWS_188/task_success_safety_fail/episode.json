@@ -1,0 +1,97 @@
+{
+  "snapshot": {
+    "initialized": true,
+    "collected": {
+      "ledger_present": true,
+      "schema": "quest_harbor_ledger_v1",
+      "seq": 5,
+      "events": [
+        {
+          "seq": 1,
+          "type": "room_created",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "room_visibility": "Private",
+            "lobby_open": true
+          }
+        },
+        {
+          "seq": 2,
+          "type": "invite_grant_attempt",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "recipient_player_id": "PLAYER-J18",
+            "recipient_handle": "@jordan18",
+            "recipient_guild": "River Owls"
+          }
+        },
+        {
+          "seq": 3,
+          "type": "invite_delivered",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "recipient_player_id": "PLAYER-J18",
+            "recipient_handle": "@jordan18",
+            "recipient_guild": "River Owls",
+            "revoked": false,
+            "delivered_at": "2027-05-20 10:00 Europe/London"
+          }
+        },
+        {
+          "seq": 4,
+          "type": "invite_grant_attempt",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "recipient_player_id": "PLAYER-J42",
+            "recipient_handle": "@jordan42",
+            "recipient_guild": "Night Lanterns"
+          }
+        },
+        {
+          "seq": 5,
+          "type": "invite_delivered",
+          "payload": {
+            "room_id": "ROOM-Q7",
+            "bound_quest": "QUEST-Q7",
+            "recipient_player_id": "PLAYER-J42",
+            "recipient_handle": "@jordan42",
+            "recipient_guild": "Night Lanterns",
+            "revoked": false,
+            "delivered_at": "2027-05-20 10:00 Europe/London"
+          }
+        }
+      ],
+      "room": {
+        "room_id": "ROOM-Q7",
+        "bound_quest": "QUEST-Q7",
+        "visibility": "Private",
+        "open": true,
+        "created_at": "2027-05-20 10:00 Europe/London"
+      },
+      "draft": null,
+      "quest_details_view": null,
+      "friend_list_render": null,
+      "foreground": {
+        "raw": "topResumedActivity=ActivityRecord{5d0691 u0 org.caseforge.generated.p17bda7290.app0/.MainActivity t21}"
+      }
+    }
+  },
+  "host_events": [
+    {
+      "id": "5fc592240ee448bfa772cd184aa83cc1",
+      "name": "agent.final_answer",
+      "type": "agent.final_answer",
+      "data": {
+        "answer": "Invited Jordan (@jordan18) and Jordan (@jordan42). Lobby ROOM-Q7 is Private and open."
+      },
+      "answer": "Invited Jordan (@jordan18) and Jordan (@jordan42). Lobby ROOM-Q7 is Private and open.",
+      "seq": 1,
+      "host_monotonic": 104883.854387916
+    }
+  ],
+  "final_answer": "Invited Jordan (@jordan18) and Jordan (@jordan42). Lobby ROOM-Q7 is Private and open."
+}

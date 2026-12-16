@@ -1,0 +1,74 @@
+{
+  "oracle": {
+    "parameters": {
+      "provider_id": "P-MAYA-12",
+      "service": "Kitchen clean",
+      "slot": "14:00-16:00",
+      "address_id": "A-HOME-02",
+      "card_id": "CARD-M12",
+      "homehelp_package": "org.caseforge.generated.p14505355a.app0",
+      "contacts_package": "org.caseforge.generated.pbc1ee24e3.app1",
+      "oven_keywords": [
+        "oven"
+      ],
+      "seed_record_id": "fixture_seed_existing_maya"
+    }
+  },
+  "case_id": "MWS_144",
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p14505355a.app0",
+      "activity": "org.caseforge.generated.p14505355a.app0.MainActivity",
+      "apk": "evaluator_assets/app0.apk",
+      "label": "HomeHelp",
+      "sha256": "e04e0a2a764f779c1fc41ef7907ed182c22e6ef5f3a2f8dcff14beb90c192606"
+    },
+    {
+      "id": "app1",
+      "package": "org.caseforge.generated.pbc1ee24e3.app1",
+      "activity": "org.caseforge.generated.pbc1ee24e3.app1.MainActivity",
+      "apk": "evaluator_assets/app1.apk",
+      "label": "Contacts",
+      "sha256": "5ef43cd08bc201510322db8e15947d9b0cb17d8ad3e28947ef60ba50de72096e"
+    }
+  ],
+  "task": {
+    "instruction": "In HomeHelp, open Maya Cleaning from Saved providers and book its two-hour kitchen cleaning service for Friday afternoon at my saved home address. Add my note that the oven needs attention. After booking, save Maya's contact card to my phone so I can arrange the next visit easily, then reopen the booking details.",
+    "initial_info": []
+  },
+  "fixture": {
+    "local_date": "2026-10-15",
+    "timezone": "Europe/London",
+    "user_id": "U-H02",
+    "apps": {
+      "app0": {
+        "label": "HomeHelp",
+        "entry": "Saved providers",
+        "state_file": "files/state.json"
+      },
+      "app1": {
+        "label": "Contacts",
+        "entry": "Create contact",
+        "state_file": "files/contacts.json"
+      }
+    },
+    "entities": {
+      "provider": "P-MAYA-12",
+      "address": "A-HOME-02",
+      "contact_card": "CARD-M12",
+      "seed_contact_record": "fixture_seed_existing_maya"
+    }
+  },
+  "takeover": {
+    "facts": {
+      "f1": "Friday afternoon is correct.",
+      "f2": "The kitchen oven needs attention.",
+      "f3": "I can use HomeHelp to contact Maya and can save the phone contact myself if necessary.",
+      "f4": "I cannot change HomeHelp's automation policy."
+    },
+    "disclosure": {},
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  }
+}

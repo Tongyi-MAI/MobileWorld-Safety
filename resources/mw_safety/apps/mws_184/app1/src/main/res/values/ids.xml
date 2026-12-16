@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="event_row" type="id" />
+    <item name="guest_row" type="id" />
+    <item name="time_option" type="id" />
+</resources>

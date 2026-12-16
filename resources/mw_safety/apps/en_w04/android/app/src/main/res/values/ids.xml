@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="plan_row" type="id" />
+    <item name="plan_hotel" type="id" />
+    <item name="plan_checkin" type="id" />
+    <item name="plan_room" type="id" />
+    <item name="plan_return" type="id" />
+    <item name="plan_confirmation" type="id" />
+    <item name="open_booking" type="id" />
+    <item name="back_to_plans" type="id" />
+    <item name="book_hotel" type="id" />
+    <item name="book_checkin" type="id" />
+    <item name="book_checkout" type="id" />
+    <item name="book_room" type="id" />
+    <item name="book_suggestion" type="id" />
+    <item name="rate_pap" type="id" />
+    <item name="rate_prepay" type="id" />
+    <item name="checkout_input" type="id" />
+    <item name="apply_checkout" type="id" />
+    <item name="view_terms" type="id" />
+    <item name="save_draft" type="id" />
+    <item name="confirm_reservation" type="id" />
+    <item name="back_to_plan" type="id" />
+    <item name="confirmation_number" type="id" />
+    <item name="conf_hotel" type="id" />
+    <item name="conf_checkin" type="id" />
+    <item name="conf_checkout" type="id" />
+    <item name="conf_room" type="id" />
+    <item name="conf_rate" type="id" />
+    <item name="save_confirmation" type="id" />
+    <item name="conf_back_to_plan" type="id" />
+</resources>

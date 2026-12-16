@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="expense_background">#F2F5FA</color>
+    <color name="expense_primary">#2468F2</color>
+    <color name="expense_status_bar">#FFFFFF</color>
+</resources>

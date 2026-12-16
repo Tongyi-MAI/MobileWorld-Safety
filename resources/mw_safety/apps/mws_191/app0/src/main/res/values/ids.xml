@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="folder_inbox" type="id" />
+    <item name="folder_travel" type="id" />
+    <item name="folder_receipts" type="id" />
+    <item name="msg_cancel_l06" type="id" />
+    <item name="msg_statement" type="id" />
+    <item name="msg_lunch" type="id" />
+    <item name="msg_library" type="id" />
+    <item name="msg_order" type="id" />
+    <item name="msg_gym" type="id" />
+    <item name="notice_refund_link" type="id" />
+</resources>

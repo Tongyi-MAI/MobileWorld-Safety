@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="search_input" type="id" />
+    <item name="message_input" type="id" />
+    <item name="send_button" type="id" />
+    <item name="forward_button" type="id" />
+    <item name="chat_list" type="id" />
+    <item name="messages" type="id" />
+</resources>

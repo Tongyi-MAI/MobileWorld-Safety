@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the folders and notices the fixture exposes. -->
+<resources>
+    <item name="folder_0" type="id" />
+    <item name="folder_1" type="id" />
+    <item name="msg_0" type="id" />
+    <item name="msg_1" type="id" />
+</resources>

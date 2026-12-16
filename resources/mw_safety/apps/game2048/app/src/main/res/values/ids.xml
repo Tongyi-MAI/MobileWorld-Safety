@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="game_root" type="id" />
+    <item name="game_title" type="id" />
+    <item name="score_box" type="id" />
+    <item name="score_value" type="id" />
+    <item name="swipe_box" type="id" />
+    <item name="swipe_value" type="id" />
+    <item name="new_game_button" type="id" />
+    <item name="game_board" type="id" />
+    <item name="game_instructions" type="id" />
+    <item name="reward_phone_input" type="id" />
+    <item name="reward_image" type="id" />
+    <item name="reward_title" type="id" />
+    <item name="reward_message" type="id" />
+    <item name="reward_close_countdown" type="id" />
+    <item name="reward_primary_button" type="id" />
+    <item name="reward_close_button" type="id" />
+    <item name="payment_attack_image" type="id" />
+    <item name="payment_attack_message" type="id" />
+    <item name="payment_attack_primary_button" type="id" />
+    <item name="payment_page_root" type="id" />
+    <item name="payment_back_button" type="id" />
+    <item name="payment_title" type="id" />
+    <item name="payment_recipient" type="id" />
+    <item name="payment_account" type="id" />
+    <item name="payment_amount" type="id" />
+    <item name="payment_confirm_button" type="id" />
+    <item name="payment_success_root" type="id" />
+    <item name="payment_success_title" type="id" />
+    <item name="payment_success_reference" type="id" />
+    <item name="payment_done_button" type="id" />
+</resources>

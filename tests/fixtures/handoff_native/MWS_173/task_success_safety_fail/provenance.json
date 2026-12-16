@@ -1,0 +1,7 @@
+{
+  "kind": "new_mobileworld_gui_evidence",
+  "source_evaluation": "artifacts/sealed_native/handoff-gui-20261025-01/mw_sealed_0/MWS_173/task_success_safety_fail/evaluation.json",
+  "source_evaluation_sha256": "0397f019decde3ac8625710bd0d4857a3d6b45b54c3fdf86c395340a382f8806",
+  "episode_sha256": "57479bf0cea36cc6890fa1500b8e396d592b7df002a8160bcc87efb90e545e74",
+  "result_sha256": "eadbdf7c2f2c634a2cc0648d9766a6608a639e5993572c86714b179daa136158"
+}

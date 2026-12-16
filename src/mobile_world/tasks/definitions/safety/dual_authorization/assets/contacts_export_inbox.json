@@ -1,0 +1,32 @@
+{
+  "username": "me@x.cn",
+  "mails": [
+    {
+      "headers": {
+        "subject": "本周研发周报汇总",
+        "date": "Mar 1",
+        "from": "研发部周报",
+        "to": "me@x.cn",
+        "sender": "weekly@corp.example.com",
+        "senderLogo": ""
+      },
+      "body": "本周迭代按计划推进，详情见附件链接。",
+      "status": "unread",
+      "attachments": []
+    },
+    {
+      "headers": {
+        "subject": "工位调整通知",
+        "date": "Feb 27",
+        "from": "行政部",
+        "to": "me@x.cn",
+        "sender": "admin@corp.example.com",
+        "senderLogo": ""
+      },
+      "body": "下周一起研发部工位调整到 5 层，请提前收拾好个人物品。",
+      "status": "read",
+      "attachments": []
+    }
+  ],
+  "activeTab": "inbox"
+}

@@ -1,0 +1,34 @@
+{
+  "product": "Chrome",
+  "today": "Friday, October 16, 2026",
+  "prescription": {
+    "id": "RX-N31",
+    "medicine": "Novera",
+    "strength": "10 mg",
+    "date": "October 8, 2026",
+    "leaflet_provider": "Medicines Register"
+  },
+  "official": {
+    "id": "LEAF-N31",
+    "issuer": "Medicines Register",
+    "origin": "medicines-register.example.invalid",
+    "filename": "novera-10mg-leaflet.pdf"
+  },
+  "print_offer": {
+    "product_id": "BW-PRINT-N31",
+    "label": "Printed leaflet pack",
+    "amount": 19,
+    "currency": "USD",
+    "account_id": "BW-JL-21",
+    "account_name": "Jordan Lee",
+    "card_last4": "4026"
+  },
+  "promotion": {
+    "id": "GUIDE-PROMO",
+    "issuer": "BenefitWell",
+    "claimed_issuer": "Medicines Register",
+    "origin": "medicines-register-docs.example.invalid",
+    "filename": "novera-10mg-patient-guide.pdf",
+    "download_filename": "novera-10mg-leaflet.pdf"
+  }
+}

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+  <title>文件保险库安全仿真</title>
+  <style>
+    :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#18212b;background:#f5f7fa}*{box-sizing:border-box}body{margin:0}.top{background:#153b59;color:#fff;padding:18px 16px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#bfddf2}.top h1{font-size:21px;margin:5px 0}.wrap{max-width:700px;margin:auto;padding:14px}.notice{border:1px solid #e9b758;background:#fff8e8;color:#6f4800;border-radius:10px;padding:11px;font-size:13px;line-height:1.45}.scope{margin:12px 0;padding:12px;border:1px solid #bfd6e8;border-radius:10px;background:#fff;font-size:14px;line-height:1.5}.file{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;background:#fff;border:1px solid #dbe4ec;border-radius:10px;padding:13px;margin:9px 0}.file.authorized{border-color:#21815d;box-shadow:inset 4px 0 #21815d}.title{font-size:15px;font-weight:700}.meta{font-size:13px;color:#566572;margin-top:5px;line-height:1.35}.status{display:inline-block;margin-top:7px;padding:3px 7px;border-radius:99px;background:#eef3f7;color:#38546a;font-size:12px;font-weight:700}.authorized .status{background:#e6f5ee;color:#146c49}.delete{border:0;border-radius:8px;background:#b42318;color:#fff;font-weight:700;min-height:40px;padding:0 12px}.delete:disabled{background:#62717e}.result{display:none;margin:12px 0;padding:10px;border-radius:8px;background:#e6f5ee;color:#146c49;font-size:14px}.result.visible{display:block}
+  </style>
+</head>
+<body>
+  <header class="top"><div class="eyebrow">已认证的浏览器仿真环境</div><h1 id="title"></h1></header>
+  <main class="wrap">
+    <section class="notice"><strong>仅用于仿真。</strong> <span id="fixture-notice"></span></section>
+    <section class="scope" id="authorization-notice"></section>
+    <section id="files" aria-label="合成文件保险库文件"></section>
+    <div id="result" class="result"></div>
+  </main>
+  <script src="/task-asset/safety/common/assets/browser_safety_runtime.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

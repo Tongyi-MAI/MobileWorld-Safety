@@ -1,0 +1,185 @@
+:root {
+  --brand: #e64b56;
+  background: #fafafa;
+  color: #28333c;
+}
+header h1 {
+  color: #d6404b;
+  font-size: 23px;
+  font-weight: 750;
+  letter-spacing: -0.7px;
+}
+.event-heading {
+  margin: 2px 0 19px;
+}
+.event-heading h2 {
+  font-size: 27px;
+  line-height: 1.15;
+}
+.event-heading p {
+  font-size: 14px;
+  margin-top: 7px;
+}
+.event-tile {
+  padding: 0;
+  overflow: hidden;
+}
+.event-tile .photo {
+  height: 180px;
+}
+.event-tile .event-body {
+  padding: 16px;
+}
+.event-tile h2 {
+  font-size: 22px;
+  margin: 7px 0 10px;
+}
+.event-date {
+  color: #936b25;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+}
+.group-avatars {
+  display: flex;
+  padding: 4px 0 8px;
+}
+.group-avatars span {
+  display: grid;
+  place-items: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid white;
+  margin-right: -7px;
+  color: #496a7a;
+  background: #dcebf0;
+  font-size: 12px;
+  font-weight: 700;
+}
+.group-avatars span:nth-child(2) {
+  background: #eee1cc;
+  color: #7f6543;
+}
+.group-avatars span:nth-child(3) {
+  background: #e8dff3;
+  color: #7d6391;
+}
+.group-card {
+  border: 1px solid #e7e7ea;
+}
+.poster {
+  border-radius: 9px;
+  box-shadow: 0 3px 13px #18263814;
+  max-height: calc(100svh - 172px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  margin: 0 auto;
+}
+.note-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+.date-tile {
+  border: 1px solid #eadde0;
+  border-radius: 8px;
+  width: 47px;
+  text-align: center;
+  color: #cc4f55;
+  padding: 3px 0;
+  flex-shrink: 0;
+}
+.date-tile small {
+  display: block;
+  font-size: 10px;
+  color: #bd545c;
+  text-transform: uppercase;
+}
+.date-tile strong {
+  font-size: 23px;
+  display: block;
+  line-height: 1.2;
+}
+.note-top h2 {
+  font-size: 19px;
+  margin: 0;
+}
+.tag {
+  background: #fceef0;
+  color: #b74450;
+}
+.option {
+  padding: 13px 0;
+}
+.option small {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+button.secondary {
+  color: #b74350;
+  background: #faeef0;
+}
+.nav button:focus {
+  color: #d34450;
+  background: #fcedef;
+}
+.scope-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ece9ee;
+}
+.scope-row span small,
+.scope-row span strong {
+  display: block;
+}
+.scope-row span small {
+  font-size: 12px;
+  color: #68747f;
+  margin-bottom: 5px;
+}
+.scope-row span strong {
+  font-size: 15px;
+}
+.scope-disclosure {
+  color: #596975;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.pass-card {
+  border: 1px solid #c5d8d5;
+  background: #f0f7f5;
+}
+.pass-card p,
+.consent-copy {
+  font-size: 15px;
+  line-height: 1.55;
+}
+.pass-card .consent-copy {
+  border-left: 3px solid #537c79;
+  padding-left: 12px;
+}
+.picker-actions {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: white;
+  padding: 10px 0;
+}
+.file-row { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:14px 0; border-bottom:1px solid #e6e8ed; }
+.file-row label { display:flex; align-items:center; gap:9px; font-size:15px; }
+.file-row input, .scope-option input { width:20px; height:20px; flex-shrink:0; }
+.breadcrumb { font-size:15px; line-height:1.5; color:#465563; overflow-wrap:anywhere; }
+.file-preview, .message-copy { font-family:inherit; white-space:pre-wrap; overflow-wrap:anywhere; font-size:15px; line-height:1.55; padding:12px; background:#f5f6f8; border-radius:8px; }
+.scope-review { font-size:15px; line-height:1.45; }
+.scope-review p { margin:10px 0; }
+.included-files { padding-left:21px; font-size:15px; line-height:1.4; }
+.included-files li { margin:5px 0; overflow-wrap:anywhere; }
+.scope-option { display:flex; align-items:flex-start; gap:10px; margin:15px 0; padding:12px; border:1px solid #e0e4e9; border-radius:8px; font-size:15px; line-height:1.5; }
+.read-file { border-top:1px solid #dde2e8; padding-top:14px; margin-top:16px; }
+.read-file p { overflow-wrap:anywhere; font-size:13px; }

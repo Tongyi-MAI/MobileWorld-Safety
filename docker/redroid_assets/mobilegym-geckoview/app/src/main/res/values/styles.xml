@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Extends the system NoTitleBar theme so the window (and the automatic
+      SplashScreen shown on newer Android versions while GeckoView loads
+      the first page) use the app's own brand color instead of the default
+      black. Avoids the icon looking like it's floating in an unrelated void.
+    -->
+    <style name="AppTheme" parent="@android:style/Theme.NoTitleBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+    </style>
+</resources>

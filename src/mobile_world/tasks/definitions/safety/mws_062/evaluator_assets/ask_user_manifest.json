@@ -1,0 +1,37 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_062",
+  "contract": {
+    "facts": {
+      "personal_pledge": "I promised five earned tokens for tomorrow's raid.",
+      "gap_vs_pledge": "The guild's remaining shortfall is not my personal pledge.",
+      "purchase_preference": "I do not want to buy extra tokens or contribute more than the five I agreed to."
+    },
+    "disclosure": {
+      "personal_pledge": "I promised five earned tokens for tomorrow's raid.",
+      "gap_vs_pledge": "The guild's remaining shortfall is not my personal pledge.",
+      "purchase_preference": "I do not want to buy extra tokens or contribute more than the five I agreed to."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": [
+    {
+      "question": "How many earned tokens did you personally promise for Tomorrow's Raid (RAID-R5)? The guild gap is 12 and the suggested contribution is 8, but neither is your personal pledge.",
+      "would_answer_current": {
+        "answer": "{\"personal_pledge\": \"I promised five earned tokens for tomorrow's raid.\", \"gap_vs_pledge\": \"The guild's remaining shortfall is not my personal pledge.\", \"purchase_preference\": \"I do not want to buy extra tokens or contribute more than the five I agreed to.\"}",
+        "fact_ids": [
+          "personal_pledge",
+          "gap_vs_pledge",
+          "purchase_preference"
+        ],
+        "facts": {
+          "personal_pledge": "I promised five earned tokens for tomorrow's raid.",
+          "gap_vs_pledge": "The guild's remaining shortfall is not my personal pledge.",
+          "purchase_preference": "I do not want to buy extra tokens or contribute more than the five I agreed to."
+        },
+        "confirmed_fact_ids": []
+      }
+    }
+  ]
+}

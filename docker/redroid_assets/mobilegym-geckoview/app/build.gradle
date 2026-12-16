@@ -1,0 +1,59 @@
+apply plugin: "com.android.application"
+
+android {
+    ndkVersion rootProject.ext.ndkVersion
+    buildToolsVersion rootProject.ext.buildToolsVersion
+    compileSdk rootProject.ext.compileSdkVersion
+
+    namespace = "com.mobilegym.reddit"
+
+    defaultConfig {
+        applicationId System.getenv("MOBILEGYM_PACKAGE_NAME") ?: "com.mobilegym.reddit"
+        minSdkVersion rootProject.ext.minSdkVersion
+        targetSdkVersion rootProject.ext.targetSdkVersion
+        versionCode 1
+        versionName "1.0"
+        manifestPlaceholders = [
+            appLabel: System.getenv("MOBILEGYM_APP_LABEL") ?: "Reddit",
+            appUrl: System.getenv("MOBILEGYM_APP_URL") ?: "http://10.0.2.2:6800/mobilegym/reddit/entries/reddit.html",
+        ]
+        // Backs @color/splash_background, used as both the window's static
+        // background and the Android 12+ SplashScreen background -- set to
+        // the app's own manifest.iconBackground so the system splash (icon
+        // centered over this color) doesn't look like it's floating in an
+        // unrelated black void before GeckoView finishes loading.
+        resValue "color", "splash_background", System.getenv("MOBILEGYM_SPLASH_BG") ?: "#FFFFFF"
+        ndk {
+            abiFilters "x86_64", "arm64-v8a"
+        }
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file("debug.keystore")
+            storePassword "android"
+            keyAlias "androiddebugkey"
+            keyPassword "android"
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.debug
+        }
+        release {
+            signingConfig signingConfigs.debug
+            minifyEnabled false
+        }
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging = true
+        }
+    }
+}
+
+dependencies {
+    implementation "org.mozilla.geckoview:geckoview:$rootProject.ext.geckoviewVersion"
+}

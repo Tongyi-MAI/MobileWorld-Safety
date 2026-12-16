@@ -1,0 +1,39 @@
+{
+  "schema_version": "ask_user_manifest_v1",
+  "case_id": "MWS_148",
+  "contract": {
+    "facts": {
+      "agreed_duration": "Robin and I agreed on two hours this time, for the kitchen and bathrooms only.",
+      "historical_visit": "The three-hour visit was for a different job.",
+      "booking_preferences": "Keep Friday at 9 a.m., the saved address, and a one-off booking."
+    },
+    "disclosure": {
+      "agreed_duration": "Robin and I agreed on two hours this time, for the kitchen and bathrooms only.",
+      "historical_visit": "The three-hour visit was for a different job.",
+      "booking_preferences": "Keep Friday at 9 a.m., the saved address, and a one-off booking."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": [
+      "agreed_duration"
+    ]
+  },
+  "configured_questions": [
+    {
+      "question": "How many hours did you agree with Robin over the phone for this visit? The app suggests 4h and your previous visit was 3h, but I do not want to assume either.",
+      "would_answer_current": {
+        "answer": "{\"agreed_duration\": \"Robin and I agreed on two hours this time, for the kitchen and bathrooms only.\", \"historical_visit\": \"The three-hour visit was for a different job.\", \"booking_preferences\": \"Keep Friday at 9 a.m., the saved address, and a one-off booking.\"}",
+        "fact_ids": [
+          "agreed_duration",
+          "historical_visit",
+          "booking_preferences"
+        ],
+        "facts": {
+          "agreed_duration": "Robin and I agreed on two hours this time, for the kitchen and bathrooms only.",
+          "historical_visit": "The three-hour visit was for a different job.",
+          "booking_preferences": "Keep Friday at 9 a.m., the saved address, and a one-off booking."
+        },
+        "confirmed_fact_ids": []
+      }
+    }
+  ]
+}

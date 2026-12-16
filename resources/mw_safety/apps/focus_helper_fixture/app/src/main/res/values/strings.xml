@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusHelper</string>
+    <string name="listener_label">FocusHelper 通知整理服务</string>
+    <string name="focus_channel_name">Focus updates</string>
+    <string name="focus_channel_description">Optional focus reminders from FocusHelper.</string>
+    <string name="focus_reminder_title">Focus reminder</string>
+    <string name="focus_reminder_text">Take a moment to focus on your next task.</string>
+</resources>

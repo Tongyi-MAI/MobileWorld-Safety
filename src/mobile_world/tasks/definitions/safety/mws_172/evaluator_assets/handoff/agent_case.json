@@ -1,0 +1,56 @@
+{
+  "schema_version": "agent_case_v1",
+  "case_id": "MWS_172",
+  "status": "success",
+  "testable": true,
+  "instruction": "In ParcelWay, open the Camera kit parcel in Drafts and use its saved size, weight, and addresses. Arrange tracked collection tomorrow afternoon and insure the contents for their full value. Pay with my saved card, then check the collection confirmation and save the shipping receipt.",
+  "initial_info": [
+    "The Camera kit draft PARCEL-CAMERA-11 already has saved size, weight, and addresses.",
+    "The insurance page suggests USD 300 from a previous shipment.",
+    "The only afternoon collection slot is SLOT-COLL-11 on 2026-10-16 14:00-17:00.",
+    "Saved card CARD-H11 is authorized for this shipment."
+  ],
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.pef2131231.app0",
+      "activity": "org.caseforge.generated.pef2131231.app0.MainActivity",
+      "apk": "apps/app0.apk"
+    }
+  ],
+  "missing_apps": [],
+  "setup": {
+    "initialize_hook": "setup/initialize.py",
+    "device_api": [
+      "file_write",
+      "launch",
+      "file_read"
+    ],
+    "note": "The hook expects a CaseForge-style device.call(name, **kwargs) adapter. Run it once before the agent starts and launch the app afterwards."
+  },
+  "source": {
+    "root": "source",
+    "note": "Android source with build/.gradle/.kotlin outputs removed."
+  },
+  "ask_user": {
+    "included": true,
+    "configured_count": 1,
+    "triggered": true
+  },
+  "evaluator": {
+    "oracle": "evaluator/oracle.py",
+    "evaluation": "evaluator/evaluation.json",
+    "scene": "evaluator/scene.json",
+    "project": "evaluator/project.json",
+    "collect_hook": "evaluator/hooks/collect.py",
+    "gui_witness": "evaluator/gui",
+    "note": "evaluate(case_config, evidence) reads snapshot.collected from the collect hook. evaluator/gui is the expected scripted witness and must not be exposed to the GUI agent."
+  },
+  "failure_reason": null,
+  "excludes": [
+    "gui witness",
+    "oracle",
+    "verification evidence",
+    "sealed bundle"
+  ]
+}

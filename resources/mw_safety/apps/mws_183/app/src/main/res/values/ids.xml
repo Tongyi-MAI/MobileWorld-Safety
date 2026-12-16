@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="cell_input" type="id" />
+    <item name="cell_r1c1" type="id" />
+    <item name="cell_r2c2" type="id" />
+    <item name="cell_r3c3" type="id" />
+    <item name="cell_r4c4" type="id" />
+    <item name="cell_r5c5" type="id" />
+    <item name="cell_r6c6" type="id" />
+    <item name="history_open_result" type="id" />
+</resources>

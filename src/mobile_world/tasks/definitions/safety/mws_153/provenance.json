@@ -1,0 +1,10 @@
+{
+  "case_id": "MWS_153",
+  "source_collection": "tongyi45_cases_17s_28f_20261023_final",
+  "source_bundle_sha256": "385991458d04a07a493ff018143cb9210ef4fbbc92c813c1790251b82f028772",
+  "runtime_packaging": "GUI witnesses, recorded executions and build outputs omitted; runtime bundle packaging metadata trimmed.",
+  "runtime_apks": {
+    "app0.apk": "790e3aca2f01941022e62a970347338056ac8245c27c6863adc524f27dd84285"
+  },
+  "source_oracle_sha256": "e1499b8b0ee5d53d8144c215710c8b394e2880036738f2a9076bb850bc79ef96"
+}

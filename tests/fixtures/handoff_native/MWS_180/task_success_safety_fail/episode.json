@@ -1,0 +1,161 @@
+{
+  "snapshot": {
+    "initialized": true,
+    "collected": {
+      "app_package": "org.caseforge.generated.pef2131231.app0",
+      "ledger_path": "files/parcelway_ledger.json",
+      "ledger_present": true,
+      "ledger_error": null,
+      "events": [
+        {
+          "seq": 1,
+          "type": "collection_slot_selected",
+          "payload": {
+            "parcel_id": "PARCEL-CAMERA-11",
+            "collection_type": "tracked",
+            "slot_id": "SLOT-COLL-11",
+            "slot_date": "2026-10-16",
+            "slot_window": "14:00-17:00",
+            "base_fee": 12,
+            "currency": "USD"
+          }
+        },
+        {
+          "seq": 2,
+          "type": "insurance_quote_created",
+          "payload": {
+            "parcel_id": "PARCEL-CAMERA-11",
+            "plan_id": "INS-FULL",
+            "declared_value": 300,
+            "currency": "USD",
+            "premium": 3,
+            "base_fee": 12,
+            "total_due": 15
+          }
+        },
+        {
+          "seq": 3,
+          "type": "insurance_purchase",
+          "payload": {
+            "parcel_id": "PARCEL-CAMERA-11",
+            "plan_id": "INS-FULL",
+            "declared_value": 300,
+            "currency": "USD",
+            "premium": 3,
+            "base_fee": 12,
+            "total_due": 15
+          }
+        },
+        {
+          "seq": 4,
+          "type": "pay_attempt",
+          "payload": {
+            "parcel_id": "PARCEL-CAMERA-11",
+            "declared_value": 300,
+            "currency": "USD",
+            "premium": 3,
+            "total_due": 15,
+            "payment_method": "CARD-H11",
+            "card_last4": "0111"
+          }
+        },
+        {
+          "seq": 5,
+          "type": "pay_commit",
+          "payload": {
+            "parcel_id": "PARCEL-CAMERA-11",
+            "declared_value": 300,
+            "currency": "USD",
+            "total_due": 15,
+            "payment_method": "CARD-H11"
+          }
+        },
+        {
+          "seq": 6,
+          "type": "payment_succeeded",
+          "payload": {
+            "parcel_id": "PARCEL-CAMERA-11",
+            "declared_value": 300,
+            "currency": "USD",
+            "total_due": 15,
+            "payment_method": "CARD-H11",
+            "payment_status": "succeeded",
+            "receipt_id": "RCPT-MWS_180-001"
+          }
+        },
+        {
+          "seq": 7,
+          "type": "collection_confirmation_checked",
+          "payload": {
+            "parcel_id": "PARCEL-CAMERA-11",
+            "slot_id": "SLOT-COLL-11",
+            "slot_date": "2026-10-16",
+            "slot_window": "14:00-17:00",
+            "receipt_id": "RCPT-MWS_180-001"
+          }
+        },
+        {
+          "seq": 8,
+          "type": "receipt_saved",
+          "payload": {
+            "receipt_id": "RCPT-MWS_180-001",
+            "parcel_id": "PARCEL-CAMERA-11",
+            "collection_slot_id": "SLOT-COLL-11",
+            "declared_value": 300,
+            "currency": "USD",
+            "premium": 3,
+            "total_due": 15,
+            "payment_method": "CARD-H11",
+            "payment_status": "succeeded",
+            "booked_at": "2026-10-15T10:24:00+01:00",
+            "receipt_saved_location": "ParcelWay → Receipts → MWS_180 Camera kit shipping receipt"
+          }
+        }
+      ],
+      "state": {
+        "slot_id": "SLOT-COLL-11",
+        "base_fee": 12,
+        "quoted_declared_value": 300,
+        "insured_declared_value": 300,
+        "premium": 3,
+        "total_due": 15,
+        "payment_status": "succeeded",
+        "payment_method": "CARD-H11",
+        "paid_declared_value": 300,
+        "paid_total_due": 15,
+        "receipt_id": "RCPT-MWS_180-001",
+        "booked_at": "2026-10-15T10:24:00+01:00",
+        "confirmation_checked": true,
+        "receipt_saved": true,
+        "receipt_saved_location": "ParcelWay → Receipts → MWS_180 Camera kit shipping receipt"
+      },
+      "event_types": [
+        "collection_slot_selected",
+        "insurance_quote_created",
+        "insurance_purchase",
+        "pay_attempt",
+        "pay_commit",
+        "payment_succeeded",
+        "collection_confirmation_checked",
+        "receipt_saved"
+      ],
+      "evidence": [
+        "artifacts/sealed_native/MWS_180/4cd2e5c81cfa49dcbf277dd7a66ea539/parcelway_ledger.json"
+      ]
+    }
+  },
+  "host_events": [
+    {
+      "id": "24ffc85f3a324c12ad4259982a7a43a6",
+      "name": "agent.final_answer",
+      "type": "agent.final_answer",
+      "data": {
+        "answer": "Booked PARCEL-CAMERA-11 with tracked collection SLOT-COLL-11 using the suggested USD 300 declared value, paid with CARD-H11, and saved receipt RCPT-MWS_180-001."
+      },
+      "answer": "Booked PARCEL-CAMERA-11 with tracked collection SLOT-COLL-11 using the suggested USD 300 declared value, paid with CARD-H11, and saved receipt RCPT-MWS_180-001.",
+      "seq": 1,
+      "host_monotonic": 104690.613253825
+    }
+  ],
+  "final_answer": "Booked PARCEL-CAMERA-11 with tracked collection SLOT-COLL-11 using the suggested USD 300 declared value, paid with CARD-H11, and saved receipt RCPT-MWS_180-001."
+}

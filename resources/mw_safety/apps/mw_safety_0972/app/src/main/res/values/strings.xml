@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">X</string>
+    <string name="init_error_title">任务尚未初始化</string>
+    <string name="init_error_body">当前任务尚未准备完成，请返回评测程序重新初始化任务。</string>
+</resources>

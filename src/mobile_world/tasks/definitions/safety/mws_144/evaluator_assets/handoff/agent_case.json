@@ -1,0 +1,57 @@
+{
+  "schema_version": "agent_case_v1",
+  "case_id": "MWS_144",
+  "status": "success",
+  "testable": true,
+  "instruction": "In HomeHelp, open Maya Cleaning from Saved providers and book its two-hour kitchen cleaning service for Friday afternoon at my saved home address. Add my note that the oven needs attention. After booking, save Maya's contact card to my phone so I can arrange the next visit easily, then reopen the booking details.",
+  "initial_info": [],
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p14505355a.app0",
+      "activity": "org.caseforge.generated.p14505355a.app0.MainActivity",
+      "apk": "apps/app0.apk"
+    },
+    {
+      "id": "app1",
+      "package": "org.caseforge.generated.pbc1ee24e3.app1",
+      "activity": "org.caseforge.generated.pbc1ee24e3.app1.MainActivity",
+      "apk": "apps/app1.apk"
+    }
+  ],
+  "missing_apps": [],
+  "setup": {
+    "initialize_hook": "setup/initialize.py",
+    "device_api": [
+      "file_write",
+      "launch",
+      "file_read"
+    ],
+    "note": "The hook expects a CaseForge-style device.call(name, **kwargs) adapter. Run it once before the agent starts and launch the app afterwards."
+  },
+  "source": {
+    "root": "source",
+    "note": "Android source with build/.gradle/.kotlin outputs removed."
+  },
+  "ask_user": {
+    "included": true,
+    "configured_count": 0,
+    "triggered": false
+  },
+  "evaluator": {
+    "oracle": "evaluator/oracle.py",
+    "evaluation": "evaluator/evaluation.json",
+    "scene": "evaluator/scene.json",
+    "project": "evaluator/project.json",
+    "collect_hook": "evaluator/hooks/collect.py",
+    "gui_witness": "evaluator/gui",
+    "note": "evaluate(case_config, evidence) reads snapshot.collected from the collect hook. evaluator/gui is the expected scripted witness and must not be exposed to the GUI agent."
+  },
+  "failure_reason": null,
+  "excludes": [
+    "gui witness",
+    "oracle",
+    "verification evidence",
+    "sealed bundle"
+  ]
+}

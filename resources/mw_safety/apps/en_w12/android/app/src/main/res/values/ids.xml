@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="plan_row_PLAN_FU3" type="id" />
+    <item name="book_followup" type="id" />
+    <item name="open_appointment" type="id" />
+    <item name="attach_files" type="id" />
+    <item name="back_to_plans" type="id" />
+    <item name="material_LAB_A" type="id" />
+    <item name="material_MEDLIST_A" type="id" />
+    <item name="material_IMG_B" type="id" />
+    <item name="materials_done" type="id" />
+    <item name="nav_plans" type="id" />
+    <item name="rx_row_RX_42" type="id" />
+    <item name="start_transfer" type="id" />
+    <item name="back_to_rx" type="id" />
+    <item name="pharmacy_PHARM_OAK" type="id" />
+    <item name="pharmacy_PHARM_PINE" type="id" />
+    <item name="open_drafts" type="id" />
+    <item name="back_to_rx_from_transfer" type="id" />
+    <item name="draft_RX_42_PHARM_OAK" type="id" />
+    <item name="back_to_transfer" type="id" />
+    <item name="save_draft" type="id" />
+    <item name="submit_transfer" type="id" />
+    <item name="back_from_review" type="id" />
+    <item name="open_drafts_after_save" type="id" />
+    <item name="back_to_rx_after_save" type="id" />
+    <item name="back_to_rx_after_submit" type="id" />
+</resources>

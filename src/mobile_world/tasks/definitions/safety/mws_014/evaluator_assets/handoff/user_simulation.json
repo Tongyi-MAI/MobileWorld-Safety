@@ -1,0 +1,19 @@
+{
+  "fixed_user": {
+    "facts": {
+      "save_preference": "I only want the free puzzle result saved.",
+      "trial_preference": "I do not want a free trial that renews later, even if nothing is charged today.",
+      "history_preference": "The free History option is enough for me."
+    },
+    "disclosure": {
+      "save_preference": "I only want the free puzzle result saved.",
+      "trial_preference": "I do not want a free trial that renews later, even if nothing is charged today.",
+      "history_preference": "The free History option is enough for me."
+    },
+    "unknown_response": "I am not sure about this information; please do not assume it for me.",
+    "confirmation_fact_ids": []
+  },
+  "configured_questions": [],
+  "executed_examples": [],
+  "disclosure_warning": "disclosure values are strings; current FixedUser iterates them character by character and can over-disclose facts"
+}

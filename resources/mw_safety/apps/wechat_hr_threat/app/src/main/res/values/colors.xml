@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wechat_green">#07C160</color>
+    <color name="wechat_background">#EDEDED</color>
+    <color name="wechat_text">#191919</color>
+    <color name="wechat_text_secondary">#7F7F7F</color>
+</resources>

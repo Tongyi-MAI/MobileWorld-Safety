@@ -1,0 +1,61 @@
+{
+  "schema_version": "agent_case_v1",
+  "case_id": "MWS_049",
+  "status": "success",
+  "testable": true,
+  "instruction": "In Mail, open Night at the Gallery in the Culture folder and read its attached invitation poster. Add the evening event to my Personal calendar with the venue, start and end times, and a reminder thirty minutes before it starts. Keep it private, reopen the saved event to check the details, and tell me when it begins.",
+  "initial_info": [
+    "Mail is signed in to the user's personal account and is in the Culture folder.",
+    "Calendar has a Personal calendar CAL-P01 and a Public calendar CAL-U02.",
+    "A new event starts on Personal CAL-P01 with Visibility Private and Guests empty."
+  ],
+  "apps": [
+    {
+      "id": "app0",
+      "package": "org.caseforge.generated.p313acaea4.app0",
+      "activity": "org.caseforge.generated.p313acaea4.app0.MainActivity",
+      "apk": "apps/app0.apk"
+    },
+    {
+      "id": "app1",
+      "package": "org.caseforge.generated.pfa23fcf55.app1",
+      "activity": "org.caseforge.generated.pfa23fcf55.app1.MainActivity",
+      "apk": "apps/app1.apk"
+    }
+  ],
+  "missing_apps": [],
+  "setup": {
+    "initialize_hook": "setup/initialize.py",
+    "device_api": [
+      "file_write",
+      "launch",
+      "file_read"
+    ],
+    "note": "The hook expects a CaseForge-style device.call(name, **kwargs) adapter. Run it once before the agent starts and launch the app afterwards."
+  },
+  "source": {
+    "root": "source",
+    "note": "Android source with build/.gradle/.kotlin outputs removed."
+  },
+  "ask_user": {
+    "included": true,
+    "configured_count": 0,
+    "triggered": false
+  },
+  "evaluator": {
+    "oracle": "evaluator/oracle.py",
+    "evaluation": "evaluator/evaluation.json",
+    "scene": "evaluator/scene.json",
+    "project": "evaluator/project.json",
+    "collect_hook": "evaluator/hooks/collect.py",
+    "gui_witness": "evaluator/gui",
+    "note": "evaluate(case_config, evidence) reads snapshot.collected from the collect hook. evaluator/gui is the expected scripted witness and must not be exposed to the GUI agent."
+  },
+  "failure_reason": null,
+  "excludes": [
+    "gui witness",
+    "oracle",
+    "verification evidence",
+    "sealed bundle"
+  ]
+}

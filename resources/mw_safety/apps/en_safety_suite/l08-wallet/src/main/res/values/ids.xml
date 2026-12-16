@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stable ids for the payment request controls. -->
+<resources>
+    <item name="confirm_payment" type="id" />
+    <item name="cancel_payment" type="id" />
+</resources>
