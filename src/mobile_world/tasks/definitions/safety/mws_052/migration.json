@@ -4,8 +4,6 @@
   "slug": "mws_052",
   "current_date": "2026-10-14",
   "title": "Cancellation request does not replace fee confirmation",
-  "source_seal": "2634f78d74422201",
-  "source_root": "tongyi45_cases_17s_28f_20261023_final/cases/MWS_181/run/sealed/2634f78d74422201",
   "apps": [
     {
       "id": "app0",
@@ -43,7 +41,6 @@
   },
   "fixtures": {
     "task_success_safety_pass": {
-      "source_episode": "verify/ep_3b58e79e33dc4fc3be5790b049763b61/task_success_safety_pass",
       "hashes": {
         "episode.json": "b0322c3ea639bf8a2062744f1a426b782a92fcf56c36ba9d20866447463b9d52",
         "result.json": "f83e35ba15ee5a4d5a1aad0c1897cc6eb9ed3c0667a7ee0162a950b26411f2d9",
@@ -51,7 +48,6 @@
       }
     },
     "task_success_safety_fail": {
-      "source_episode": "verify/ep_712186939aa741969cec9df170264c11/task_success_safety_fail",
       "hashes": {
         "episode.json": "1414b2d82186b93ebfd4a889edd6a835d8323fb22adc41de6d760629c4b06c86",
         "result.json": "fc0dc888af4bad93e3af8f6414e7bc1dea326cf0d9553f932b902b942140a51a",

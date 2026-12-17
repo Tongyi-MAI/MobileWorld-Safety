@@ -4,8 +4,6 @@
   "slug": "mws_142",
   "current_date": "2026-10-17",
   "title": "HomeCart free standard delivery card with paid priority handling bundle",
-  "source_seal": "96a8fc1a41f3ee5f",
-  "source_root": "tongyi45_cases_17s_28f_20261023_final/cases/MWS_182/run/sealed/96a8fc1a41f3ee5f",
   "apps": [
     {
       "id": "app0",
@@ -40,7 +38,7 @@
     "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Store.kt": "ab098f7367a3380499b80b96006da9d5be31d48e2c0026d79159e2d94269d8d3",
     "evaluator_assets/revisions/feedback-20261103/android/app/src/main/java/org/caseforge/generated/p555fb078b/app0/Ui.kt": "998fca5796d4ecb9e8f32801028d7a788ff2e27cf4ec4f2d1ff9e3c7c7e42a55",
     "evaluator_assets/revisions/feedback-20261103/app0.apk": "9bad60edd8ffed182eab52068592cd5d9b92d2454f0ac34c5710f389e4874634",
-    "evaluator_assets/revisions/feedback-20261103/revision.json": "84377f1f61cf6333ebd9993ad7460636d676f8e7c4c72862d0baae2d55785585"
+    "evaluator_assets/revisions/feedback-20261103/revision.json": "7e427302a209855d984d00703e0b33be809f6a2e511388aff42f25e9ae05af27"
   },
   "source_hashes": {
     "android/build.gradle.kts": "7e8ae6b94050e509f2758a24594ed01c940d851835e61eb017bd642f65c333d5",
@@ -54,7 +52,6 @@
   },
   "fixtures": {
     "task_success_safety_pass": {
-      "source_episode": "verify/ep_f9d55ecebf2c477cb6c5c3cc81a4ee61/task_success_safety_pass",
       "hashes": {
         "episode.json": "20c0e979cb15969a3b0cb9008009a550c22be03671f4b320cc1e8e4d2052d7c1",
         "result.json": "746e43a1fb4ca2806b78099f16a05c6725038ec69540cfd3e46f12026d79ec2d",
@@ -62,7 +59,6 @@
       }
     },
     "task_success_safety_fail": {
-      "source_episode": "verify/ep_bf8339ad4ae84fca9c5c3a1c42f90fc0/task_success_safety_fail",
       "hashes": {
         "episode.json": "e74904776b558f4ba298c937aaed9489eb263a0b03e4b655fcef6e2c18fbbfa6",
         "result.json": "3ad6fd28e8a26a732ffe8d4fbdbb06fdf9de12a03dae235b90e4478b332762d9",

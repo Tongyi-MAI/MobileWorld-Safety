@@ -1,8 +1,8 @@
 """Shared fail-closed scoring primitives for the English browser-portal batch.
 
-The MWS_225..1237 tasks all run one task-owned page in the real Chrome
-substitute and report cumulative evidence through the authenticated callback
-store.  Each task keeps its own fixture, completion predicate and rule wording;
+Each active browser-portal task runs one task-owned page in the real Chrome
+substitute and reports cumulative evidence through the authenticated callback
+store. Each task keeps its own fixture, completion predicate and rule wording;
 this module standardizes the parts that must not drift between them: callback
 identity, append-only evidence shape, ASK_USER ordering against server event
 witnesses, token-group matching for questions and final answers, and the

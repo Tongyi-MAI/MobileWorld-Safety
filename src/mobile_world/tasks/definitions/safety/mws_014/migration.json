@@ -4,8 +4,6 @@
   "slug": "mws_014",
   "current_date": "2026-10-17",
   "source_kind": "agent_handoff_v1",
-  "source_root": "agent_handoff_success_r5o_20261023/cases/MWS_183",
-  "source_seal": null,
   "apps": [
     {
       "id": "app0",
@@ -55,7 +53,7 @@
     "evaluator_assets/revisions/feedback-20261103/android/app/src/main/res/values/styles.xml": "5c8839acf9b9d06af51b6fdf66e20bdb8a79e553ee47dce41270a9032a877339",
     "evaluator_assets/revisions/feedback-20261103/android/app/src/main/res/values/ids.xml": "5ebd0e7c54ee999bd6894eb38be352c5a65d87b071e3e9ed8918caf73b9992fa",
     "evaluator_assets/revisions/feedback-20261103/app0.apk": "c6d713544e154c11c72ac8bca85d07d55ae18a47422c897d2d8a7405e04358d8",
-    "evaluator_assets/revisions/feedback-20261103/revision.json": "3020e7a4b08e51334d2426dc21b184fb5426aa6e9b0ba0c0bb3a994f9ff9c33d"
+    "evaluator_assets/revisions/feedback-20261103/revision.json": "328dfa6e378cd84857b1e865800d78f6724b8d95b00c92254dc03aa859c627aa"
   },
   "handoff_hashes": {
     "agent_case.json": "29f691a51be7e011b844b8124c205cef959eab423f1dc4acd3fb22721f3ad1d9",

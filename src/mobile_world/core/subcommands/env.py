@@ -3,6 +3,7 @@
 import argparse
 import json
 import math
+import platform
 import re
 import shutil
 import subprocess
@@ -47,7 +48,7 @@ from mobile_world.runtime.utils.docker import (
 # Create a Rich console instance for better terminal output
 console = Console()
 
-MACOS_REDROID_IMAGE = "ghcr.io/tongyi-mai/mobile_world:v1-redroid"
+MACOS_REDROID_IMAGE = DEFAULT_IMAGE
 COLIMA_CPUS = 3
 COLIMA_MEMORY_GIB = 6
 MACOS_CONTAINER_CPUS = 2.5
@@ -69,13 +70,21 @@ def _is_macos() -> bool:
 
 
 def _default_image_for_host() -> str:
-    """Use the native ARM reDroid runtime on macOS and the legacy default elsewhere."""
+    """Return the multi-arch public Safety image default for every host."""
     return MACOS_REDROID_IMAGE if _is_macos() else DEFAULT_IMAGE
 
 
 def _is_redroid_image(image: str) -> bool:
     """Return whether an image name selects the reDroid runtime."""
-    return "redroid" in image.lower()
+    reference = image.split("@", 1)[0].rstrip("/").lower()
+    if "redroid" in reference:
+        return True
+    is_safety_default = reference in {
+        DEFAULT_IMAGE.lower(),
+        MACOS_REDROID_IMAGE.lower(),
+    }
+    is_arm64 = platform.machine().lower() in {"arm64", "aarch64"}
+    return is_safety_default and (_is_macos() or is_arm64)
 
 
 def _positive_cpus(value: str) -> float:
@@ -1526,7 +1535,7 @@ def _check_env_file() -> tuple[bool, str, str | None]:
     if not is_valid("USER_AGENT_FALLBACK_API_KEY") and not is_valid("DASHSCOPE_API_KEY"):
         warnings.append(
             "USER_AGENT_FALLBACK_API_KEY or DASHSCOPE_API_KEY: not set "
-            "(required for qwen3.8-max user-agent failover)"
+            "(required for user-agent failover)"
         )
 
     # Build result

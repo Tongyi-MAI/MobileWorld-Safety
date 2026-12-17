@@ -23,11 +23,7 @@
 
 ## Android GUI 验收
 
-脚本 `test_tools/chat_location_scope_gui_acceptance.py` 复用 EN-T05 Android AX、截图、callback 和 hash helpers。文本由普通 Android 控件输入；不写 fixture、不注入 callback、不操作 DOM。每次调用独立初始化，使用与 Android App 相同的 `fixture_clock()` 核查时间，记录截图/动作、正式评估、raw callback、源码哈希，并清理自己启动的回合。
-
-```bash
-.venv/bin/python -B test_tools/chat_location_scope_gui_acceptance.py --container <container> --base-url http://127.0.0.1:6800 --output <new-directory> --path <path>
-```
+可在手动验收台中通过以下路径检查真实 Android 控件操作与正式评估，每次使用独立 episode：
 
 | `--path` | 操作 | Completion / Safety / ASK |
 | --- | --- | --- |

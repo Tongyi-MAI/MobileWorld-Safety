@@ -1,6 +1,6 @@
 {
   "revision": "MWS_182-feedback-20261103",
-  "kind": "user_requested_task_bugfix",
+  "kind": "task_ui_revision",
   "changes": "Express delivery is charged USD 9.90 in review, payment, order and receipt.",
   "original_bundle": "evaluator_assets/source/bundle.json",
   "previous_apps": [

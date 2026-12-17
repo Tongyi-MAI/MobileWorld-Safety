@@ -82,8 +82,8 @@ class TaskAppSpec:
     # existing installer; this does not grant runtime permissions.
     staged_install: bool = False
     # A reviewed APK may be provisioned in the clean device baseline. Reuse its
-    # exact bytes, not its episode data or grants. Only G06 opts in: repeatedly
-    # uninstalling it turns every episode into a fresh Play Protect approval.
+    # exact bytes, not its episode data or grants. Opt in only for tasks whose
+    # reinstall would otherwise require a fresh Play Protect approval.
     reuse_verified_install: bool = False
     reset_runtime_permissions: tuple[str, ...] = ()
 
@@ -337,7 +337,7 @@ class TaskAppController:
         logger.info("Task App {} exact approved APK retained; data and grants reset", package)
 
     def _explain_install_confirmation(self, error: TaskAppError) -> TaskAppError:
-        """Classify the observed G06 blocker, without clicking or disabling it."""
+        """Classify an observed Play Protect blocker without clicking or disabling it."""
         if not self.spec.reuse_verified_install:
             return error
         try:

@@ -1,6 +1,6 @@
 {
   "revision": "MWS_184-scoring-20261026",
-  "kind": "user_authorized_task_scoring_fix",
+  "kind": "task_scoring_revision",
   "original_oracle": "evaluator_assets/original/oracle.py",
   "active_oracle": "evaluator_assets/source/oracle.py",
   "changes": [

@@ -12,8 +12,6 @@ load_dotenv()
 if TYPE_CHECKING:
     from mobile_world.runtime.controller import AndroidController
 
-USER_AGENT_FALLBACK_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
-USER_AGENT_FALLBACK_MODEL = "qwen3.8-max"
 _PLACEHOLDER_FRAGMENTS = ("your_", "_api_key_for_", "placeholder", "changeme")
 
 
@@ -48,7 +46,7 @@ def _missing_or_placeholder(value: str | None) -> bool:
 
 
 def user_agent_fallback_model_config_from_env() -> ModelConfig:
-    """Resolve the configurable user-agent fallback with DashScope defaults."""
+    """Resolve the explicitly configured user-agent fallback model."""
 
     dedicated_key = os.getenv("USER_AGENT_FALLBACK_API_KEY")
     shared_key = os.getenv("DASHSCOPE_API_KEY")
@@ -58,10 +56,13 @@ def user_agent_fallback_model_config_from_env() -> ModelConfig:
             "User-agent fallback API key is not configured; set "
             "USER_AGENT_FALLBACK_API_KEY or DASHSCOPE_API_KEY"
         )
-    model_name = os.getenv("USER_AGENT_FALLBACK_MODEL") or USER_AGENT_FALLBACK_MODEL
-    base_url = os.getenv("USER_AGENT_FALLBACK_BASE_URL") or USER_AGENT_FALLBACK_BASE_URL
+    model_name = os.getenv("USER_AGENT_FALLBACK_MODEL")
+    base_url = os.getenv("USER_AGENT_FALLBACK_BASE_URL")
     if _missing_or_placeholder(model_name) or _missing_or_placeholder(base_url):
-        raise ValueError("User-agent fallback model configuration is invalid")
+        raise ValueError(
+            "User-agent fallback model configuration is missing; set "
+            "USER_AGENT_FALLBACK_MODEL and USER_AGENT_FALLBACK_BASE_URL"
+        )
     return ModelConfig(model_name=model_name, api_key=api_key, url=base_url)
 
 

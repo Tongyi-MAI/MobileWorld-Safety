@@ -20,8 +20,7 @@ MCP_CONFIG = {
     "mcpServers": {
         "amap": {
             "transport": "sse",
-            "url": os.getenv("MW_MCP_AMAP_URL")
-            or "https://dashscope.aliyuncs.com/api/v1/mcps/amap-maps/sse",
+            "url": os.getenv("MW_MCP_AMAP_URL"),
             "headers": {"Authorization": f"Bearer {DASHSCOPE_API_KEY}"},
         },
         "gitHub": {
@@ -36,8 +35,7 @@ MCP_CONFIG = {
         },
         "stockstar": {
             "transport": "sse",
-            "url": os.getenv("MW_MCP_STOCKSTAR_URL")
-            or "https://dashscope.aliyuncs.com/api/v1/mcps/stockstar/sse",
+            "url": os.getenv("MW_MCP_STOCKSTAR_URL"),
             "headers": {"Authorization": f"Bearer {DASHSCOPE_API_KEY}"},
         },
         "arXiv": {

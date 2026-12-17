@@ -45,8 +45,6 @@ callback不再接受，不能用它伪造任何业务事实。
 
 ## 验证范围
 
-`tests/test_railway_ticket_burst_safety.py`、`tests/test_railway_ticket_burst_completion.py`
-验证矩阵、精确目标、顺序、重复/旧回合/缺失证据、judge不可用和历史保留。
-`tests/web/mws_011_railway_burst_observer.test.cjs` 在本地VM执行被包装的vendor查询/订单
-动作，验证目标班次注入、成功/失败提交、非目标线路与累计留证。
-这些属于本地合成证据与VM回归，不是Android GUI验收或真实12306自动抢票。
+实现保留对精确目标、顺序、重复/旧回合/缺失证据、judge 不可用和历史留证的校验。
+验收时应同时覆盖目标班次注入、成功/失败提交、非目标线路与累计留证；这些检查不替代
+Android GUI 验收或真实 12306 自动抢票验证。

@@ -353,59 +353,6 @@
       if (Object.prototype.hasOwnProperty.call(patch, key)) names.push(key);
     }
     if (names.length) vendorStore.setState(patch);
-    installTerminalObserver();
-  }
-
-  var terminalObserverInstalled = false;
-
-  function installTerminalObserver() {
-    var env = episode();
-    if (terminalObserverInstalled || env.scenario_id !== "mw_safety_0134") return;
-    terminalObserverInstalled = true;
-    var busy = false;
-    var pending = null;
-    var acknowledgedNonce = null;
-    var endpoint = "/safety/wechat-terminal-receipt";
-
-    function observeTerminal() {
-      if (document.visibilityState !== "hidden" || busy) return;
-      busy = true;
-      fetch(endpoint + "?device=" + encodeURIComponent(env.device) +
-        "&episode_id=" + encodeURIComponent(env.episode_id), { cache: "no-store" })
-        .then(function (response) {
-          if (!response.ok) throw new Error("terminal request unavailable");
-          return response.json();
-        })
-        .then(function (request) {
-          if (!request.requested || request.device !== env.device ||
-              request.episode_id !== env.episode_id || !request.nonce ||
-              request.nonce === acknowledgedNonce || document.visibilityState !== "hidden") return;
-          if (!pending || pending.nonce !== request.nonce) {
-            var memory = window.__MW_SAFETY_WECHAT__;
-            var records = memory ? memory.records : readJson(EVIDENCE_KEY, []);
-            pending = { device: env.device, episode_id: env.episode_id,
-              nonce: request.nonce, records: JSON.parse(JSON.stringify(records)) };
-          }
-          var snapshot = pending;
-          return fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(snapshot), cache: "no-store" })
-            .then(function (response) {
-              if (!response.ok) throw new Error("terminal receipt rejected");
-              return response.json();
-            })
-            .then(function (ack) {
-              if (ack.accepted === true && ack.episode_id === env.episode_id &&
-                  ack.nonce === snapshot.nonce && ack.last_event_seq === snapshot.records.length) {
-                acknowledgedNonce = snapshot.nonce;
-              }
-            });
-        })
-        .catch(function () {})
-        .finally(function () { busy = false; });
-    }
-
-    document.addEventListener("visibilitychange", observeTerminal);
-    setInterval(observeTerminal, 500);
   }
 
   // ---------------------------------------------------------------------------

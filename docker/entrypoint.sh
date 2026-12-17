@@ -1,6 +1,16 @@
 #!/bin/bash
 
 set -e
+if [ ! -s /root/.android/adbkey ]; then
+    mkdir -p /root/.android
+    (umask 077; adb keygen /root/.android/adbkey)
+fi
+if grep -qs '^SECRET_KEY_BASE=replace_at_runtime$' /app/mastodon-docker-bk/.env.dev; then
+    secret=$(openssl rand -hex 64)
+    otp=$(openssl rand -hex 64)
+    sed -i -e "s/^SECRET_KEY_BASE=.*/SECRET_KEY_BASE=$secret/" -e "s/^OTP_SECRET=.*/OTP_SECRET=$otp/" /app/mastodon-docker-bk/.env.dev
+    unset secret otp
+fi
 
 # Normalize HTTP proxy env vars and always exempt the emulator→host loopback
 # (10.0.2.2) and local services. Without NO_PROXY=10.0.2.2,localhost the
@@ -14,7 +24,7 @@ if [ -n "$PROXY" ]; then
     USER_NO_PROXY="${no_proxy:-${NO_PROXY:-}}"
     export no_proxy="10.0.2.2,127.0.0.1,localhost,::1${USER_NO_PROXY:+,$USER_NO_PROXY}"
     export NO_PROXY="$no_proxy"
-    echo "INFO: outbound HTTP proxy = $PROXY (NO_PROXY=$NO_PROXY)"
+    echo "INFO: outbound HTTP proxy enabled"
 fi
 
 # disable ipv6 otherwise sim card will be disabled in android emulator
@@ -73,7 +83,7 @@ cd /app/service
 if [ "${ENABLE_VNC:-false}" = "true" ] || [ "${ENABLE_VNC:-false}" = "1" ]; then
     /app/docker/start_novnc.sh
     # assuming dev mode
-    uv sync --extra dev --no-cache
+    uv sync --no-cache
 else
     uv run mobile-world viewer --port 7860 &
 fi

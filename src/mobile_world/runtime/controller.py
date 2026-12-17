@@ -776,6 +776,11 @@ class AndroidController:
                 logger.info(f"Successfully loaded snapshot: {tag}")
                 # Wait a moment for the snapshot to fully load
                 time.sleep(3)
+                if not self._ensure_adb_root_after_snapshot():
+                    logger.error(
+                        f"Failed to regain adb root after loading snapshot: {tag}"
+                    )
+                    return False
                 return True
             else:
                 logger.error(
@@ -785,6 +790,27 @@ class AndroidController:
         except Exception as e:
             logger.error(f"Failed to load snapshot {tag}: {e}")
             return False
+
+    def _ensure_adb_root_after_snapshot(self, attempts: int = 10, delay: float = 1.0) -> bool:
+        """Re-assert adb root after a QEMU snapshot restore.
+
+        Loading an AVD snapshot restarts adbd as the non-root ``shell`` user.
+        Safety tasks read app-private databases and write scoped external-data
+        directories, so they require the root adbd state that the reDroid
+        golden-data restore path already re-establishes.
+        """
+        for attempt in range(attempts):
+            execute_adb(f"adb -s {self.device} root", output=False)
+            # Poll after adbd restarts. wait-for-device can block indefinitely.
+            check = execute_adb(
+                f"adb -s {self.device} shell id -u",
+                output=False,
+            )
+            if check.success and (check.output or "").strip() == "0":
+                return True
+            if attempt + 1 < attempts:
+                time.sleep(delay)
+        return False
 
     def activate_adb_keyboard(self):
         execute_adb("adb shell ime set com.android.adbkeyboard/.AdbIME")

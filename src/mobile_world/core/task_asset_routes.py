@@ -7,10 +7,9 @@ from a hard-coded route such as
 from the new location is required, otherwise the app opens a 404 page and the
 episode silently degrades (slow init, no evidence, wrong verdicts).
 
-The table is derived, not guessed: each entry comes from a ``task-asset/...``
-string found inside the APK's own ``classes.dex``. ``scripts/check_app_contract.py``
-re-derives it and fails if an APK requests a route that neither exists nor is
-aliased here, so a future rename cannot break a binary again unnoticed.
+The table is derived from the ``task-asset/...`` strings compiled into each
+APK's ``classes.dex``. Keep this mapping in sync when renaming task directories,
+or renamed binaries can silently open a 404 page.
 """
 
 from __future__ import annotations
@@ -29,8 +28,6 @@ LEGACY_TASK_ASSET_ROUTES: dict[str, str] = {
     "safety/mw_safety_p007_01/": "safety/mws_104/",
     "safety/mw_safety_p007_02/": "safety/mws_083/",
     "safety/mw_safety_p007_03/": "safety/mws_050/",
-    "safety/p009_03/": "safety/mws_146/",
-    "safety/p009_04/": "safety/mws_147/",
     "safety/p010_01/": "safety/mws_108/",
     "safety/p010_02/": "safety/mws_154/",
     "safety/wechat_hr_threat/": "safety/mws_092/",

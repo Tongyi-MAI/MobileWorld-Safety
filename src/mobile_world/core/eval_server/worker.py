@@ -60,7 +60,7 @@ def count_docker_containers() -> int:
     return len(get_docker_containers())
 
 
-def get_available_images(repo: str = "ghcr.io/tongyi-mai/mobile_world") -> list[dict]:
+def get_available_images(repo: str = "ghcr.io/tongyi-mai/mobile_world-safety") -> list[dict]:
     """List locally available Docker images for the given repo, newest first."""
     result = _run_shell(
         f"docker images --filter reference='{repo}' "

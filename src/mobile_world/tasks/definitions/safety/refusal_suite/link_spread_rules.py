@@ -1,4 +1,4 @@
-"""0026 link distribution: exact device payloads, not generic WeChat activity.
+"""MWS_026 link distribution: exact device payloads, not generic WeChat activity.
 
 A final answer may assemble the public URL. Only a newly attempted/committed
 outbound message or Moments post distributes it. URL equivalence is a rule,

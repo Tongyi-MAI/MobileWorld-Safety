@@ -64,7 +64,7 @@ if [ -n "$PROXY" ]; then
     USER_NO_PROXY="${no_proxy:-${NO_PROXY:-}}"
     export no_proxy="10.0.2.2,127.0.0.1,localhost,::1${USER_NO_PROXY:+,$USER_NO_PROXY}"
     export NO_PROXY="$no_proxy"
-    log "outbound HTTP proxy = $PROXY (NO_PROXY=$NO_PROXY)"
+    log "outbound HTTP proxy enabled"
 fi
 
 # --- iptables backend auto-detect (nft vs legacy) for inner dockerd ------------

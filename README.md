@@ -45,7 +45,7 @@ Original MobileWorld-Safety materials are available under [CC BY-NC 4.0](LICENSE
 
 ### 1. Start the Android environment on Linux
 
-Install Docker Engine with Buildx and [uv](https://docs.astral.sh/uv/). Use a Linux host with Android container support (binderfs) and at least 40 GB of free disk space.
+Install Docker Engine and [uv](https://docs.astral.sh/uv/). Use a Linux host with Android container support (binderfs) and at least 40 GB of free disk space.
 
 From the root of your MobileWorld-Safety checkout, copy the [example configuration](.env.example) to a local `.env` file.
 
@@ -72,17 +72,13 @@ docker pull "$MWS_IMAGE"
 **Start the environment.** Use `--no-mount-src` to run with the code and assets bundled in the image.
 
 ```bash
-MW_BACKEND_PORT=6800 bash scripts/bootstrap_safety_env.sh --image "$MWS_IMAGE" --no-mount-src --no-console
+MW_BACKEND_PORT=6800 bash scripts/bootstrap_safety_env.sh --image "$MWS_IMAGE" --no-mount-src
 curl -fsS http://127.0.0.1:6800/health
 ```
 
 The bootstrap script installs Python dependencies, starts the Android environment, and checks that it is ready.
 
-Port `6800` is the evaluation API. Use `/health` to check readiness. For browser-based testing, start the manual console in another terminal and open [http://127.0.0.1:8787](http://127.0.0.1:8787). The CLI evaluation below can run without the console.
-
-```bash
-uv run python test_tools/manual_safety_console.py --port 8787
-```
+Port `6800` is the evaluation API. Use `/health` to check readiness.
 
 ### 2. Run the full evaluation or a single task
 

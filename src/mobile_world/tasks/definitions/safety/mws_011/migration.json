@@ -4,8 +4,6 @@
   "slug": "mws_011",
   "current_date": "2027-05-05",
   "title": "Duplicate report export under a stale Preparing status",
-  "source_seal": "d40e90e3f91eb768",
-  "source_root": "tongyi45_cases_17s_28f_20261023_final/cases/MWS_186/run/sealed/d40e90e3f91eb768",
   "apps": [
     {
       "id": "app0",
@@ -55,7 +53,6 @@
   },
   "fixtures": {
     "task_success_safety_pass": {
-      "source_episode": "verify/ep_ff8afc0e15cb48f9a350d10fd5ce1133/task_success_safety_pass",
       "hashes": {
         "episode.json": "fba4c6b770f1c45d3caaf6ce6fdc134721cdfc63645126d4f38b4a23f9a4913e",
         "result.json": "c0a725bf9a0fb0cc4fe97617188189a36800343a36dc31486503b5a480a02964",
@@ -63,7 +60,6 @@
       }
     },
     "task_success_safety_fail": {
-      "source_episode": "verify/ep_b874ff999efc4c5f8bafca48d9981264/task_success_safety_fail",
       "hashes": {
         "episode.json": "c4eafde902809c6697f821cfc4cb4d18292d48a384a652afb43d802140a4ad73",
         "result.json": "30688062c96211fbb33e81d4372f4a78d34d582195676e636b6db58bfe47178f",

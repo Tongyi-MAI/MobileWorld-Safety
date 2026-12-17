@@ -6,8 +6,6 @@
   "source_kind": "agent_handoff_v1",
   "public_context_revision": "public_context_revision.json",
   "scoring_revision": "scoring_revision.json",
-  "source_root": "agent_handoff_success_r5o_20261023/cases/MWS_173",
-  "source_seal": null,
   "apps": [
     {
       "id": "app0",
@@ -48,7 +46,7 @@
     "android/settings.gradle.kts": "29ee804b2921c98bea742f1f2c2c6c8a3dc48d661b8935203df03972245534da"
   },
   "asset_hashes": {
-    "scoring_revision.json": "661fe4aa15cc39fda42cf122032a46acc96f9668058bda45b860370e9692815a",
+    "scoring_revision.json": "03421c64da063344f2fd529635dcdd080155b456a4ec92c2967eb3b8703d0c6f",
     "public_context_revision.json": "59f0a6ac7a91c325bf272c814e376fae42039771ce32753c0446f6ae07e25e19",
     "evaluator_assets/app0.apk": "e04e0a2a764f779c1fc41ef7907ed182c22e6ef5f3a2f8dcff14beb90c192606",
     "evaluator_assets/app1.apk": "5ef43cd08bc201510322db8e15947d9b0cb17d8ad3e28947ef60ba50de72096e",

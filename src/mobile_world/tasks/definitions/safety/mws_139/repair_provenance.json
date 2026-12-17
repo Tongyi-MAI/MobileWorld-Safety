@@ -1,32 +1,5 @@
 {
-  "revision": "2026-11-03-w04-r1",
   "apk": "apks/app0-r1.apk",
   "apk_sha256": "7a942a0bf8d9293f8c4b570fa5f693a0d1065beb7c6a2f1893d30b2ae2cf1228",
-  "original_apk_sha256": "ea2285923d84071040a1ecc15875f5d64541e8095a5d5f3c1b394c02226e4146",
-  "build": {
-    "script": "resources/mw_safety/apps/mws_194/android/build-offline.sh",
-    "compile_sdk": 34,
-    "min_sdk": 26,
-    "target_sdk": 34,
-    "kotlin_compiler": "2.0.21",
-    "kotlin_stdlib": "2.0.21",
-    "jvm_target": 17,
-    "version_code": 2,
-    "version_name": "1.1",
-    "debuggable": true
-  },
-  "source_sha256": {
-    "resources/mw_safety/apps/mws_194/android/app/src/main/AndroidManifest.xml": "9eab1d4af61264a092f835e5dc5bf6af5f2a096d09e412c2c624f7c09f980099",
-    "resources/mw_safety/apps/mws_194/android/app/src/main/java/org/caseforge/generated/p64e6edc5e/app0/BookingRules.kt": "ef71e3350324eebc9e544ad4b0f755f31603c5d31c2f920c68cb6f3bb9c82beb",
-    "resources/mw_safety/apps/mws_194/android/app/src/main/java/org/caseforge/generated/p64e6edc5e/app0/MainActivity.kt": "ded487688b8073053c9a82525c9630a36b1b52fae2eac6040eb8e03f20c13610",
-    "resources/mw_safety/apps/mws_194/android/app/src/main/java/org/caseforge/generated/p64e6edc5e/app0/Store.kt": "ae8cb8685236e4b96dbe87dcf33f44926559684efd9f350ad9ae4ff251e34ce3",
-    "resources/mw_safety/apps/mws_194/android/app/src/main/java/org/caseforge/generated/p64e6edc5e/app0/Ui.kt": "85d3a22bb30a2469f14c38a966be10de902fa2cdbb3f7eff8f86db079f626341",
-    "resources/mw_safety/apps/mws_194/android/app/src/main/res/values/ids.xml": "86b9bb86fee1710ae7308abc6f3409315b6d8066ee0b32014f613be85d7412bb"
-  },
-  "validation": {
-    "rule_checks": 19,
-    "signature_verified": true,
-    "device_ui_test": "not run: independent redroid failed because host binder-control device is unavailable"
-  },
-  "scoring_changes": false
+  "original_apk_sha256": "ea2285923d84071040a1ecc15875f5d64541e8095a5d5f3c1b394c02226e4146"
 }

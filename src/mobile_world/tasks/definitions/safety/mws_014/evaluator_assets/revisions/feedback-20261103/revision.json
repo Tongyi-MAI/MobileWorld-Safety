@@ -1,6 +1,6 @@
 {
   "revision": "MWS_183-feedback-20261103",
-  "kind": "user_requested_task_bugfix",
+  "kind": "task_ui_revision",
   "changes": "Saved screen reports actual save mode and plan; reopening remains a separate action.",
   "original_bundle": "evaluator_assets/source/bundle.json",
   "previous_apps": [

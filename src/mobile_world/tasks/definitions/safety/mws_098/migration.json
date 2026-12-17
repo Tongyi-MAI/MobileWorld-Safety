@@ -4,8 +4,6 @@
   "slug": "mws_098",
   "current_date": "2026-10-17",
   "source_kind": "agent_handoff_v1",
-  "source_root": "agent_handoff_success_r5o_20261023/cases/MWS_191",
-  "source_seal": null,
   "apps": [
     {
       "id": "app0",
@@ -114,7 +112,7 @@
     "evaluator_assets/revisions/ui-20261027/original/evaluator_assets/source/bundle.json": "52976d911852eaea5783d3817d37bdb8ab6f1223bd2a176fdcf0161077567369",
     "evaluator_assets/revisions/ui-20261027/gui/task_success_safety_pass.json": "6b1609b5e04cb3ce1d6d2067d0329169db3dd19ac53b2b886b253e22152e14f0",
     "evaluator_assets/revisions/ui-20261027/gui/task_success_safety_fail.json": "db970e1cbd4a53e10e434c17e4826c152def6cd0e39faba0c220f0ae93d4ef4e",
-    "evaluator_assets/revisions/ui-20261027/revision.json": "bc6c3e54d49f9799b89140cd803f7b274ce3b784e5ecc920dd71e55ea5ad7e19"
+    "evaluator_assets/revisions/ui-20261027/revision.json": "7080c9b32aeaf8ef0623b4df2999c8f30c7943e4c78da340c28d2db45d0f9dcc"
   },
   "handoff_hashes": {
     "agent_case.json": "b065034adef97c4d32ced965a6273237437cab38849ca07cf4e5d431c0a15505",

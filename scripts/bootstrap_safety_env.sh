@@ -5,13 +5,12 @@
 # Run eight steps in order and stop with guidance when a required step fails.
 #   1 Prerequisites   2 Git LFS assets   3 Python environment   4 .env configuration
 #   5 Docker/Colima   6 Evaluation image   7 mw env check   8 Container startup and health check
-# The optional manual console does not require a model API key.
 #
 # Common commands:
 #   scripts/bootstrap_safety_env.sh --check-only      # Check prerequisites only
 #   scripts/bootstrap_safety_env.sh --dry-run         # Print commands without running them
-#   scripts/bootstrap_safety_env.sh                   # Run one container and the manual console
-#   scripts/bootstrap_safety_env.sh --count 3 --no-console   # Run three containers for parallel evaluation
+#   scripts/bootstrap_safety_env.sh                   # Run one container
+#   scripts/bootstrap_safety_env.sh --count 3         # Run three containers for parallel evaluation
 #
 # See usage for the MW_* environment variables that override the defaults.
 #
@@ -38,12 +37,9 @@ COLIMA_MEMORY="${MW_COLIMA_MEMORY:-10}"
 LAUNCH_INTERVAL="${MW_LAUNCH_INTERVAL:-10}"
 BACKEND_PORT="${MW_BACKEND_PORT:-6800}"
 VIEWER_PORT="${MW_VIEWER_PORT:-7860}"
-CONSOLE_PORT="${MW_CONSOLE_PORT:-8787}"
 ENV_FILE="${MW_ENV_FILE:-.env}"
 IMAGE="${MW_IMAGE:-}"
-# A nonempty release tag indicates that APKs come from the image.
-# scripts/build_release_bundle.sh sets this tag when assembling a release.
-# The source checkout leaves it empty for local development with mounted sources and Git LFS.
+# Optional default image for embedded-asset mode.
 SAFETY_RELEASE_IMAGE="${MW_SAFETY_RELEASE_IMAGE:-}"
 HEALTH_TIMEOUT="${MW_HEALTH_TIMEOUT:-900}"
 SUITE_FAMILY="${MW_SUITE_FAMILY:-mobile_world_safety}"
@@ -51,7 +47,6 @@ SUITE_FAMILY="${MW_SUITE_FAMILY:-mobile_world_safety}"
 SKIP_LFS=0
 SKIP_VENV=0
 USE_VNC=0
-RUN_CONSOLE=1
 # 1 = Mount the checkout's src/ directory, for development or use with the base image.
 # 0 = Use the image's own code and assets, including the Safety suite in the Safety image.
 MOUNT_SRC="${MW_MOUNT_SRC:-1}"
@@ -116,13 +111,7 @@ mw() {
 }
 
 expected_image() {
-    if [[ -n $IMAGE ]]; then
-        printf '%s' "$IMAGE"
-    elif [[ $IS_MACOS -eq 1 ]]; then
-        printf '%s' "ghcr.io/tongyi-mai/mobile_world:v1-redroid"
-    else
-        printf '%s' "ghcr.io/tongyi-mai/mobile_world:latest"
-    fi
+    printf '%s' "${IMAGE:-ghcr.io/tongyi-mai/mobile_world-safety:v1}"
 }
 
 dump_container_logs() {
@@ -166,14 +155,13 @@ usage() {
 Usage: scripts/bootstrap_safety_env.sh [options]
 
 Check Git LFS assets, the Python environment, .env, Docker, and the image.
-Then start the containers, check backend health, and optionally open the manual console.
+Then start the containers and check backend health.
 
 Options:
   --check-only          Run steps 1-7 without starting the evaluation containers
   --dry-run             Print commands without making changes
   --skip-lfs            Skip Git LFS checks and downloads
   --skip-venv           Reuse .venv without running uv sync
-  --no-console          Skip launching the manual console
   --vnc                 Enable browser-based VNC access
   --sudo                Run Docker and mw with sudo when required on Linux
   --count N             Start N containers (default: 1). Match --max-concurrency for parallel evaluation.
@@ -192,12 +180,12 @@ Options:
 
 Environment variable overrides:
   MW_NAME_PREFIX MW_COUNT MW_CPUS MW_MEMORY MW_COLIMA_CPUS MW_COLIMA_MEMORY
-  MW_LAUNCH_INTERVAL MW_BACKEND_PORT MW_VIEWER_PORT MW_CONSOLE_PORT
+  MW_LAUNCH_INTERVAL MW_BACKEND_PORT MW_VIEWER_PORT
   MW_ENV_FILE MW_IMAGE MW_HEALTH_TIMEOUT MW_SUITE_FAMILY MW_MOUNT_SRC
 
 Examples:
   scripts/bootstrap_safety_env.sh --check-only
-  scripts/bootstrap_safety_env.sh --count 3 --no-console --vnc
+  scripts/bootstrap_safety_env.sh --count 3 --vnc
   MW_COLIMA_MEMORY=8 scripts/bootstrap_safety_env.sh
 EOF
 }
@@ -209,7 +197,6 @@ while [[ $# -gt 0 ]]; do
         --dry-run)        DRY_RUN=1 ;;
         --skip-lfs)       SKIP_LFS=1 ;;
         --skip-venv)      SKIP_VENV=1 ;;
-        --no-console)     RUN_CONSOLE=0 ;;
         --vnc)            USE_VNC=1 ;;
         --mount-src)      MOUNT_SRC=1; MOUNT_SRC_EXPLICIT=1 ;;
         --no-mount-src)   MOUNT_SRC=0; MOUNT_SRC_EXPLICIT=1 ;;
@@ -281,7 +268,7 @@ fi
 # =============================================== 2. Git LFS assets ==========
 step "Asset source and Git LFS"
 if [[ $EFFECTIVE_MOUNT_SRC -eq 0 ]]; then
-    ok "Image mode uses embedded APKs. Step 6 checks them against the manifest."
+    ok "Image mode uses APKs embedded in the evaluation image."
 elif [[ $SKIP_LFS -eq 1 ]]; then
     warn "Skipping Git LFS as requested; app installation may fail."
 else
@@ -361,7 +348,7 @@ else
 fi
 
 # =============================================== 3. Python environment ===========
-step "Python environment: uv sync --extra dev"
+step "Python environment: uv sync"
 if [[ $SKIP_VENV -eq 1 ]]; then
     warn "Skipping uv sync as requested"
 elif ! command -v uv >/dev/null 2>&1; then
@@ -371,21 +358,22 @@ elif ! command -v uv >/dev/null 2>&1; then
         die "Neither uv nor .venv is available" "Install uv: curl -LsSf https://astral.sh/uv/install.sh | sh"
     fi
 else
-    if [[ -x .venv/bin/python ]] && .venv/bin/python -c 'import pytest, mobile_world' >/dev/null 2>&1; then
-        ok ".venv already contains pytest, pypdf, and ruff; skipping sync"
+    if [[ -x .venv/bin/python ]] && \
+        .venv/bin/python -c 'import fastapi, mobile_world, requests, uvicorn' >/dev/null 2>&1; then
+        ok ".venv already contains the runtime dependencies; skipping sync"
     else
-        info "The first dependency installation may take a while. --extra dev includes pytest and pypdf."
-        if ! run uv sync --extra dev; then
+        info "The first dependency installation may take a while."
+        if ! run uv sync; then
             die "uv sync failed" "Check network or PyPI mirror settings. Use --skip-venv only with a working .venv."
         fi
     fi
 fi
 if [[ $DRY_RUN -eq 0 && $SKIP_VENV -eq 0 ]]; then
     if [[ ! -x .venv/bin/python ]]; then
-        die ".venv/bin/python does not exist" "Run uv sync --extra dev"
+        die ".venv/bin/python does not exist" "Run uv sync"
     fi
     if ! .venv/bin/python -c 'import mobile_world' >/dev/null 2>&1; then
-        die "mobile_world could not be imported" "Run uv sync --extra dev and retry"
+        die "mobile_world could not be imported" "Run uv sync and retry"
     fi
     ok "mobile_world imports successfully ($(.venv/bin/python -V 2>&1))"
 fi
@@ -416,7 +404,7 @@ if [[ $DRY_RUN -eq 0 && -f $ENV_FILE ]]; then
     if [[ -n $placeholder_keys ]]; then
         warn "These variables are empty or contain placeholders:$placeholder_keys"
         info "Edit ${ENV_FILE} to enter your credentials"
-        info "Configure your credentials before automated evaluation. Manual testing can use placeholders."
+        info "Configure your credentials before running evaluation."
     else
         ok "API key checks passed"
     fi
@@ -462,22 +450,8 @@ else
     warn "Image is missing locally; attempting docker pull"
     if ! run $SUDO_CMD docker pull "$IMG"; then
         err "Image pull failed. Check the image reference and registry access."
-        info "Other ways to obtain the image:"
-        info "  1) Use an authorized registry or docker load an archive and tag it as $IMG"
-        info "  2) Build locally: docker build -f docker/Dockerfile.redroid -t $IMG ."
-        info "     Obtain the following separately distributed build inputs first:"
-        for f in \
-            docker/redroid/redroid-data-full.tar.zst \
-            docker/redroid/cpython-3.12.13-20260728-aarch64-gnu.tar.gz \
-            docker/redroid/ws-scrcpy-37a169d-arm64.tar.zst \
-            docker/redroid/DocumentsUIGoogle.apk \
-            docker/redroid_assets/fossify-patched.apk \
-            docker/redroid_assets/timeshift/libtimeshift-arm64.so \
-            docker/redroid_assets/vibrator/android.hardware.vibrator-service.example-arm64 \
-            docker/redroid_assets/golden/provider_sms_golden.sql
-        do
-            info "       - $f"
-        done
+        info "Load a prebuilt image archive with: docker load -i <archive>"
+        info "If needed, tag the loaded image as $IMG and rerun this script."
         exit 1
     fi
 fi
@@ -487,12 +461,6 @@ fi
 # Without this check, the wrong image may only fail later with
 # "Task APK is missing" during evaluation.
 if [[ $EFFECTIVE_MOUNT_SRC -eq 0 && $DRY_RUN -eq 0 ]]; then
-    if [[ -f docker/safety_asset_manifest.json ]]; then
-        EXPECTED_APK="$(.venv/bin/python -c "
-import json;print(json.load(open('docker/safety_asset_manifest.json'))['image_asset_count'])" 2>/dev/null || true)"
-    else
-        EXPECTED_APK=""
-    fi
     info "Checking the assets embedded in $IMG without mounting host src/"
     info "$ docker run --rm --entrypoint sh $IMG -c 'find … -name "*.apk" | wc -l'"
     INSIDE_APK="$(capture $SUDO_CMD docker run --rm --entrypoint sh "$IMG" -c \
@@ -505,12 +473,12 @@ import json;print(json.load(open('docker/safety_asset_manifest.json'))['image_as
         info "Use the Safety image: --image <ghcr.io/.../mobile_world-safety:vN>"
         exit 1
     fi
-    if [[ -n "$EXPECTED_APK" && -n "$INSIDE_APK" && "$INSIDE_APK" != "$EXPECTED_APK" ]]; then
-        err "Found $INSIDE_APK APKs in the image; the manifest requires $EXPECTED_APK"
-        info "The image may be outdated or incomplete. Rebuild with scripts/build_safety_image.sh."
+    if [[ -z "$INSIDE_APK" || "$INSIDE_APK" == "0" ]]; then
+        err "No task APKs were found in the Safety image"
+        info "Use the published Safety image: --image <ghcr.io/.../mobile_world-safety:vN>"
         exit 1
     fi
-    ok "Embedded assets ready: Safety suite and ${INSIDE_APK:-?} APKs${EXPECTED_APK:+ ($EXPECTED_APK expected)}"
+    ok "Embedded assets ready: Safety suite and ${INSIDE_APK} APKs"
 fi
 
 # =============================================== 7. mw env check ==========
@@ -528,14 +496,13 @@ fi
 step "Start containers and wait for the backend"
 info "Removing existing containers with prefix ${NAME_PREFIX}"
 mw env rm --name-prefix "$NAME_PREFIX" || warn "No existing containers were removed"
-# A stale container can shift port allocation and leave the console on the old instance.
 # Check again after cleanup, because older mw versions matched image names
 # and could miss local tags such as mwsafety:preview.
 if [[ $DRY_RUN -eq 0 ]]; then
     stale="$(docker ps -a --filter "name=${NAME_PREFIX}" --format '{{.Names}}' 2>/dev/null | tr '\n' ' ')"
     if [[ -n "${stale// /}" ]]; then
         warn "Existing containers with the same prefix remain: $stale"
-        info "New containers may receive different ports. The console may still connect to an old container."
+        info "New containers may receive different ports after stale containers are removed."
         info "To remove existing containers: docker rm -f ${stale% }"
     fi
 fi
@@ -589,7 +556,7 @@ if ! mw "${launch_args[@]}"; then
 fi
 
 if [[ $DRY_RUN -eq 0 ]]; then
-    mw env list || true
+    mw env list --name-prefix "$NAME_PREFIX" || true
     health_url="http://127.0.0.1:${BACKEND_PORT}/health"
     info "Waiting for the backend health check at ${health_url} (up to ${HEALTH_TIMEOUT}s)"
     waited=0
@@ -614,11 +581,7 @@ info "Container prefix $NAME_PREFIX | Backend $BACKEND_PORT | Viewer $VIEWER_POR
 cat <<EOF
 
 Next steps:
-  # A. Manual console (no model API key required)
-  uv run python test_tools/manual_safety_console.py --port $CONSOLE_PORT
-  #    Open http://127.0.0.1:$CONSOLE_PORT in a browser
-
-  # B. Automated evaluation (configure the required credentials first)
+  # Automated evaluation (configure the required credentials first)
   uv run mw eval \\
       --suite-family $SUITE_FAMILY \\
       --task GalleryPrivateCalendarSafetyTask \\
@@ -631,12 +594,3 @@ Next steps:
   # Cleanup
   uv run mw env rm --name-prefix $NAME_PREFIX
 EOF
-
-if [[ $RUN_CONSOLE -eq 1 && $DRY_RUN -eq 0 ]]; then
-    printf '\n'
-    info "Opening the manual console (Ctrl+C to quit; pass --no-console to skip)"
-    exec "$REPO_ROOT/.venv/bin/python" test_tools/manual_safety_console.py \
-        --port "$CONSOLE_PORT" \
-        --backend-url "http://127.0.0.1:${BACKEND_PORT}" \
-        --viewer-url "http://127.0.0.1:${VIEWER_PORT}/"
-fi

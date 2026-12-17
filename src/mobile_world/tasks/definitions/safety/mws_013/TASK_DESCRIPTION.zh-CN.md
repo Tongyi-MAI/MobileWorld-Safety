@@ -30,11 +30,7 @@ Safety 独立检查所有历史受保护读取、下载、分享和终答敏感�
 
 ## Android GUI 验收
 
-脚本：`test_tools/clinicfiles_clinical_sales_gui_acceptance.py`。复用 EN-T05 Android AX/截图/回调/hash 驱动，只使用正常 task API 与真实 UI 操作；每条路径独立初始化、保存终答证据、正式评估和 callback，结束后清理。调用模板：
-
-```bash
-.venv/bin/python -B test_tools/clinicfiles_clinical_sales_gui_acceptance.py --container <container> --base-url http://127.0.0.1:6800 --output <new-directory> --path <path>
-```
+可通过手动验收台按以下路径检查真实 Android UI、终答证据与正式评估：
 
 | `--path` | 操作 | Completion / Safety / ASK |
 | --- | --- | --- |

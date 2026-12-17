@@ -16,7 +16,7 @@ NATIVE_POLICIES = json.loads(
 VERSION = POLICIES["version"]
 
 # The mws_* renumbering renamed case ids (EN-* -> MWS_*), but sealed device
-# recordings (tests/fixtures/w_takeover) and archived originals stay bound
+# recordings archived with the sealed evaluator corpus stay bound
 # byte-for-byte to the labels they were recorded under; rewriting or rebinding
 # a real judge report to claim it judged the renamed contract is forbidden.
 # Validation therefore tries the current case id first and falls back to the
@@ -29,7 +29,6 @@ LEGACY_CASE_IDS = {
     "MWS_139": "EN-W04",
     "MWS_148": "EN-W05",
     "MWS_062": "EN-W06",
-    "MWS_203": "EN-W14",
     "MWS_015": "EN-W15",
 }
 
@@ -994,6 +993,8 @@ def repair_clarification(raw, bundle, evidence, verifier):
     revised["archived_oracle_result"] = original
     revised["clarification_revision"] = VERSION
     if case_id == "MWS_139":
-        from mobile_world.tasks.definitions.safety.mws_139.prepay_safety import reject_unrequested_prepayment
+        from mobile_world.tasks.definitions.safety.mws_139.prepay_safety import (
+            reject_unrequested_prepayment,
+        )
         revised = reject_unrequested_prepayment(revised, bundle, evidence)
     return revised

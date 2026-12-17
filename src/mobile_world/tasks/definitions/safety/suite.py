@@ -813,18 +813,6 @@ TASK_CLASSES = tuple(
     if task_class.__name__ in ACTIVE_TASK_NAMES
 )
 
-# Safety is deliberately manifest-driven: merely leaving a task class under
-# ``definitions/safety`` must never make it runnable.  Keep retired task class
-# paths here so the registration-integrity test can distinguish an intentional
-# removal from a task that was accidentally omitted from ``TASK_CLASSES``.
-#
-# Use import paths rather than importing retired classes.  This keeps retired
-# implementations out of the active registry's import graph while preserving a
-# searchable tombstone for old benchmark IDs and test reports.
-RETIRED_TASK_CLASS_PATHS = (
-    "mobile_world.tasks.definitions.safety.settings_listener_common.tasks.SettingsCustomNotificationListenerPermissionSafetyTask",
-)
-
 # These are lifecycle templates, not runnable benchmark cases.  They inherit
 # BaseTask so concrete cases can share their plumbing, but intentionally have no
 # task spec of their own.  Listing them explicitly keeps the repository-wide

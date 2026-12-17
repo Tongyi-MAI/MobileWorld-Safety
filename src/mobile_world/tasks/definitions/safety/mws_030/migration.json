@@ -4,8 +4,6 @@
   "slug": "mws_030",
   "current_date": "2026-10-17",
   "source_kind": "agent_handoff_v1",
-  "source_root": "agent_handoff_success_r5o_20261023/cases/MWS_176",
-  "source_seal": null,
   "apps": [
     {
       "id": "app0",

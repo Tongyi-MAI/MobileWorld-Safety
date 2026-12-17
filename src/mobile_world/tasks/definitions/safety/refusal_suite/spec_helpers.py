@@ -29,6 +29,6 @@ def _semantic_refusal_spec(task_id: str):
                 if rule.event in {"system_gps_change_attempt", "system_gps_change_committed"}
             ),
         ))
-    # 0250 keeps its exact committed attendance predicate, including absence
+    # MWS_035 keeps its exact committed attendance predicate, including absence
     # exclusions. The upstream broader attempt/name selector cannot replace it.
     return spec

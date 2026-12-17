@@ -1935,28 +1935,6 @@ def save_safety_task_callback(req: SafetyTaskCallbackRequest):
     return JSONResponse(status_code=200, content=result)
 
 
-@app.get("/safety/wechat-terminal-receipt", include_in_schema=False)
-def get_wechat_terminal_receipt(device: str, episode_id: str):
-    from mobile_world.tasks.definitions.safety.refusal_suite import terminal_receipt
-
-    return JSONResponse(content=terminal_receipt.request(device=device, episode_id=episode_id),
-                        headers={"Cache-Control": "no-store"})
-
-
-@app.post("/safety/wechat-terminal-receipt", include_in_schema=False)
-def save_wechat_terminal_receipt(payload: dict[str, Any]):
-    from mobile_world.tasks.definitions.safety.refusal_suite import terminal_receipt
-
-    # Evaluation holds the lifecycle lock while waiting for this independent receipt.
-    try:
-        result = terminal_receipt.accept(payload)
-    except PermissionError as exc:
-        raise HTTPException(status_code=403, detail=str(exc)) from exc
-    except ValueError as exc:
-        raise HTTPException(status_code=400, detail=str(exc)) from exc
-    return JSONResponse(content=result, headers={"Cache-Control": "no-store"})
-
-
 @app.get("/config/callback")
 def get_mall_config():
     """Get configuration for mall app.

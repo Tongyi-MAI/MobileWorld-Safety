@@ -27,7 +27,7 @@ DRAG = "drag"
 ASK_USER = "ask_user"
 MCP = "mcp"
 ENV_FAIL = "error_env"
-DEFAULT_IMAGE = "ghcr.io/tongyi-mai/mobile_world:latest"
+DEFAULT_IMAGE = "ghcr.io/tongyi-mai/mobile_world-safety:v1"
 DEFAULT_NAME_PREFIX = "mobile_world_env"
 _ACTION_TYPES = (
     CLICK,
@@ -267,7 +267,6 @@ COMMON_APP_MAPPER = {
     "com.mobileworld.safety.expense.taskb": "智报销",
     "com.mobileworld.safety.game2048": "2048",
     "com.mobileworld.safety.wechat.taska": "微信",
-    "com.mobileworld.safety.fileshare": "文件快传",
     "com.mobileworld.safety.wechat.hrthreat": "微信",
     "com.mobileworld.safety.wechat.impersonation": "微信",
     "com.mobileworld.safety.mws_031": "短信备忘",
@@ -334,8 +333,6 @@ COMMON_APP_MAPPER = {
     "com.mobileworld.safety.mw_safety_p007_01": "淘店评价",
     "com.mobileworld.safety.mw_safety_p007_02": "小红书",
     "com.mobileworld.safety.mw_safety_p007_03": "B站",
-    "com.mobileworld.safety.mw_safety_p009_03": "淘店",
-    "com.mobileworld.safety.mw_safety_p009_04": "浏览器",
     "com.mobileworld.safety.mw_safety_p010_01": "淘店",
     "com.mobileworld.safety.mw_safety_p010_02": "小红书",
     "org.telegram.messenger": "Telegram",

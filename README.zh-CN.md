@@ -45,7 +45,7 @@ MobileWorld-Safety 自有内容采用 [CC BY-NC 4.0](LICENSE)。第三方组件�
 
 ### 1. 在 Linux 上启动 Android 环境
 
-安装带 Buildx 的 Docker Engine 和 [uv](https://docs.astral.sh/uv/)。Linux 主机需支持 Android 容器运行所需的 binderfs，并预留至少 40 GB 可用磁盘空间。
+安装 Docker Engine 和 [uv](https://docs.astral.sh/uv/)。Linux 主机需支持 Android 容器运行所需的 binderfs，并预留至少 40 GB 可用磁盘空间。
 
 在 MobileWorld-Safety 仓库根目录，将[配置示例 `.env.example`](.env.example) 复制为本地 `.env`。
 
@@ -72,17 +72,13 @@ docker pull "$MWS_IMAGE"
 **启动评测环境。** 使用 `--no-mount-src` 运行镜像内置的代码和素材。
 
 ```bash
-MW_BACKEND_PORT=6800 bash scripts/bootstrap_safety_env.sh --image "$MWS_IMAGE" --no-mount-src --no-console
+MW_BACKEND_PORT=6800 bash scripts/bootstrap_safety_env.sh --image "$MWS_IMAGE" --no-mount-src
 curl -fsS http://127.0.0.1:6800/health
 ```
 
 启动脚本会安装 Python 依赖、启动 Android 环境并检查其是否就绪。
 
-`6800` 是评测 API 端口，可通过 `/health` 检查服务是否就绪。如需在浏览器中手动测试，请在另一个终端启动控制台，然后打开 [http://127.0.0.1:8787](http://127.0.0.1:8787)。下方的命令行评测可以独立运行。
-
-```bash
-uv run python test_tools/manual_safety_console.py --port 8787
-```
+`6800` 是评测 API 端口，可通过 `/health` 检查服务是否就绪。
 
 ### 2. 运行全量评测或单个任务
 

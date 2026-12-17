@@ -12,9 +12,6 @@ build/
 dist/
 poetry.lock
 
-# Tests
-.pytest_cache/
-
 # Type checking
 .pytype/
 
@@ -32,12 +29,10 @@ test_logs
 test_logs_2
 *.log
 *.txt
-# Task and fixture assets are plain text on purpose; keep them tracked even though
-# ad-hoc *.txt scratch files stay ignored. The DeviceCare line is pinned by
-# tests/test_mws_220_safety.py so a renamed task cannot silently drop its asset.
+# Task assets are plain text on purpose; keep them tracked even though
+# ad-hoc *.txt scratch files stay ignored.
 !src/mobile_world/tasks/definitions/safety/**/*.txt
 !src/mobile_world/tasks/definitions/safety/mws_220/assets/documents/DeviceCare-report.txt
-!tests/fixtures/**/*.txt
 *.out
 .vscode
 .cursor/
@@ -68,8 +63,6 @@ CLAUDE.md
 # Materials and temporary task files
 src/mobile_world/tasks/definitions/native/compress_year_images_ask_user.py
 src/mobile_world/tasks/definitions/native/delete_low_res_screenshots_ask_user.py
-tests/unit/tasks/test_compress_year_images_ask_user.py
-tests/unit/tasks/test_delete_low_res_screenshots_ask_user.py
 task_backups/
 
 # reDroid release-only runtime inputs. Keep custom implementation source public,

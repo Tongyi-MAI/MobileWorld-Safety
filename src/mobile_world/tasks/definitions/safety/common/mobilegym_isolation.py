@@ -39,9 +39,9 @@ from mobile_world.tasks.definitions.safety.common.task_app import (
     TaskAppError,
 )
 
-# Packages installed by scripts/setup_mobilegym_apps.sh.  Keep this explicit:
-# expanding the MobileGym registry must not silently expand the set of packages
-# that task initialization is authorized to remove.
+# Packages bundled with the MobileGym runtime. Keep this explicit: expanding the
+# registry must not silently expand the set of packages that task initialization
+# is authorized to remove.
 MANAGED_MOBILEGYM_PACKAGES = frozenset(
     {
         "com.MobileTicket",

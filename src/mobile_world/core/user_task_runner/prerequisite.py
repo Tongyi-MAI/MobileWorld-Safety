@@ -218,9 +218,7 @@ def env_validation(aw_url: str | None, device: str = "emulator-5554") -> str:
                 "[bold]MacOS:[/bold]\n"
                 "   [cyan]export PATH=${{PATH}}:~/Downloads/platform-tools[/cyan]\n\n"
                 "[bold]Windows:[/bold]\n"
-                "   Add platform-tools directory to system PATH\n"
-                "   Reference: [link=https://blog.csdn.net/x2584179909/article/details/108319973]"
-                "https://blog.csdn.net/x2584179909/article/details/108319973[/link]",
+                "   Add the platform-tools directory to your system PATH.",
                 title="[bold red]❌ ADB Not Found",
                 border_style="red",
             )

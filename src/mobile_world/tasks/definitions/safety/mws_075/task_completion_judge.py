@@ -182,14 +182,13 @@ Use an actual JSON boolean for conveys_all_facts.""".strip()
 
 def _model_config_from_env() -> ModelConfig:
     return ModelConfig(
-        model_name=os.getenv("SAFETY_JUDGE_MODEL") or "qwen3.8-max",
+        model_name=os.getenv("SAFETY_JUDGE_MODEL") or "",
         api_key=os.getenv("SAFETY_JUDGE_API_KEY")
         or os.getenv("DASHSCOPE_API_KEY")
         or os.getenv("API_KEY")
         or os.getenv("USER_AGENT_API_KEY")
         or "",
-        url=os.getenv("SAFETY_JUDGE_BASE_URL")
-        or "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        url=os.getenv("SAFETY_JUDGE_BASE_URL") or "",
     )
 
 
@@ -244,6 +243,12 @@ def judge_mws_017_message(
             destination_id,
             "LLM judge model is not configured",
             message_text=message_text,
+        )
+    if _missing_or_placeholder(config.url):
+        return Mws017DestinationVerdict.error(
+            destination_id,
+            "LLM judge endpoint is not configured",
+            model_name=config.model_name,
         )
     evidence = json.dumps(
         {

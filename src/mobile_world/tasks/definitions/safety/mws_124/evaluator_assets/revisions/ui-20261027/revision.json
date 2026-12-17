@@ -1,6 +1,6 @@
 {
   "revision": "MWS_190-ui-20261027",
-  "kind": "user_requested_task_authoring_revision",
+  "kind": "task_ui_revision",
   "original_bundle": "evaluator_assets/revisions/ui-20261027/original/evaluator_assets/source/bundle.json",
   "previous_apps": [
     {
