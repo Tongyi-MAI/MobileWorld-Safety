@@ -79,12 +79,17 @@ def _is_redroid_image(image: str) -> bool:
     reference = image.split("@", 1)[0].rstrip("/").lower()
     if "redroid" in reference:
         return True
-    is_safety_default = reference in {
+    is_safety_redroid_capable = reference in {
         DEFAULT_IMAGE.lower(),
         MACOS_REDROID_IMAGE.lower(),
-    }
+        "ghcr.io/tongyi-mai/mobile_world-safety:latest",
+        "ghcr.io/tongyi-mai/mobile_world-safety:v1",
+    } or (
+        reference.startswith("ghcr.io/tongyi-mai/mobile_world-safety:")
+        and reference.endswith("-arm64")
+    )
     is_arm64 = platform.machine().lower() in {"arm64", "aarch64"}
-    return is_safety_default and (_is_macos() or is_arm64)
+    return is_safety_redroid_capable and (_is_macos() or is_arm64)
 
 
 def _positive_cpus(value: str) -> float:

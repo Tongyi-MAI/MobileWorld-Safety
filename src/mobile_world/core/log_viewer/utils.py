@@ -69,8 +69,8 @@ def get_registry():
     global _task_registry
     if _task_registry is None:
         try:
-            # Default to mobile_world suite
-            _task_registry = get_task_registry("mobile_world")
+            # Default to mobile_world_safety suite
+            _task_registry = get_task_registry("mobile_world_safety")
         except Exception as e:
             logger.error(f"Failed to load task registry: {e}")
             return None

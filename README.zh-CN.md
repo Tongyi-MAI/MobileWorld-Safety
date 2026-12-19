@@ -45,7 +45,7 @@ MobileWorld-Safety 自有内容采用 [CC BY-NC 4.0](LICENSE)。第三方组件�
 
 ### 1. 在 Linux 上启动 Android 环境
 
-安装 Docker Engine 和 [uv](https://docs.astral.sh/uv/)。Linux 主机需支持 Android 容器运行所需的 binderfs，并预留至少 40 GB 可用磁盘空间。
+安装 Docker Engine 和 [uv](https://docs.astral.sh/uv/)。Linux 主机在 `x86_64` 下需支持 KVM（`/dev/kvm`，用于 Android Emulator），在 `arm64` 下需支持 `binderfs`（用于 reDroid），并预留至少 40 GB 可用磁盘空间。
 
 在 MobileWorld-Safety 仓库根目录，将[配置示例 `.env.example`](.env.example) 复制为本地 `.env`。
 
@@ -62,10 +62,10 @@ cp -n .env.example .env
 
 被测模型的凭据按第 2 步在运行评测的终端中单独设置。
 
-**拉取评测镜像。** 该镜像包含 reDroid 运行环境、Safety 题集以及题目所需的 APK 和其他素材。`docker pull` 会一并下载这些内容，按本节启动无需单独下载 APK 或执行 `git lfs pull`。
+**拉取评测镜像。** 该多架构镜像包含 Android 运行环境（`linux/amd64` 使用 Android Emulator，`linux/arm64` 使用 reDroid）、Safety 题集以及题目所需的 APK 和其他素材。`docker pull` 会按宿主机架构自动拉取对应版本，按本节启动无需单独下载 APK 或执行 `git lfs pull`。
 
 ```bash
-export MWS_IMAGE='ghcr.io/tongyi-mai/mobile_world-safety:v1'
+export MWS_IMAGE='ghcr.io/tongyi-mai/mobile_world-safety:v1.0'
 docker pull "$MWS_IMAGE"
 ```
 

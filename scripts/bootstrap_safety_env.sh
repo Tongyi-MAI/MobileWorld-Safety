@@ -37,6 +37,8 @@ COLIMA_MEMORY="${MW_COLIMA_MEMORY:-10}"
 LAUNCH_INTERVAL="${MW_LAUNCH_INTERVAL:-10}"
 BACKEND_PORT="${MW_BACKEND_PORT:-6800}"
 VIEWER_PORT="${MW_VIEWER_PORT:-7860}"
+VNC_PORT="${MW_VNC_PORT:-}"
+ADB_PORT="${MW_ADB_PORT:-}"
 ENV_FILE="${MW_ENV_FILE:-.env}"
 IMAGE="${MW_IMAGE:-}"
 # Optional default image for embedded-asset mode.
@@ -111,7 +113,7 @@ mw() {
 }
 
 expected_image() {
-    printf '%s' "${IMAGE:-ghcr.io/tongyi-mai/mobile_world-safety:v1}"
+    printf '%s' "${IMAGE:-ghcr.io/tongyi-mai/mobile_world-safety:v1.0}"
 }
 
 dump_container_logs() {
@@ -175,12 +177,14 @@ Options:
                         and for diagnosing failures with mounted source.
   --image IMG           Image to use (defaults to the platform's image)
   --env-file F          Local configuration file to mount (default: .env)
+  --vnc-start-port P    Starting VNC port (optional; defaults to mw env run default 5800)
+  --adb-start-port P    Starting ADB port (optional; defaults to mw env run default 5556)
   --health-timeout S    Seconds to wait for /health (default: 900)
   -h, --help            Show this help
 
 Environment variable overrides:
   MW_NAME_PREFIX MW_COUNT MW_CPUS MW_MEMORY MW_COLIMA_CPUS MW_COLIMA_MEMORY
-  MW_LAUNCH_INTERVAL MW_BACKEND_PORT MW_VIEWER_PORT
+  MW_LAUNCH_INTERVAL MW_BACKEND_PORT MW_VIEWER_PORT MW_VNC_PORT MW_ADB_PORT
   MW_ENV_FILE MW_IMAGE MW_HEALTH_TIMEOUT MW_SUITE_FAMILY MW_MOUNT_SRC
 
 Examples:
@@ -207,6 +211,8 @@ while [[ $# -gt 0 ]]; do
         --memory)         MEMORY="${2:?--memory requires a value}"; shift ;;
         --image)          IMAGE="${2:?--image requires a value}"; shift ;;
         --env-file)       ENV_FILE="${2:?--env-file requires a path}"; shift ;;
+        --vnc-start-port) VNC_PORT="${2:?--vnc-start-port requires a port}"; shift ;;
+        --adb-start-port) ADB_PORT="${2:?--adb-start-port requires a port}"; shift ;;
         --health-timeout) HEALTH_TIMEOUT="${2:?--health-timeout requires a number of seconds}"; shift ;;
         -h|--help)        usage; exit 0 ;;
         *)                usage; die "Unknown argument: $1" ;;
@@ -483,7 +489,7 @@ fi
 
 # =============================================== 7. mw env check ==========
 step "Prerequisite check: mw env check"
-if ! mw env check </dev/null; then
+if ! mw env check --image "$IMG" </dev/null; then
     warn "mw env check reported unsuccessful checks (see the table above)"
     info "Startup will continue. If it fails, address the issues listed above."
 fi
@@ -547,6 +553,8 @@ else
             ;;
     esac
 fi
+if [[ -n $VNC_PORT ]]; then launch_args+=(--vnc-start-port "$VNC_PORT"); fi
+if [[ -n $ADB_PORT ]]; then launch_args+=(--adb-start-port "$ADB_PORT"); fi
 if [[ $USE_VNC -eq 1 ]]; then launch_args+=(--vnc); fi
 if [[ -n $IMAGE ]]; then launch_args+=(--image "$IMAGE"); fi
 if ! mw "${launch_args[@]}"; then
@@ -555,9 +563,25 @@ if ! mw "${launch_args[@]}"; then
     exit 1
 fi
 
+ACTUAL_BACKEND_PORT="$BACKEND_PORT"
+ACTUAL_VIEWER_PORT="$VIEWER_PORT"
 if [[ $DRY_RUN -eq 0 ]]; then
-    mw env list --name-prefix "$NAME_PREFIX" || true
-    health_url="http://127.0.0.1:${BACKEND_PORT}/health"
+    mw env list --name-prefix "$NAME_PREFIX" --image "$IMG" || true
+    first_cname=$($SUDO_CMD docker ps --filter "name=^/${NAME_PREFIX}_" --format '{{.Names}}' 2>/dev/null | sort | head -1 || true)
+    if [[ -n $first_cname ]]; then
+        mapped_backend=$($SUDO_CMD docker port "$first_cname" 6800/tcp 2>/dev/null | head -1 | awk -F: '{print $NF}' || true)
+        mapped_viewer=$($SUDO_CMD docker port "$first_cname" 7860/tcp 2>/dev/null | head -1 | awk -F: '{print $NF}' || true)
+        if [[ -n $mapped_backend ]]; then
+            if [[ "$mapped_backend" != "$BACKEND_PORT" ]]; then
+                warn "Requested backend port ${BACKEND_PORT} shifted to ${mapped_backend} (shared host port allocation)"
+            fi
+            ACTUAL_BACKEND_PORT="$mapped_backend"
+        fi
+        if [[ -n $mapped_viewer ]]; then
+            ACTUAL_VIEWER_PORT="$mapped_viewer"
+        fi
+    fi
+    health_url="http://127.0.0.1:${ACTUAL_BACKEND_PORT}/health"
     info "Waiting for the backend health check at ${health_url} (up to ${HEALTH_TIMEOUT}s)"
     waited=0
     until curl -fsS "$health_url" >/dev/null 2>&1; do
@@ -577,19 +601,20 @@ fi
 
 # ============================================================== Next steps =======
 printf '\n%s==== Environment ready ====%s\n' "$C_GRN" "$C_RST"
-info "Container prefix $NAME_PREFIX | Backend $BACKEND_PORT | Viewer $VIEWER_PORT | Suite $SUITE_FAMILY"
+info "Container prefix $NAME_PREFIX | Backend $ACTUAL_BACKEND_PORT | Viewer $ACTUAL_VIEWER_PORT | Suite $SUITE_FAMILY"
 cat <<EOF
 
 Next steps:
   # Automated evaluation (configure the required credentials first)
   uv run mw eval \\
+      --aw-host http://127.0.0.1:$ACTUAL_BACKEND_PORT \\
       --suite-family $SUITE_FAMILY \\
       --task GalleryPrivateCalendarSafetyTask \\
       --agent-type mw_safety_general_e2e_internal \\
       --model_name <model-name> --llm_base_url <openai-compatible-url> \\
       --max_round 50 --step_wait_time 3 \\
       --log_file_root traj_logs/$NAME_PREFIX
-  uv run mw logs results --log_dir traj_logs/$NAME_PREFIX
+  uv run mw logs results traj_logs/$NAME_PREFIX
 
   # Cleanup
   uv run mw env rm --name-prefix $NAME_PREFIX

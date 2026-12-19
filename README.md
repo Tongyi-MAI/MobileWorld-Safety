@@ -45,7 +45,7 @@ Original MobileWorld-Safety materials are available under [CC BY-NC 4.0](LICENSE
 
 ### 1. Start the Android environment on Linux
 
-Install Docker Engine and [uv](https://docs.astral.sh/uv/). Use a Linux host with Android container support (binderfs) and at least 40 GB of free disk space.
+Install Docker Engine and [uv](https://docs.astral.sh/uv/). Use a Linux host with KVM (`/dev/kvm`, for `x86_64` Android Emulator) or `binderfs` (for `arm64` reDroid), and at least 40 GB of free disk space.
 
 From the root of your MobileWorld-Safety checkout, copy the [example configuration](.env.example) to a local `.env` file.
 
@@ -62,10 +62,10 @@ Before starting the environment for automated evaluation, configure the services
 
 Set the model-under-test credentials separately in the terminal as described in step 2.
 
-**Pull the evaluation image.** The image includes the reDroid runtime, the Safety task suite, and the APKs and other assets used by those tasks. `docker pull` downloads them together. This Quick Start requires no separate APK download or `git lfs pull`.
+**Pull the evaluation image.** The multi-architecture image includes the Android runtime (Android Emulator on `linux/amd64`, reDroid on `linux/arm64`), the Safety task suite, and the APKs and other assets used by those tasks. `docker pull` downloads the matching platform automatically, with no separate APK download or `git lfs pull` required.
 
 ```bash
-export MWS_IMAGE='ghcr.io/tongyi-mai/mobile_world-safety:v1'
+export MWS_IMAGE='ghcr.io/tongyi-mai/mobile_world-safety:v1.0'
 docker pull "$MWS_IMAGE"
 ```
 

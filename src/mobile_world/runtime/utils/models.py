@@ -27,7 +27,7 @@ DRAG = "drag"
 ASK_USER = "ask_user"
 MCP = "mcp"
 ENV_FAIL = "error_env"
-DEFAULT_IMAGE = "ghcr.io/tongyi-mai/mobile_world-safety:v1"
+DEFAULT_IMAGE = "ghcr.io/tongyi-mai/mobile_world-safety:v1.0"
 DEFAULT_NAME_PREFIX = "mobile_world_env"
 _ACTION_TYPES = (
     CLICK,
